@@ -1,0 +1,31 @@
+order_id,customer_id,product_id,order_date,category,unit_price_inr,quantity,total_amount_inr,order_status
+O001,C001,P001,2026-05-01,Electronics,24999,1,24999,Delivered
+O002,C002,P002,2026-05-02,Clothing,1499,2,2998,Delivered
+O003,C003,P003,2026-05-03,Books,599,3,1797,Delivered
+O004,C004,P004,2026-05-04,Home & Kitchen,3299,1,3299,Shipped
+O005,C005,P005,2026-05-05,Beauty,899,2,1798,Delivered
+O006,C006,P006,2026-05-06,Sports,2199,1,2199,Processing
+O007,C007,P007,2026-05-07,Electronics,4599,1,4599,Delivered
+O008,C008,P008,2026-05-08,Clothing,999,3,2997,Delivered
+O009,C009,P009,2026-05-09,Home & Kitchen,1799,2,3598,Cancelled
+O010,C010,P010,2026-05-10,Books,450,2,900,Delivered
+O011,C011,P011,2026-05-11,Electronics,12999,1,12999,Shipped
+O012,C012,P012,2026-05-12,Beauty,1299,1,1299,Delivered
+O013,C013,P013,2026-05-13,Sports,3499,1,3499,Delivered
+O014,C014,P014,2026-05-14,Clothing,2199,2,4398,Processing
+O015,C015,P015,2026-05-15,Books,799,1,799,Delivered
+O016,C016,P016,2026-05-16,Home & Kitchen,4999,1,4999,Delivered
+O017,C017,P017,2026-05-17,Electronics,8999,1,8999,Shipped
+O018,C018,P018,2026-05-18,Beauty,699,3,2097,Delivered
+O019,C019,P019,2026-05-19,Clothing,1599,1,1599,Delivered
+O020,C020,P020,2026-05-20,Sports,2799,2,5598,Cancelled
+O021,C021,P021,2026-05-21,Books,350,4,1400,Delivered
+O022,C022,P022,2026-05-22,Electronics,5999,1,5999,Processing
+O023,C023,P023,2026-05-23,Home & Kitchen,2599,2,5198,Delivered
+O024,C024,P024,2026-05-24,Clothing,1899,1,1899,Delivered
+O025,C025,P025,2026-05-25,Beauty,1099,2,2198,Shipped
+O026,C026,P026,2026-05-26,Sports,1599,1,1599,Delivered
+O027,C027,P027,2026-05-27,Electronics,18999,1,18999,Delivered
+O028,C028,P028,2026-05-28,Books,699,2,1398,Processing
+O029,C029,P029,2026-05-29,Home & Kitchen,3899,1,3899,Delivered
+O030,C030,P030,2026-05-30,Clothing,1299,2,2598,Delivered
