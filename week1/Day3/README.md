@@ -390,7 +390,7 @@ git commit -m "feat: sql-aggregate-groupby-having-window-functions"
 ### Step 5: Push to GitHub
 
 ```bash
-git push origin feature/week-1-day-2
+git push origin feature/week-1-day-3
 ```
 
 ### Step 6: Create Pull Request
