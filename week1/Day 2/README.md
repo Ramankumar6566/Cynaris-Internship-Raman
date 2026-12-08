@@ -1,4 +1,4 @@
- # Week 1 - Day 2: SQL JOIN Operations
+# Week 1 - Day 2: SQL JOIN Operations
 
 ## Project Overview
 
