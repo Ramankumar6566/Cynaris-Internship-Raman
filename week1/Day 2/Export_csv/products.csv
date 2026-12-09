@@ -1,0 +1,31 @@
+product_id,order_id,product_name,category,price_inr,stock_quantity,supplier,rating
+P001,O001,Wireless Mouse,Electronics,799,120,TechSource,4.3
+P002,O002,Bluetooth Headphones,Electronics,1999,75,SoundHub,4.5
+P003,O003,USB-C Cable,Electronics,299,200,TechSource,4.1
+P004,O004,Laptop Stand,Accessories,1299,60,DeskPro,4.4
+P005,O005,Mechanical Keyboard,Electronics,3499,35,KeyWorks,4.6
+P006,O006,Cotton T-Shirt,Clothing,599,150,UrbanWear,4.0
+P007,O007,Denim Jeans,Clothing,1499,80,UrbanWear,4.2
+P008,O008,Running Shoes,Footwear,2499,45,ActiveStep,4.5
+P009,O009,Sports Water Bottle,Sports,499,110,FitGear,4.1
+P010,O010,Yoga Mat,Sports,899,90,FitGear,4.4
+P011,O011,Notebook,Stationery,99,300,PaperNest,4.0
+P012,O012,Ball Pen Pack,Stationery,149,250,PaperNest,3.9
+P013,O013,Desk Lamp,Home & Kitchen,1099,55,HomeBright,4.3
+P014,O014,Coffee Mug,Home & Kitchen,349,140,HomeBright,4.2
+P015,O015,Cookware Set,Home & Kitchen,2999,25,KitchenCraft,4.6
+P016,O016,Face Wash,Beauty,249,180,GlowCare,4.1
+P017,O017,Moisturizer,Beauty,499,95,GlowCare,4.4
+P018,O018,Shampoo,Beauty,399,130,GlowCare,4.0
+P019,O019,Travel Backpack,Accessories,1799,40,BagWorld,4.5
+P020,O020,Sunglasses,Accessories,999,65,StyleStreet,4.2
+P021,O021,Fiction Novel,Books,399,100,ReadMore,4.3
+P022,O022,SQL for Beginners,Books,599,70,ReadMore,4.7
+P023,O023,Python Programming Guide,Books,699,50,CodeShelf,4.6
+P024,O024,Football,Sports,799,48,ActiveStep,4.2
+P025,O025,Electric Kettle,Home & Kitchen,1399,32,KitchenCraft,4.4
+P026,O026,Power Bank,Electronics,1599,58,TechSource,4.3
+P027,O027,Smart Watch,Electronics,3999,28,GadgetZone,4.5
+P028,O028,Formal Shirt,Clothing,1199,72,UrbanWear,4.1
+P029,O029,Hand Cream,Beauty,199,160,GlowCare,3.8
+P030,O030,Wireless Speaker,Electronics,2799,22,SoundHub,4.6
