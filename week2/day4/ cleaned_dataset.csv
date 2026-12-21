@@ -1,0 +1,12 @@
+Issue,Column,Problem,Cleaning_Decision,Action,Status
+Missing Values,unit_price,Missing price values,Mean Imputation,Replaced missing values with column mean,Documented
+Missing Values,quantity,Missing quantity values,Median Imputation,Replaced missing values with median,Documented
+Missing Values,rating,Missing rating values,Median Imputation,Replaced missing values with median,Documented
+Missing Values,Categorical Columns,Missing text values,Mode Imputation,Replaced missing values with most frequent value,Documented
+Missing Values,order_date,Missing order dates,Forward Fill,Filled missing values using previous available date,Documented
+Whitespace,String Columns,Unwanted spaces,Whitespace Removal,Applied strip() and whitespace replacement,Documented
+Inconsistent Casing,Category and Status,Uppercase and lowercase variations,Standardisation,Converted values into consistent casing,Documented
+Typos and Short Forms,Product and Category,Incorrect names and abbreviations,Value Mapping,Replaced known variations with standard values,Documented
+Duplicate Records,order_id,Repeated order IDs,Duplicate Investigation,Flagged duplicate IDs for verification,Documented
+Outliers,"unit_price, quantity, rating",Extreme numerical values,IQR Method,Detected and capped or removed verified outliers,Documented
+Date Format,order_date,Inconsistent date formats,Date Conversion,Converted dates into a standard datetime format,Documented
