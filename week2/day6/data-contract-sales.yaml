@@ -1,0 +1,106 @@
+dataContractSpecification: 0.9.3
+
+id: sales-data-contract-v1
+
+info:
+  title: Sales Data Contract
+  description: Data quality and governance contract for the sales dataset.
+  version: 1.0.0
+  owner: Self
+  consumer: BI Dashboard
+  sla: "Data should be refreshed within 24 hours"
+
+models:
+  sales:
+    description: Sales transaction dataset used for analytics and reporting.
+    type: table
+    fields:
+      Order_ID:
+        type: string
+        required: true
+        unique: true
+        description: Unique sales order identifier.
+
+      Customer_ID:
+        type: string
+        required: true
+        classification: confidential
+        description: Internal customer identifier.
+
+      Order_Date:
+        type: date
+        required: true
+        description: Date when the order was placed.
+
+      Product:
+        type: string
+        required: true
+        description: Name of the purchased product.
+
+      Category:
+        type: string
+        required: true
+        description: Product category.
+
+      Quantity:
+        type: integer
+        required: true
+        minimum: 1
+        description: Number of products purchased.
+
+      Unit_Price:
+        type: number
+        required: true
+        minimum: 0
+        description: Price per product.
+
+      Discount_Percent:
+        type: number
+        required: true
+        minimum: 0
+        maximum: 100
+        description: Discount percentage applied.
+
+      Sales_Amount:
+        type: number
+        required: true
+        minimum: 0
+        description: Total sales amount.
+
+      Cost:
+        type: number
+        required: true
+        minimum: 0
+        description: Total product cost.
+
+      Profit:
+        type: number
+        required: true
+        description: Profit earned from the order.
+
+      Payment_Mode:
+        type: string
+        required: true
+        description: Payment method used by the customer.
+
+      Order_Status:
+        type: string
+        required: true
+        description: Current status of the order.
+
+quality:
+  - rule: Order_ID must be unique.
+  - rule: Required fields must not contain null values.
+  - rule: Quantity must be greater than zero.
+  - rule: Discount_Percent must be between 0 and 100.
+  - rule: Unit_Price and Sales_Amount must not be negative.
+  - rule: Order_Date must contain valid dates.
+
+security:
+  classification: internal
+  pii:
+    - Customer_ID
+  protection:
+    - Restrict access to customer identifiers.
+    - Mask Customer_ID in shared reports.
+    - Do not expose confidential identifiers publicly.
