@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Great Expectations | Sales Data Validation Report</title>
+  <style>
+    :root {
+      --bg: #f4f7fb;
+      --surface: #ffffff;
+      --ink: #172033;
+      --muted: #667085;
+      --line: #e5eaf1;
+      --blue: #315efb;
+      --blue-soft: #eef2ff;
+      --green: #16845b;
+      --green-soft: #eaf7f0;
+      --amber: #a66308;
+      --amber-soft: #fff5df;
+      --red: #c0393b;
+      --red-soft: #fff0ef;
+      --shadow: 0 8px 28px rgba(25, 42, 70, .06);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--ink);
+      font: 15px/1.55 Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+    }
+    .wrap { max-width: 1180px; margin: 0 auto; padding: 34px 22px 54px; }
+    .topline { display:flex; justify-content:space-between; gap:16px; align-items:center; margin-bottom:22px; }
+    .brand { display:flex; align-items:center; gap:10px; color:var(--muted); font-size:13px; font-weight:700; letter-spacing:.08em; text-transform:uppercase; }
+    .mark { width:32px; height:32px; display:grid; place-items:center; border-radius:10px; background:var(--blue); color:white; font-weight:800; }
+    .tag { border:1px solid var(--line); background:var(--surface); border-radius:999px; padding:7px 12px; color:var(--muted); font-size:12px; font-weight:700; }
+    header {
+      background: linear-gradient(120deg, #172554, #2949b8 68%, #4774ed);
+      border-radius:22px; padding:34px; color:white; box-shadow:var(--shadow);
+    }
+    .eyebrow { color:#cbd7ff; font-size:12px; font-weight:800; letter-spacing:.13em; text-transform:uppercase; }
+    h1 { margin:9px 0 8px; font-size:clamp(27px, 4vw, 40px); line-height:1.12; letter-spacing:-.035em; }
+    header p { max-width:720px; margin:0; color:#e1e8ff; }
+    .meta { display:flex; flex-wrap:wrap; gap:10px 24px; margin-top:24px; color:#e1e8ff; font-size:13px; }
+    .meta strong { color:white; }
+    .notice { margin:20px 0; padding:13px 16px; border:1px solid #f0d79d; border-radius:12px; background:var(--amber-soft); color:#754a0b; font-size:13px; }
+    .section-head { display:flex; justify-content:space-between; align-items:end; gap:16px; margin:30px 0 13px; }
+    h2 { margin:0; font-size:19px; letter-spacing:-.02em; }
+    .sub { color:var(--muted); font-size:13px; margin-top:3px; }
+    .grid { display:grid; grid-template-columns:repeat(4, 1fr); gap:14px; }
+    .card { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:18px; box-shadow:var(--shadow); }
+    .metric-label { color:var(--muted); font-size:12px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; }
+    .metric { margin:8px 0 2px; font-size:29px; line-height:1.1; font-weight:800; letter-spacing:-.04em; }
+    .metric-note { color:var(--muted); font-size:12px; }
+    .pending { color:var(--amber); }
+    .two-col { display:grid; grid-template-columns:1.15fr .85fr; gap:14px; }
+    .panel { background:var(--surface); border:1px solid var(--line); border-radius:16px; padding:20px; box-shadow:var(--shadow); }
+    .panel h3 { margin:0 0 4px; font-size:16px; }
+    .panel .sub { margin-bottom:15px; }
+    .bar-row { display:grid; grid-template-columns:125px 1fr 74px; gap:12px; align-items:center; margin:15px 0; font-size:13px; }
+    .track { height:9px; border-radius:99px; background:#edf0f5; overflow:hidden; }
+    .fill { height:100%; width:0%; background:var(--blue); border-radius:99px; }
+    .bar-value { text-align:right; color:var(--muted); font-weight:700; }
+    .legend { display:flex; flex-wrap:wrap; gap:14px; margin-top:16px; color:var(--muted); font-size:12px; }
+    .dot { display:inline-block; width:8px; height:8px; border-radius:50%; margin-right:6px; background:#c5ccd8; }
+    .dot.green { background:var(--green); } .dot.red { background:var(--red); } .dot.amber { background:#d99a2b; }
+    .table-wrap { overflow-x:auto; background:var(--surface); border:1px solid var(--line); border-radius:16px; box-shadow:var(--shadow); }
+    table { border-collapse:collapse; width:100%; min-width:760px; }
+    th, td { padding:13px 15px; text-align:left; border-bottom:1px solid var(--line); vertical-align:top; }
+    th { color:var(--muted); background:#fafbfe; font-size:11px; text-transform:uppercase; letter-spacing:.07em; }
+    td { font-size:13px; }
+    tr:last-child td { border-bottom:0; }
+    .status { display:inline-block; border-radius:999px; padding:4px 9px; font-size:11px; font-weight:800; letter-spacing:.03em; }
+    .status.pending { color:var(--amber); background:var(--amber-soft); }
+    .status.pass { color:var(--green); background:var(--green-soft); }
+    .status.fail { color:var(--red); background:var(--red-soft); }
+    code { background:#f1f4f9; padding:2px 5px; border-radius:5px; font-size:12px; }
+    .checklist { display:grid; grid-template-columns:repeat(2, 1fr); gap:12px; }
+    .check { border:1px solid var(--line); border-radius:12px; padding:14px; background:#fff; }
+    .check strong { display:block; margin-bottom:4px; font-size:13px; }
+    .check p { margin:0; color:var(--muted); font-size:12px; }
+    .footer { margin-top:28px; padding-top:18px; border-top:1px solid var(--line); display:flex; justify-content:space-between; flex-wrap:wrap; gap:8px; color:var(--muted); font-size:12px; }
+    @media (max-width:850px) {
+      .grid { grid-template-columns:repeat(2, 1fr); }
+      .two-col { grid-template-columns:1fr; }
+    }
+    @media (max-width:560px) {
+      .wrap { padding:20px 13px 36px; }
+      header { padding:24px 20px; }
+      .grid { grid-template-columns:1fr 1fr; gap:9px; }
+      .card { padding:14px; }
+      .metric { font-size:24px; }
+      .checklist { grid-template-columns:1fr; }
+      .bar-row { grid-template-columns:95px 1fr 62px; gap:8px; }
+    }
+    @media print {
+      body { background:#fff; }
+      .wrap { max-width:none; padding:0; }
+      header, .card, .panel, .table-wrap { box-shadow:none; break-inside:avoid; }
+      .notice { break-inside:avoid; }
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="topline">
+      <div class="brand"><span class="mark">GX</span> Data Quality Office</div>
+      <span class="tag">WEEK 2 · DAY 6</span>
+    </div>
+
+    <header>
+      <div class="eyebrow">Great Expectations · Validation Report</div>
+      <h1>Sales Data Quality<br>Validation</h1>
+      <p>Quality assessment for the sales dataset using automated expectations and the six DAMA-DMBOK data quality dimensions.</p>
+      <div class="meta">
+        <span><strong>Dataset:</strong> data/sales_data.csv</span>
+        <span><strong>Producer:</strong> Self</span>
+        <span><strong>Consumer:</strong> BI Dashboard</span>
+        <span><strong>Report status:</strong> Template — not yet validated</span>
+      </div>
+    </header>
+
+    <div class="notice">
+      <strong>Template notice:</strong> The values below are placeholders, not validation results. Run your Great Expectations checks and update this report with the actual results before submitting it.
+    </div>
+
+    <div class="section-head">
+      <div><h2>Validation overview</h2><div class="sub">Replace pending values after running the validation suite.</div></div>
+      <span class="tag">Execution: Pending</span>
+    </div>
+    <section class="grid" aria-label="Validation metrics">
+      <article class="card"><div class="metric-label">Overall quality score</div><div class="metric pending">Pending</div><div class="metric-note">Calculated from dimension scores</div></article>
+      <article class="card"><div class="metric-label">Expectations evaluated</div><div class="metric">0 / 8</div><div class="metric-note">Update after validation run</div></article>
+      <article class="card"><div class="metric-label">Successful checks</div><div class="metric pending">Pending</div><div class="metric-note">Actual passed expectations</div></article>
+      <article class="card"><div class="metric-label">Failed checks</div><div class="metric pending">Pending</div><div class="metric-note">Actual failed expectations</div></article>
+    </section>
+
+    <div class="section-head"><div><h2>DAMA quality dimensions</h2><div class="sub">Six dimensions used to assess the sales dataset.</div></div></div>
+    <section class="two-col">
+      <div class="panel">
+        <h3>Dimension scorecard</h3>
+        <div class="sub">Bars remain at zero until actual scores are entered.</div>
+        <div class="bar-row"><span>Completeness</span><div class="track"><div class="fill"></div></div><span class="bar-value">Pending</span></div>
+        <div class="bar-row"><span>Accuracy</span><div class="track"><div class="fill"></div></div><span class="bar-value">Pending</span></div>
+        <div class="bar-row"><span>Consistency</span><div class="track"><div class="fill"></div></div><span class="bar-value">Pending</span></div>
+        <div class="bar-row"><span>Timeliness</span><div class="track"><div class="fill"></div></div><span class="bar-value">Pending</span></div>
+        <div class="bar-row"><span>Uniqueness</span><div class="track"><div class="fill"></div></div><span class="bar-value">Pending</span></div>
+        <div class="bar-row"><span>Validity</span><div class="track"><div class="fill"></div></div><span class="bar-value">Pending</span></div>
+        <div class="legend"><span><i class="dot green"></i>Passed</span><span><i class="dot red"></i>Failed</span><span><i class="dot amber"></i>Not evaluated</span></div>
+      </div>
+      <div class="panel">
+        <h3>Assessment definitions</h3>
+        <div class="sub">What each dimension means for this dataset.</div>
+        <div class="checklist" style="grid-template-columns:1fr">
+          <div class="check"><strong>Completeness</strong><p>Required fields such as Order_ID, Customer_ID and Order_Date are populated.</p></div>
+          <div class="check"><strong>Accuracy</strong><p>Numeric values and business calculations are plausible and correct.</p></div>
+          <div class="check"><strong>Consistency</strong><p>Related fields follow agreed business rules, including sales and profit logic.</p></div>
+          <div class="check"><strong>Timeliness</strong><p>Data is refreshed within the agreed data delivery SLA.</p></div>
+          <div class="check"><strong>Uniqueness</strong><p>Order_ID identifies one order record without unintended duplicates.</p></div>
+          <div class="check"><strong>Validity</strong><p>Dates, numeric ranges and categorical values follow defined formats.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <div class="section-head"><div><h2>Expectation results</h2><div class="sub">Suggested checks for the 13 columns in sales_data.csv.</div></div></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>#</th><th>Column</th><th>Expectation / business rule</th><th>Dimension</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>01</td><td><code>Order_ID</code></td><td>Values must not be null.</td><td>Completeness</td><td><span class="status pending">PENDING</span></td></tr>
+          <tr><td>02</td><td><code>Customer_ID</code></td><td>Values must not be null.</td><td>Completeness</td><td><span class="status pending">PENDING</span></td></tr>
+          <tr><td>03</td><td><code>Order_ID</code></td><td>Values must be unique.</td><td>Uniqueness</td><td><span class="status pending">PENDING</span></td></tr>
+          <tr><td>04</td><td><code>Quantity</code></td><td>Values must be greater than or equal to 1.</td><td>Validity</td><td><span class="status pending">PENDING</span></td></tr>
+          <tr><td>05</td><td><code>Unit_Price</code></td><td>Values must be greater than or equal to 0.</td><td>Validity</td><td><span class="status pending">PENDING</span></td></tr>
+          <tr><td>06</td><td><code>Discount_Percent</code></td><td>Values must be between 0 and 100.</td><td>Validity</td><td><span class="status pending">PENDING</span></td></tr>
+          <tr><td>07</td><td><code>Sales_Amount</code></td><td>Values must be greater than or equal to 0.</td><td>Accuracy / Validity</td><td><span class="status pending">PENDING</span></td></tr>
+          <tr><td>08</td><td><code>Order_Date</code></td><td>Values must be valid dates and not null.</td><td>Validity / Completeness</td><td><span class="status pending">PENDING</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section-head"><div><h2>Data quality issue log</h2><div class="sub">Record issues found during profiling and validation.</div></div></div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Issue ID</th><th>Issue description</th><th>Severity</th><th>Records affected</th><th>Resolution</th><th>Status</th></tr></thead>
+        <tbody>
+          <tr><td>DQ-001</td><td>Missing required values</td><td>To assess</td><td>Pending</td><td>Investigate source; fill or quarantine based on business rules.</td><td><span class="status pending">OPEN</span></td></tr>
+          <tr><td>DQ-002</td><td>Duplicate order identifiers</td><td>To assess</td><td>Pending</td><td>Confirm duplicate meaning before removing records.</td><td><span class="status pending">OPEN</span></td></tr>
+          <tr><td>DQ-003</td><td>Out-of-range numeric values</td><td>To assess</td><td>Pending</td><td>Validate with the data producer and correct at source where possible.</td><td><span class="status pending">OPEN</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="section-head"><div><h2>Recommended next actions</h2><div class="sub">Complete these steps before publishing the report.</div></div></div>
+    <section class="grid">
+      <article class="card"><div class="metric-label">01 · Profile</div><h3>Inspect source data</h3><div class="metric-note">Capture row count, null counts, duplicate counts and data types.</div></article>
+      <article class="card"><div class="metric-label">02 · Validate</div><h3>Run expectations</h3><div class="metric-note">Execute the eight checks and save the validation results.</div></article>
+      <article class="card"><div class="metric-label">03 · Investigate</div><h3>Review failures</h3><div class="metric-note">Test three intentional data-quality errors and confirm they are detected.</div></article>
+      <article class="card"><div class="metric-label">04 · Report</div><h3>Update scorecard</h3><div class="metric-note">Enter real results, calculate scores and document remediation.</div></article>
+    </section>
+
+    <div class="section-head"><div><h2>Governance notes</h2><div class="sub">Data protection and ownership considerations.</div></div></div>
+    <div class="panel">
+      <p><strong>Customer_ID:</strong> Treat as a confidential internal identifier. Mask it in shared dashboards and restrict access. Confirm its formal PII classification against the organisation's policy.</p>
+      <p><strong>Data contract:</strong> Refer to <code>data-contract-sales.yaml</code> for the producer, BI dashboard consumer, field definitions and quality rules.</p>
+      <p><strong>Timeliness:</strong> The contract's refresh SLA should be monitored using actual ingestion or refresh timestamps. Order_Date alone does not prove data freshness.</p>
+    </div>
+
+    <footer class="footer">
+      <span>Prepared for Cynaris Internship · Week 2 / Day 6</span>
+      <span>Report type: HTML template · Update after validation</span>
+    </footer>
+  </main>
+</body>
+</html>
