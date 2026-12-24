@@ -1,0 +1,201 @@
+﻿Order_ID,Order_Date,Order_Time,City,State,Outlet_ID,Outlet_Type,Outlet_Size,Item_ID,Item_Identifier,Item_Type,Item_Fat_Content,Item_Visibility,Item_Weight,Item_MRP,Quantity,Discount_Percent,Sales,Delivery_Fee,Total_Amount,Rating,Delivery_Time_Min,Payment_Method,Order_Status,Customer_Type
+BLK2506100001,2025-06-10,14:51,Bengaluru,Karnataka,OUT002,Dark Store,Large,ITM0001,SKU8033,Frozen Foods,Low Fat,0.093,4.56,79.33,1,30,55.53,25.0,80.53,5.0,35,Debit Card,Delivered,Premium
+BLK2503240002,2025-03-24,08:33,Chennai,Tamil Nadu,OUT015,Hyperlocal Hub,Small,ITM0002,SKU4274,Bakery,Low Fat,0.195,8.94,541.41,7,15,3221.39,0.0,3221.39,4.0,11,Debit Card,Delivered,New
+BLK2509070003,2025-09-07,22:44,Chennai,Tamil Nadu,OUT002,Mini Store,Large,ITM0003,SKU9461,Dairy,Low Fat,0.058,4.81,225.27,3,10,608.23,30.0,638.23,3.0,32,UPI,Delivered,Premium
+BLK2504250004,2025-04-25,20:49,Kolkata,West Bengal,OUT003,Hyperlocal Hub,Medium,ITM0004,SKU5243,Frozen Foods,Non-Edible,0.197,0.17,264.11,4,10,950.8,25.0,975.8,3.0,52,Credit Card,Delivered,Premium
+BLK2507270005,2025-07-27,07:08,Chennai,Tamil Nadu,OUT010,Hyperlocal Hub,Small,ITM0005,SKU6424,Bakery,Regular,0.14,5.58,441.09,2,15,749.85,0.0,749.85,5.0,38,Credit Card,Delivered,Returning
+BLK2505300006,2025-05-30,23:51,Ahmedabad,Gujarat,OUT009,Mini Store,Medium,ITM0006,SKU4761,Beverages,Non-Edible,0.166,7.86,56.73,1,10,51.06,10.0,61.06,5.0,14,Credit Card,Delivered,New
+BLK2502020007,2025-02-02,20:43,Pune,Maharashtra,OUT007,Hyperlocal Hub,Medium,ITM0007,SKU6464,Fruits & Vegetables,Low Fat,0.076,3.87,121.6,5,15,516.8,15.0,531.8,5.0,34,Wallet,Delivered,New
+BLK2512180008,2025-12-18,13:54,Pune,Maharashtra,OUT007,Mini Store,Large,ITM0008,SKU2148,Dairy,Low Fat,0.025,2.8,187.5,4,30,525.0,25.0,550.0,5.0,49,Cash,Delivered,New
+BLK2507310009,2025-07-31,16:10,Jaipur,Rajasthan,OUT009,Hyperlocal Hub,Medium,ITM0009,SKU8081,Snacks,Regular,0.022,6.53,497.87,4,20,1593.18,30.0,1623.18,5.0,15,UPI,Delivered,Returning
+BLK2502220010,2025-02-22,18:06,Hyderabad,Telangana,OUT009,Mini Store,Medium,ITM0010,SKU5203,Snacks,Non-Edible,0.24,0.33,127.47,2,25,191.2,20.0,211.2,4.0,40,UPI,Delivered,New
+BLK2506290011,2025-06-29,14:56,Mumbai,Maharashtra,OUT007,Dark Store,Large,ITM0011,SKU5884,Bakery,Regular,0.207,0.31,318.3,2,5,604.77,20.0,624.77,4.0,53,Credit Card,Delivered,Returning
+BLK2509030012,2025-09-03,09:16,Pune,Maharashtra,OUT004,Mini Store,Medium,ITM0012,SKU3789,Dairy,Non-Edible,0.139,0.47,478.01,2,20,764.82,20.0,784.82,5.0,59,Debit Card,Delivered,Premium
+BLK2512140013,2025-12-14,17:17,Ahmedabad,Gujarat,OUT007,Dark Store,Large,ITM0013,SKU8609,Snacks,Non-Edible,0.223,9.92,181.26,5,30,634.41,20.0,654.41,2.0,23,Credit Card,Delivered,Premium
+BLK2504260014,2025-04-26,07:46,Hyderabad,Telangana,OUT015,Dark Store,Large,ITM0014,SKU9026,Household,Regular,0.032,2.49,255.4,3,0,766.2,20.0,786.2,4.0,8,Cash,Delivered,New
+BLK2511160015,2025-11-16,07:11,Pune,Maharashtra,OUT001,Dark Store,Large,ITM0015,SKU9722,Household,Regular,0.034,2.37,509.77,2,30,713.68,10.0,723.68,3.0,57,Credit Card,Delivered,Returning
+BLK2508010016,2025-08-01,14:11,Ahmedabad,Gujarat,OUT014,Dark Store,Medium,ITM0016,SKU5574,Personal Care,Low Fat,0.076,4.04,470.71,7,20,2635.98,25.0,2660.98,3.0,38,Credit Card,Delivered,Premium
+BLK2512040017,2025-12-04,15:01,Chennai,Tamil Nadu,OUT015,Hyperlocal Hub,Large,ITM0017,SKU4888,Beverages,Low Fat,0.233,6.0,419.4,5,0,2097.0,20.0,2117.0,4.0,8,Cash,Delivered,Premium
+BLK2502090018,2025-02-09,11:49,Lucknow,Uttar Pradesh,OUT010,Hyperlocal Hub,Medium,ITM0018,SKU2023,Fruits & Vegetables,Low Fat,0.094,4.18,166.56,2,15,283.15,25.0,308.15,5.0,47,Wallet,Delivered,Premium
+BLK2504010019,2025-04-01,11:14,Mumbai,Maharashtra,OUT003,Hyperlocal Hub,Small,ITM0019,SKU9236,Bakery,Non-Edible,0.078,8.26,534.44,7,0,3741.08,25.0,3766.08,5.0,26,Debit Card,Delivered,New
+BLK2502260020,2025-02-26,14:06,Hyderabad,Telangana,OUT011,Hyperlocal Hub,Medium,ITM0020,SKU7623,Beverages,Non-Edible,0.08,4.0,54.9,4,5,208.62,0.0,208.62,5.0,35,Cash,Delivered,Premium
+BLK2503080021,2025-03-08,22:14,Chennai,Tamil Nadu,OUT008,Dark Store,Small,ITM0021,SKU4636,Fruits & Vegetables,Non-Edible,0.209,1.11,379.88,2,10,683.78,10.0,693.78,4.0,57,Cash,Delivered,New
+BLK2511260022,2025-11-26,11:58,Lucknow,Uttar Pradesh,OUT009,Hyperlocal Hub,Medium,ITM0022,SKU8056,Staples,Low Fat,0.215,5.19,511.07,3,15,1303.23,25.0,1328.23,3.0,51,Cash,Delivered,Returning
+BLK2502210023,2025-02-21,14:28,Mumbai,Maharashtra,OUT006,Hyperlocal Hub,Large,ITM0023,SKU7036,Beverages,Non-Edible,0.075,6.89,166.52,2,10,299.74,15.0,314.74,4.0,30,Wallet,Delivered,Returning
+BLK2507150024,2025-07-15,23:50,Jaipur,Rajasthan,OUT012,Mini Store,Large,ITM0024,SKU9269,Snacks,Regular,0.174,2.1,526.77,4,15,1791.02,20.0,1811.02,4.0,17,Wallet,Delivered,Returning
+BLK2509220025,2025-09-22,16:05,Kolkata,West Bengal,OUT012,Dark Store,Small,ITM0025,SKU7495,Fruits & Vegetables,Low Fat,0.237,7.97,106.57,4,30,298.4,30.0,328.4,5.0,31,UPI,Delivered,New
+BLK2503040026,2025-03-04,09:33,Chennai,Tamil Nadu,OUT008,Hyperlocal Hub,Small,ITM0026,SKU8072,Personal Care,Regular,0.233,6.04,313.57,1,15,266.53,20.0,286.53,5.0,35,Cash,Delivered,New
+BLK2506020027,2025-06-02,22:46,Delhi,Delhi,OUT006,Hyperlocal Hub,Small,ITM0027,SKU1776,Personal Care,Non-Edible,0.04,3.21,230.19,2,25,345.28,25.0,370.28,4.0,50,Debit Card,Delivered,Returning
+BLK2509240028,2025-09-24,09:33,Jaipur,Rajasthan,OUT011,Dark Store,Large,ITM0028,SKU8900,Snacks,Low Fat,0.031,9.52,511.59,7,15,3043.96,30.0,3073.96,5.0,8,UPI,Delivered,New
+BLK2509080029,2025-09-08,16:00,Delhi,Delhi,OUT005,Mini Store,Small,ITM0029,SKU4517,Household,Non-Edible,0.196,9.19,540.0,1,10,486.0,15.0,501.0,4.0,8,UPI,Delivered,Premium
+BLK2511020030,2025-11-02,07:06,Kolkata,West Bengal,OUT001,Hyperlocal Hub,Large,ITM0030,SKU8274,Beverages,Regular,0.037,2.48,439.38,5,20,1757.52,30.0,1787.52,5.0,53,UPI,Delivered,Premium
+BLK2501140031,2025-01-14,07:00,Mumbai,Maharashtra,OUT001,Dark Store,Large,ITM0031,SKU8614,Personal Care,Non-Edible,0.232,8.03,401.73,2,20,642.77,0.0,642.77,5.0,20,Wallet,Delivered,Premium
+BLK2503150032,2025-03-15,08:07,Delhi,Delhi,OUT012,Dark Store,Large,ITM0032,SKU5702,Fruits & Vegetables,Non-Edible,0.068,2.01,489.47,5,15,2080.25,20.0,2100.25,3.0,51,Cash,Delivered,Returning
+BLK2508130033,2025-08-13,07:02,Chennai,Tamil Nadu,OUT015,Dark Store,Medium,ITM0033,SKU8853,Fruits & Vegetables,Low Fat,0.196,4.64,467.03,2,5,887.36,30.0,917.36,3.0,27,Debit Card,Delivered,New
+BLK2504200034,2025-04-20,14:34,Mumbai,Maharashtra,OUT007,Hyperlocal Hub,Small,ITM0034,SKU9529,Meat & Seafood,Regular,0.031,4.79,429.02,4,30,1201.26,25.0,1226.26,4.0,44,UPI,Delivered,New
+BLK2508120035,2025-08-12,13:38,Kolkata,West Bengal,OUT001,Dark Store,Small,ITM0035,SKU1857,Bakery,Low Fat,0.119,4.24,277.53,7,5,1845.57,15.0,1860.57,4.0,56,Credit Card,Delivered,Returning
+BLK2508250036,2025-08-25,16:39,Chennai,Tamil Nadu,OUT006,Mini Store,Large,ITM0036,SKU2154,Frozen Foods,Non-Edible,0.184,5.18,516.08,5,15,2193.34,10.0,2203.34,5.0,35,Wallet,Delivered,Returning
+BLK2510190037,2025-10-19,11:18,Jaipur,Rajasthan,OUT001,Mini Store,Small,ITM0037,SKU7576,Household,Regular,0.084,2.88,331.31,4,0,1325.24,30.0,1355.24,5.0,51,UPI,Delivered,Premium
+BLK2510290038,2025-10-29,19:51,Ahmedabad,Gujarat,OUT015,Mini Store,Small,ITM0038,SKU7934,Fruits & Vegetables,Non-Edible,0.193,9.96,116.78,3,15,297.79,15.0,312.79,4.0,34,UPI,Delivered,Premium
+BLK2508220039,2025-08-22,12:00,Jaipur,Rajasthan,OUT015,Hyperlocal Hub,Large,ITM0039,SKU6857,Snacks,Regular,0.21,5.6,350.81,5,5,1666.35,10.0,1676.35,5.0,56,Debit Card,Delivered,Returning
+BLK2501300040,2025-01-30,21:45,Lucknow,Uttar Pradesh,OUT001,Dark Store,Medium,ITM0040,SKU9959,Snacks,Low Fat,0.074,2.41,315.68,1,5,299.9,15.0,314.9,5.0,57,Cash,Delivered,Returning
+BLK2503300041,2025-03-30,21:50,Bengaluru,Karnataka,OUT006,Hyperlocal Hub,Large,ITM0041,SKU3979,Fruits & Vegetables,Low Fat,0.085,5.44,428.96,6,20,2059.01,20.0,2079.01,2.0,46,Debit Card,Delivered,Premium
+BLK2507040042,2025-07-04,14:54,Kolkata,West Bengal,OUT002,Mini Store,Medium,ITM0042,SKU4523,Staples,Regular,0.229,4.05,555.67,3,10,1500.31,20.0,1520.31,4.0,35,UPI,Delivered,Returning
+BLK2501100043,2025-01-10,17:55,Pune,Maharashtra,OUT011,Hyperlocal Hub,Medium,ITM0043,SKU8910,Dairy,Low Fat,0.245,6.37,213.75,5,15,908.44,15.0,923.44,4.0,17,Wallet,Delivered,Premium
+BLK2509210044,2025-09-21,11:57,Kolkata,West Bengal,OUT009,Dark Store,Large,ITM0044,SKU2385,Meat & Seafood,Regular,0.242,6.58,566.08,5,0,2830.4,25.0,2855.4,4.0,42,Wallet,Delivered,Premium
+BLK2505070045,2025-05-07,07:07,Ahmedabad,Gujarat,OUT015,Mini Store,Small,ITM0045,SKU2997,Frozen Foods,Low Fat,0.199,4.17,509.73,3,15,1299.81,0.0,1299.81,4.0,25,Debit Card,Returned,Premium
+BLK2510280046,2025-10-28,11:02,Mumbai,Maharashtra,OUT012,Mini Store,Large,ITM0046,SKU4435,Meat & Seafood,Regular,0.185,8.67,50.68,1,0,50.68,15.0,65.68,5.0,42,Wallet,Delivered,New
+BLK2511100047,2025-11-10,14:00,Hyderabad,Telangana,OUT011,Mini Store,Medium,ITM0047,SKU8015,Personal Care,Non-Edible,0.213,2.45,446.69,7,0,3126.83,20.0,3146.83,5.0,40,Wallet,Delivered,New
+BLK2505250048,2025-05-25,08:16,Jaipur,Rajasthan,OUT013,Hyperlocal Hub,Medium,ITM0048,SKU5806,Household,Regular,0.075,9.99,138.18,4,0,552.72,30.0,582.72,5.0,30,UPI,Delivered,Returning
+BLK2509130049,2025-09-13,19:35,Hyderabad,Telangana,OUT002,Dark Store,Medium,ITM0049,SKU9667,Meat & Seafood,Low Fat,0.005,2.1,596.64,1,15,507.14,15.0,522.14,4.0,12,Wallet,Delivered,Returning
+BLK2512170050,2025-12-17,23:45,Delhi,Delhi,OUT014,Dark Store,Medium,ITM0050,SKU6578,Bakery,Low Fat,0.186,5.34,199.26,4,25,597.78,20.0,617.78,4.0,55,UPI,Delivered,New
+BLK2504280051,2025-04-28,10:09,Lucknow,Uttar Pradesh,OUT007,Mini Store,Large,ITM0051,SKU3300,Beverages,Non-Edible,0.249,4.81,198.45,3,15,506.05,30.0,536.05,5.0,41,Cash,Delivered,Premium
+BLK2503090052,2025-03-09,09:33,Mumbai,Maharashtra,OUT001,Dark Store,Small,ITM0052,SKU1461,Frozen Foods,Regular,0.027,9.6,431.34,3,30,905.81,0.0,905.81,4.0,15,Debit Card,Delivered,New
+BLK2507080053,2025-07-08,20:18,Ahmedabad,Gujarat,OUT004,Dark Store,Medium,ITM0053,SKU2363,Bakery,Regular,0.099,3.09,90.31,1,10,81.28,0.0,81.28,5.0,31,Credit Card,Delivered,New
+BLK2501010054,2025-01-01,08:30,Delhi,Delhi,OUT004,Hyperlocal Hub,Medium,ITM0054,SKU8768,Staples,Non-Edible,0.061,3.29,229.85,2,10,413.73,15.0,428.73,5.0,36,Credit Card,Delivered,New
+BLK2512060055,2025-12-06,15:02,Jaipur,Rajasthan,OUT014,Hyperlocal Hub,Small,ITM0055,SKU2381,Snacks,Regular,0.048,0.19,468.28,4,5,1779.46,15.0,1794.46,3.0,9,Cash,Delivered,Returning
+BLK2507270056,2025-07-27,10:35,Delhi,Delhi,OUT012,Dark Store,Large,ITM0056,SKU6011,Beverages,Low Fat,0.064,8.57,22.99,5,25,86.21,30.0,116.21,3.0,55,Wallet,Delivered,Returning
+BLK2505120057,2025-05-12,19:48,Ahmedabad,Gujarat,OUT005,Hyperlocal Hub,Medium,ITM0057,SKU4449,Meat & Seafood,Regular,0.008,0.87,523.5,2,15,889.95,10.0,899.95,4.0,41,Cash,Delivered,New
+BLK2509160058,2025-09-16,12:44,Kolkata,West Bengal,OUT011,Dark Store,Large,ITM0058,SKU3384,Frozen Foods,Regular,0.127,1.81,580.71,6,15,2961.62,10.0,2971.62,3.0,43,Wallet,Delivered,New
+BLK2508020059,2025-08-02,13:07,Chennai,Tamil Nadu,OUT001,Mini Store,Medium,ITM0059,SKU9789,Meat & Seafood,Non-Edible,0.074,5.99,574.64,5,15,2442.22,30.0,2472.22,4.0,46,UPI,Delivered,New
+BLK2503260060,2025-03-26,21:52,Bengaluru,Karnataka,OUT011,Hyperlocal Hub,Large,ITM0060,SKU2347,Household,Low Fat,0.19,5.71,404.79,6,15,2064.43,10.0,2074.43,5.0,36,Wallet,Delivered,Returning
+BLK2510180061,2025-10-18,13:31,Ahmedabad,Gujarat,OUT003,Hyperlocal Hub,Small,ITM0061,SKU9278,Fruits & Vegetables,Non-Edible,0.045,9.62,79.27,3,25,178.36,15.0,193.36,5.0,32,Wallet,Delivered,Premium
+BLK2506210062,2025-06-21,21:44,Mumbai,Maharashtra,OUT012,Hyperlocal Hub,Large,ITM0062,SKU7294,Beverages,Non-Edible,0.027,5.74,258.8,5,15,1099.9,30.0,1129.9,5.0,36,Wallet,Delivered,Premium
+BLK2503160063,2025-03-16,14:44,Chennai,Tamil Nadu,OUT006,Mini Store,Medium,ITM0063,SKU4461,Fruits & Vegetables,Low Fat,0.153,3.26,636.91,4,10,2292.88,0.0,2292.88,5.0,41,UPI,Delivered,Returning
+BLK2506200064,2025-06-20,08:11,Chennai,Tamil Nadu,OUT006,Dark Store,Small,ITM0064,SKU5255,Meat & Seafood,Non-Edible,0.062,9.55,268.29,3,5,764.63,15.0,779.63,5.0,10,Debit Card,Delivered,Premium
+BLK2503150065,2025-03-15,23:11,Pune,Maharashtra,OUT015,Hyperlocal Hub,Small,ITM0065,SKU3106,Beverages,Regular,0.124,6.56,315.1,4,5,1197.38,20.0,1217.38,4.0,12,UPI,Delivered,New
+BLK2511160066,2025-11-16,20:54,Pune,Maharashtra,OUT005,Hyperlocal Hub,Large,ITM0066,SKU7685,Frozen Foods,Low Fat,0.025,5.57,638.89,1,30,447.22,30.0,477.22,3.0,57,Debit Card,Delivered,Returning
+BLK2504030067,2025-04-03,14:09,Chennai,Tamil Nadu,OUT007,Dark Store,Small,ITM0067,SKU6429,Dairy,Non-Edible,0.193,7.62,388.06,1,20,310.45,30.0,340.45,4.0,52,Debit Card,Delivered,New
+BLK2502060068,2025-02-06,13:15,Mumbai,Maharashtra,OUT011,Hyperlocal Hub,Medium,ITM0068,SKU5813,Staples,Low Fat,0.219,8.53,133.08,2,10,239.54,30.0,269.54,4.0,54,Cash,Delivered,New
+BLK2502280069,2025-02-28,07:56,Pune,Maharashtra,OUT009,Mini Store,Small,ITM0069,SKU2642,Beverages,Non-Edible,0.034,4.4,509.74,1,15,433.28,30.0,463.28,4.0,28,UPI,Delivered,Returning
+BLK2503010070,2025-03-01,13:33,Lucknow,Uttar Pradesh,OUT005,Hyperlocal Hub,Medium,ITM0070,SKU5757,Meat & Seafood,Low Fat,0.117,6.12,179.51,7,0,1256.57,10.0,1266.57,5.0,8,Cash,Delivered,New
+BLK2510260071,2025-10-26,20:44,Lucknow,Uttar Pradesh,OUT006,Dark Store,Large,ITM0071,SKU6735,Meat & Seafood,Non-Edible,0.156,7.97,116.31,3,25,261.7,15.0,276.7,2.0,57,Wallet,Delivered,New
+BLK2506090072,2025-06-09,11:38,Mumbai,Maharashtra,OUT002,Mini Store,Medium,ITM0072,SKU2378,Meat & Seafood,Non-Edible,0.158,1.61,645.82,6,10,3487.43,0.0,3487.43,4.0,50,Cash,Delivered,New
+BLK2506180073,2025-06-18,12:39,Delhi,Delhi,OUT011,Hyperlocal Hub,Medium,ITM0073,SKU3606,Frozen Foods,Non-Edible,0.011,8.48,317.85,5,30,1112.47,20.0,1132.47,3.0,12,Cash,Delivered,Premium
+BLK2507130074,2025-07-13,19:39,Mumbai,Maharashtra,OUT009,Hyperlocal Hub,Large,ITM0074,SKU3973,Meat & Seafood,Low Fat,0.128,7.23,616.95,2,10,1110.51,10.0,1120.51,4.0,55,UPI,Delivered,Returning
+BLK2505290075,2025-05-29,14:26,Delhi,Delhi,OUT001,Dark Store,Large,ITM0075,SKU9456,Snacks,Non-Edible,0.05,3.33,77.79,2,20,124.46,0.0,124.46,5.0,24,Cash,Delivered,New
+BLK2502170076,2025-02-17,21:16,Ahmedabad,Gujarat,OUT009,Mini Store,Medium,ITM0076,SKU7709,Personal Care,Regular,0.238,7.04,198.62,6,20,0.0,0.0,0.0,3.0,58,Credit Card,Cancelled,Returning
+BLK2512230077,2025-12-23,15:23,Bengaluru,Karnataka,OUT007,Dark Store,Small,ITM0077,SKU8708,Snacks,Low Fat,0.214,9.37,34.63,4,10,124.67,25.0,149.67,5.0,27,Cash,Delivered,Returning
+BLK2505020078,2025-05-02,20:14,Delhi,Delhi,OUT012,Mini Store,Medium,ITM0078,SKU7297,Personal Care,Regular,0.121,7.65,602.04,3,25,1354.59,30.0,1384.59,5.0,60,Cash,Returned,Returning
+BLK2504050079,2025-04-05,14:35,Kolkata,West Bengal,OUT001,Dark Store,Large,ITM0079,SKU3110,Beverages,Regular,0.2,3.43,157.88,3,25,355.23,15.0,370.23,3.0,27,Cash,Delivered,Premium
+BLK2505230080,2025-05-23,14:59,Kolkata,West Bengal,OUT015,Mini Store,Large,ITM0080,SKU3244,Dairy,Regular,0.035,0.79,117.0,3,10,315.9,10.0,325.9,5.0,23,Debit Card,Delivered,Premium
+BLK2502100081,2025-02-10,19:49,Mumbai,Maharashtra,OUT010,Dark Store,Medium,ITM0081,SKU1953,Personal Care,Regular,0.25,9.92,286.8,5,15,1218.9,10.0,1228.9,5.0,50,Cash,Delivered,Premium
+BLK2504270082,2025-04-27,12:27,Hyderabad,Telangana,OUT013,Mini Store,Small,ITM0082,SKU3116,Meat & Seafood,Non-Edible,0.105,8.23,52.39,2,20,83.82,15.0,98.82,5.0,44,Cash,Delivered,Premium
+BLK2511220083,2025-11-22,11:08,Hyderabad,Telangana,OUT001,Hyperlocal Hub,Large,ITM0083,SKU1889,Bakery,Regular,0.11,0.11,80.54,4,5,306.05,30.0,336.05,2.0,35,Credit Card,Delivered,Returning
+BLK2503030084,2025-03-03,07:08,Jaipur,Rajasthan,OUT006,Dark Store,Large,ITM0084,SKU2813,Staples,Low Fat,0.065,7.4,538.57,1,15,457.78,30.0,487.78,3.0,30,Debit Card,Delivered,Premium
+BLK2505150085,2025-05-15,13:13,Jaipur,Rajasthan,OUT003,Hyperlocal Hub,Large,ITM0085,SKU8682,Bakery,Regular,0.1,8.25,493.44,5,0,2467.2,10.0,2477.2,3.0,16,Wallet,Delivered,Returning
+BLK2505240086,2025-05-24,10:52,Hyderabad,Telangana,OUT005,Hyperlocal Hub,Medium,ITM0086,SKU4455,Bakery,Non-Edible,0.142,7.37,569.9,7,5,3789.83,30.0,3819.83,5.0,58,Credit Card,Delivered,Premium
+BLK2501190087,2025-01-19,22:36,Delhi,Delhi,OUT009,Dark Store,Medium,ITM0087,SKU2462,Fruits & Vegetables,Regular,0.068,3.92,183.92,3,10,496.58,15.0,511.58,5.0,26,Debit Card,Delivered,Returning
+BLK2501250088,2025-01-25,13:00,Kolkata,West Bengal,OUT008,Mini Store,Small,ITM0088,SKU4060,Personal Care,Regular,0.234,4.81,583.54,1,15,496.01,10.0,506.01,5.0,13,Debit Card,Delivered,Returning
+BLK2509060089,2025-09-06,07:12,Delhi,Delhi,OUT013,Dark Store,Small,ITM0089,SKU5725,Dairy,Low Fat,0.091,3.27,150.4,7,10,947.52,0.0,947.52,3.0,42,Credit Card,Delivered,New
+BLK2503160090,2025-03-16,20:53,Ahmedabad,Gujarat,OUT002,Dark Store,Large,ITM0090,SKU7227,Personal Care,Low Fat,0.189,8.54,82.89,1,0,82.89,30.0,112.89,5.0,29,UPI,Delivered,Premium
+BLK2505270091,2025-05-27,08:19,Delhi,Delhi,OUT008,Hyperlocal Hub,Medium,ITM0091,SKU8246,Fruits & Vegetables,Low Fat,0.243,4.99,383.42,4,20,1226.94,30.0,1256.94,5.0,25,Cash,Delivered,Returning
+BLK2504280092,2025-04-28,10:11,Delhi,Delhi,OUT007,Hyperlocal Hub,Large,ITM0092,SKU7573,Dairy,Low Fat,0.232,6.37,565.67,7,15,3365.74,0.0,3365.74,4.0,31,Cash,Delivered,New
+BLK2507270093,2025-07-27,13:27,Mumbai,Maharashtra,OUT002,Hyperlocal Hub,Medium,ITM0093,SKU8768,Bakery,Regular,0.181,1.74,369.27,3,10,997.03,20.0,1017.03,4.0,36,Cash,Delivered,Returning
+BLK2504040094,2025-04-04,15:49,Jaipur,Rajasthan,OUT006,Hyperlocal Hub,Small,ITM0094,SKU6548,Frozen Foods,Regular,0.145,9.25,396.36,7,20,2219.62,30.0,2249.62,5.0,52,Wallet,Delivered,Premium
+BLK2501100095,2025-01-10,12:44,Ahmedabad,Gujarat,OUT005,Hyperlocal Hub,Medium,ITM0095,SKU1524,Household,Regular,0.094,8.8,332.74,2,10,598.93,30.0,628.93,5.0,57,Cash,Delivered,New
+BLK2507010096,2025-07-01,10:32,Delhi,Delhi,OUT014,Mini Store,Large,ITM0096,SKU5547,Frozen Foods,Low Fat,0.026,3.81,627.06,2,25,940.59,30.0,970.59,5.0,58,Credit Card,Delivered,Returning
+BLK2508100097,2025-08-10,22:25,Kolkata,West Bengal,OUT005,Dark Store,Small,ITM0097,SKU9459,Meat & Seafood,Low Fat,0.219,3.11,283.1,7,0,1981.7,15.0,1996.7,5.0,11,Debit Card,Delivered,Returning
+BLK2503010098,2025-03-01,17:40,Delhi,Delhi,OUT004,Mini Store,Medium,ITM0098,SKU2671,Personal Care,Regular,0.048,1.48,409.79,1,0,409.79,15.0,424.79,4.0,57,Debit Card,Delivered,Premium
+BLK2510230099,2025-10-23,14:58,Hyderabad,Telangana,OUT007,Mini Store,Large,ITM0099,SKU5306,Bakery,Non-Edible,0.134,0.46,430.55,2,25,645.83,0.0,645.83,4.0,15,Cash,Delivered,New
+BLK2504210100,2025-04-21,15:54,Mumbai,Maharashtra,OUT013,Dark Store,Large,ITM0100,SKU8840,Frozen Foods,Low Fat,0.134,1.64,609.6,3,25,1371.6,0.0,1371.6,2.0,8,Cash,Delivered,Returning
+BLK2501240101,2025-01-24,09:58,Jaipur,Rajasthan,OUT014,Dark Store,Large,ITM0101,SKU6571,Bakery,Non-Edible,0.208,7.11,139.3,3,10,376.11,10.0,386.11,3.0,43,Credit Card,Returned,Premium
+BLK2510180102,2025-10-18,12:32,Kolkata,West Bengal,OUT007,Dark Store,Medium,ITM0102,SKU2026,Dairy,Regular,0.091,3.92,586.32,3,30,1231.27,20.0,1251.27,4.0,32,Cash,Delivered,New
+BLK2506120103,2025-06-12,10:55,Chennai,Tamil Nadu,OUT004,Hyperlocal Hub,Large,ITM0103,SKU1365,Frozen Foods,Regular,0.234,5.21,42.16,6,5,240.31,20.0,260.31,5.0,51,Debit Card,Delivered,New
+BLK2501240104,2025-01-24,09:11,Pune,Maharashtra,OUT013,Mini Store,Large,ITM0104,SKU2148,Dairy,Low Fat,0.216,6.22,594.84,2,15,1011.23,20.0,1031.23,3.0,34,UPI,Delivered,New
+BLK2506090105,2025-06-09,17:56,Delhi,Delhi,OUT010,Hyperlocal Hub,Small,ITM0105,SKU7907,Beverages,Non-Edible,0.109,6.76,505.59,6,15,2578.51,15.0,2593.51,4.0,17,Wallet,Delivered,New
+BLK2503100106,2025-03-10,20:06,Jaipur,Rajasthan,OUT008,Hyperlocal Hub,Small,ITM0106,SKU7604,Meat & Seafood,Low Fat,0.106,4.83,347.32,5,15,1476.11,15.0,1491.11,5.0,13,Credit Card,Delivered,New
+BLK2501190107,2025-01-19,17:58,Jaipur,Rajasthan,OUT010,Mini Store,Medium,ITM0107,SKU2737,Personal Care,Non-Edible,0.108,7.84,584.96,1,15,497.22,15.0,512.22,5.0,46,Cash,Delivered,Returning
+BLK2508300108,2025-08-30,20:40,Pune,Maharashtra,OUT012,Mini Store,Large,ITM0108,SKU4146,Snacks,Regular,0.055,4.65,253.67,7,10,1598.12,30.0,1628.12,4.0,10,Credit Card,Delivered,New
+BLK2509300109,2025-09-30,10:53,Pune,Maharashtra,OUT005,Hyperlocal Hub,Large,ITM0109,SKU2525,Personal Care,Non-Edible,0.221,5.34,89.76,6,30,376.99,10.0,386.99,3.0,28,Wallet,Delivered,New
+BLK2506240110,2025-06-24,20:08,Jaipur,Rajasthan,OUT002,Mini Store,Large,ITM0110,SKU1980,Snacks,Non-Edible,0.196,4.86,214.25,3,5,610.61,10.0,620.61,5.0,15,Credit Card,Delivered,Returning
+BLK2503290111,2025-03-29,12:21,Delhi,Delhi,OUT005,Dark Store,Medium,ITM0111,SKU7308,Staples,Regular,0.034,2.8,314.52,2,10,566.14,10.0,576.14,5.0,17,Wallet,Delivered,Returning
+BLK2510060112,2025-10-06,08:55,Ahmedabad,Gujarat,OUT014,Mini Store,Medium,ITM0112,SKU7841,Beverages,Regular,0.198,9.1,425.09,3,25,956.45,15.0,971.45,5.0,31,Cash,Returned,New
+BLK2506300113,2025-06-30,15:24,Chennai,Tamil Nadu,OUT012,Hyperlocal Hub,Large,ITM0113,SKU2066,Bakery,Non-Edible,0.249,8.49,367.86,4,25,1103.58,20.0,1123.58,3.0,18,UPI,Delivered,New
+BLK2504080114,2025-04-08,20:36,Hyderabad,Telangana,OUT003,Hyperlocal Hub,Medium,ITM0114,SKU1534,Bakery,Non-Edible,0.237,0.67,237.12,5,15,1007.76,30.0,1037.76,3.0,19,UPI,Delivered,Premium
+BLK2503060115,2025-03-06,10:48,Kolkata,West Bengal,OUT004,Mini Store,Small,ITM0115,SKU1048,Dairy,Low Fat,0.241,2.83,595.37,7,5,3959.21,10.0,3969.21,5.0,30,Wallet,Delivered,Returning
+BLK2510110116,2025-10-11,17:46,Kolkata,West Bengal,OUT015,Hyperlocal Hub,Medium,ITM0116,SKU7559,Beverages,Non-Edible,0.053,0.48,546.13,5,5,2594.12,15.0,2609.12,4.0,27,Cash,Delivered,New
+BLK2509300117,2025-09-30,09:22,Hyderabad,Telangana,OUT010,Dark Store,Medium,ITM0117,SKU6872,Snacks,Low Fat,0.246,6.93,143.16,2,10,257.69,10.0,267.69,5.0,35,Credit Card,Delivered,Premium
+BLK2509240118,2025-09-24,08:45,Bengaluru,Karnataka,OUT005,Mini Store,Large,ITM0118,SKU6726,Beverages,Regular,0.227,7.98,314.99,7,5,2094.68,0.0,2094.68,4.0,20,Cash,Delivered,New
+BLK2502190119,2025-02-19,07:56,Hyderabad,Telangana,OUT003,Dark Store,Small,ITM0119,SKU4534,Beverages,Non-Edible,0.196,6.43,161.55,4,25,484.65,15.0,499.65,2.0,12,Cash,Delivered,Premium
+BLK2503250120,2025-03-25,15:03,Mumbai,Maharashtra,OUT012,Hyperlocal Hub,Medium,ITM0120,SKU1510,Staples,Non-Edible,0.182,9.39,212.65,7,15,1265.27,30.0,1295.27,3.0,14,UPI,Delivered,Returning
+BLK2510270121,2025-10-27,09:44,Ahmedabad,Gujarat,OUT009,Hyperlocal Hub,Large,ITM0121,SKU8182,Frozen Foods,Regular,0.197,4.01,94.24,5,5,447.64,10.0,457.64,4.0,34,Cash,Delivered,Premium
+BLK2507100122,2025-07-10,20:11,Mumbai,Maharashtra,OUT006,Dark Store,Large,ITM0122,SKU2998,Personal Care,Regular,0.119,6.42,625.19,3,20,0.0,0.0,0.0,5.0,28,Debit Card,Cancelled,Returning
+BLK2504140123,2025-04-14,15:47,Kolkata,West Bengal,OUT006,Hyperlocal Hub,Large,ITM0123,SKU9530,Staples,Regular,0.165,6.1,637.39,5,25,2390.21,15.0,2405.21,5.0,18,Debit Card,Delivered,New
+BLK2507250124,2025-07-25,17:29,Ahmedabad,Gujarat,OUT015,Mini Store,Small,ITM0124,SKU5722,Frozen Foods,Non-Edible,0.188,0.6,239.41,4,25,718.23,0.0,718.23,4.0,30,Credit Card,Delivered,Premium
+BLK2503200125,2025-03-20,16:31,Jaipur,Rajasthan,OUT011,Hyperlocal Hub,Medium,ITM0125,SKU1925,Staples,Low Fat,0.186,6.39,174.79,3,5,498.15,25.0,523.15,5.0,31,UPI,Delivered,Returning
+BLK2503150126,2025-03-15,07:53,Bengaluru,Karnataka,OUT014,Hyperlocal Hub,Small,ITM0126,SKU3618,Personal Care,Regular,0.084,9.23,240.23,6,15,1225.17,25.0,1250.17,5.0,16,UPI,Delivered,New
+BLK2501270127,2025-01-27,08:59,Hyderabad,Telangana,OUT010,Mini Store,Medium,ITM0127,SKU9448,Dairy,Non-Edible,0.16,8.83,103.5,1,25,77.62,0.0,77.62,5.0,9,Debit Card,Delivered,Returning
+BLK2506200128,2025-06-20,08:10,Jaipur,Rajasthan,OUT005,Hyperlocal Hub,Small,ITM0128,SKU8933,Snacks,Non-Edible,0.214,6.89,184.24,3,5,525.08,25.0,550.08,5.0,44,Credit Card,Delivered,New
+BLK2509090129,2025-09-09,18:54,Jaipur,Rajasthan,OUT010,Dark Store,Large,ITM0129,SKU6556,Beverages,Non-Edible,0.035,6.27,378.37,1,10,340.53,10.0,350.53,5.0,31,Debit Card,Delivered,Premium
+BLK2506130130,2025-06-13,07:24,Kolkata,West Bengal,OUT013,Hyperlocal Hub,Medium,ITM0130,SKU5863,Fruits & Vegetables,Low Fat,0.19,5.5,160.09,4,10,576.32,0.0,576.32,4.0,52,UPI,Delivered,Returning
+BLK2506290131,2025-06-29,23:31,Jaipur,Rajasthan,OUT014,Hyperlocal Hub,Large,ITM0131,SKU5617,Meat & Seafood,Low Fat,0.118,4.99,484.63,5,0,2423.15,20.0,2443.15,4.0,35,Debit Card,Delivered,New
+BLK2502040132,2025-02-04,16:00,Delhi,Delhi,OUT003,Mini Store,Medium,ITM0132,SKU2756,Beverages,Regular,0.043,9.42,504.62,5,20,2018.48,15.0,2033.48,4.0,59,Credit Card,Delivered,Returning
+BLK2510050133,2025-10-05,09:13,Pune,Maharashtra,OUT004,Hyperlocal Hub,Small,ITM0133,SKU6748,Bakery,Low Fat,0.063,2.94,335.13,2,20,536.21,30.0,566.21,5.0,50,Cash,Delivered,Premium
+BLK2507120134,2025-07-12,12:38,Bengaluru,Karnataka,OUT005,Mini Store,Large,ITM0134,SKU9272,Meat & Seafood,Non-Edible,0.246,4.45,607.75,6,5,3464.17,30.0,3494.17,5.0,19,Debit Card,Delivered,Premium
+BLK2504280135,2025-04-28,17:32,Ahmedabad,Gujarat,OUT006,Mini Store,Small,ITM0135,SKU5791,Beverages,Non-Edible,0.033,3.37,338.47,1,15,287.7,20.0,307.7,5.0,50,Wallet,Delivered,Returning
+BLK2510050136,2025-10-05,23:33,Bengaluru,Karnataka,OUT001,Hyperlocal Hub,Small,ITM0136,SKU1200,Beverages,Non-Edible,0.146,0.64,219.31,2,5,416.69,0.0,416.69,4.0,44,UPI,Delivered,New
+BLK2506120137,2025-06-12,18:26,Chennai,Tamil Nadu,OUT014,Hyperlocal Hub,Small,ITM0137,SKU8273,Personal Care,Low Fat,0.038,5.54,525.73,3,25,1182.89,0.0,1182.89,3.0,39,UPI,Delivered,Premium
+BLK2512140138,2025-12-14,21:29,Hyderabad,Telangana,OUT006,Dark Store,Medium,ITM0138,SKU5892,Household,Low Fat,0.006,7.14,320.66,4,10,1154.38,10.0,1164.38,2.0,13,Credit Card,Delivered,Returning
+BLK2510230139,2025-10-23,10:42,Kolkata,West Bengal,OUT004,Dark Store,Small,ITM0139,SKU2257,Frozen Foods,Non-Edible,0.104,4.6,319.26,1,15,271.37,0.0,271.37,2.0,53,Debit Card,Delivered,Premium
+BLK2512060140,2025-12-06,16:01,Delhi,Delhi,OUT014,Hyperlocal Hub,Small,ITM0140,SKU1600,Beverages,Non-Edible,0.138,9.71,619.72,3,0,1859.16,30.0,1889.16,5.0,18,UPI,Delivered,Returning
+BLK2506020141,2025-06-02,17:34,Ahmedabad,Gujarat,OUT008,Hyperlocal Hub,Large,ITM0141,SKU2173,Personal Care,Non-Edible,0.079,5.15,486.06,4,0,1944.24,0.0,1944.24,5.0,35,UPI,Delivered,Returning
+BLK2503220142,2025-03-22,19:27,Ahmedabad,Gujarat,OUT013,Mini Store,Large,ITM0142,SKU2116,Dairy,Regular,0.155,2.49,482.51,5,5,2291.92,30.0,2321.92,4.0,18,UPI,Delivered,Premium
+BLK2502240143,2025-02-24,14:05,Kolkata,West Bengal,OUT005,Hyperlocal Hub,Medium,ITM0143,SKU3857,Meat & Seafood,Non-Edible,0.212,3.42,234.03,5,0,1170.15,25.0,1195.15,5.0,15,UPI,Delivered,Returning
+BLK2508260144,2025-08-26,10:06,Lucknow,Uttar Pradesh,OUT001,Dark Store,Medium,ITM0144,SKU7209,Meat & Seafood,Low Fat,0.036,2.94,328.24,3,5,935.48,30.0,965.48,5.0,15,Debit Card,Delivered,Returning
+BLK2501120145,2025-01-12,18:36,Mumbai,Maharashtra,OUT007,Dark Store,Medium,ITM0145,SKU8621,Beverages,Low Fat,0.203,4.0,430.34,3,0,1291.02,15.0,1306.02,4.0,25,Credit Card,Delivered,Returning
+BLK2507080146,2025-07-08,19:20,Hyderabad,Telangana,OUT010,Hyperlocal Hub,Large,ITM0146,SKU5514,Fruits & Vegetables,Low Fat,0.072,7.66,83.18,6,20,0.0,0.0,0.0,1.0,59,Credit Card,Cancelled,Premium
+BLK2501160147,2025-01-16,13:26,Ahmedabad,Gujarat,OUT007,Dark Store,Medium,ITM0147,SKU2361,Meat & Seafood,Non-Edible,0.082,8.44,112.45,7,10,708.43,20.0,728.43,1.0,12,Credit Card,Returned,Returning
+BLK2501190148,2025-01-19,19:56,Bengaluru,Karnataka,OUT008,Hyperlocal Hub,Medium,ITM0148,SKU7533,Dairy,Non-Edible,0.065,9.71,337.56,7,0,2362.92,10.0,2372.92,5.0,46,UPI,Delivered,Returning
+BLK2511090149,2025-11-09,21:23,Hyderabad,Telangana,OUT006,Mini Store,Small,ITM0149,SKU5562,Beverages,Non-Edible,0.17,2.08,635.21,3,5,1810.35,20.0,1830.35,2.0,29,Credit Card,Delivered,New
+BLK2505080150,2025-05-08,12:43,Chennai,Tamil Nadu,OUT014,Mini Store,Medium,ITM0150,SKU5980,Snacks,Regular,0.011,3.49,247.62,4,25,742.86,15.0,757.86,3.0,10,Wallet,Delivered,New
+BLK2502170151,2025-02-17,12:48,Kolkata,West Bengal,OUT006,Hyperlocal Hub,Medium,ITM0151,SKU8036,Frozen Foods,Regular,0.13,1.71,402.12,7,20,2251.87,30.0,2281.87,5.0,33,Debit Card,Delivered,Returning
+BLK2512050152,2025-12-05,17:15,Pune,Maharashtra,OUT005,Mini Store,Medium,ITM0152,SKU9820,Fruits & Vegetables,Low Fat,0.095,2.01,88.2,2,5,167.58,0.0,167.58,2.0,26,Credit Card,Delivered,New
+BLK2501100153,2025-01-10,10:12,Pune,Maharashtra,OUT005,Hyperlocal Hub,Large,ITM0153,SKU5309,Fruits & Vegetables,Non-Edible,0.191,7.76,644.21,3,25,1449.47,25.0,1474.47,4.0,57,UPI,Delivered,Returning
+BLK2510220154,2025-10-22,19:18,Hyderabad,Telangana,OUT010,Hyperlocal Hub,Large,ITM0154,SKU8224,Frozen Foods,Low Fat,0.193,0.44,79.44,1,30,55.61,30.0,85.61,3.0,22,Debit Card,Delivered,Premium
+BLK2504110155,2025-04-11,23:24,Pune,Maharashtra,OUT014,Hyperlocal Hub,Medium,ITM0155,SKU7811,Fruits & Vegetables,Regular,0.224,2.78,302.38,6,5,1723.57,0.0,1723.57,4.0,10,Cash,Delivered,Returning
+BLK2504040156,2025-04-04,13:30,Bengaluru,Karnataka,OUT004,Mini Store,Large,ITM0156,SKU6203,Bakery,Non-Edible,0.196,9.7,241.72,1,15,205.46,0.0,205.46,5.0,59,UPI,Delivered,New
+BLK2503040157,2025-03-04,10:49,Ahmedabad,Gujarat,OUT011,Dark Store,Large,ITM0157,SKU1110,Household,Regular,0.15,0.68,185.97,3,25,418.43,20.0,438.43,4.0,28,Debit Card,Delivered,Returning
+BLK2508300158,2025-08-30,13:07,Mumbai,Maharashtra,OUT011,Hyperlocal Hub,Small,ITM0158,SKU7493,Beverages,Non-Edible,0.04,4.48,583.68,3,5,1663.49,30.0,1693.49,5.0,25,Cash,Delivered,Returning
+BLK2506260159,2025-06-26,20:55,Pune,Maharashtra,OUT006,Dark Store,Small,ITM0159,SKU5958,Staples,Non-Edible,0.105,4.58,91.83,7,25,0.0,0.0,0.0,4.0,25,Wallet,Cancelled,New
+BLK2501250160,2025-01-25,17:02,Delhi,Delhi,OUT012,Hyperlocal Hub,Small,ITM0160,SKU9447,Frozen Foods,Low Fat,0.035,8.78,233.58,1,20,186.86,20.0,206.86,5.0,55,Wallet,Delivered,Returning
+BLK2501230161,2025-01-23,14:22,Delhi,Delhi,OUT006,Hyperlocal Hub,Large,ITM0161,SKU1151,Beverages,Low Fat,0.134,3.52,263.13,4,5,999.89,10.0,1009.89,5.0,25,Credit Card,Delivered,Returning
+BLK2507100162,2025-07-10,09:54,Mumbai,Maharashtra,OUT007,Dark Store,Small,ITM0162,SKU7337,Meat & Seafood,Non-Edible,0.141,1.02,56.99,7,10,359.04,25.0,384.04,5.0,50,UPI,Delivered,Returning
+BLK2511140163,2025-11-14,17:37,Bengaluru,Karnataka,OUT009,Hyperlocal Hub,Medium,ITM0163,SKU5394,Frozen Foods,Low Fat,0.215,2.24,495.38,7,25,2600.74,20.0,2620.74,2.0,13,UPI,Delivered,New
+BLK2509140164,2025-09-14,12:12,Lucknow,Uttar Pradesh,OUT015,Dark Store,Small,ITM0164,SKU6457,Snacks,Regular,0.153,7.11,579.46,5,20,2317.84,0.0,2317.84,4.0,18,Cash,Delivered,New
+BLK2501160165,2025-01-16,22:00,Bengaluru,Karnataka,OUT007,Mini Store,Medium,ITM0165,SKU3634,Frozen Foods,Low Fat,0.131,3.31,617.79,7,20,3459.62,25.0,3484.62,4.0,54,Cash,Delivered,Premium
+BLK2501290166,2025-01-29,13:23,Kolkata,West Bengal,OUT008,Hyperlocal Hub,Small,ITM0166,SKU1239,Meat & Seafood,Low Fat,0.009,9.2,241.84,1,10,217.66,10.0,227.66,5.0,51,Cash,Delivered,New
+BLK2512260167,2025-12-26,12:12,Mumbai,Maharashtra,OUT013,Dark Store,Large,ITM0167,SKU2894,Beverages,Non-Edible,0.108,1.47,381.39,1,15,324.18,10.0,334.18,4.0,24,Wallet,Delivered,Returning
+BLK2501260168,2025-01-26,12:10,Chennai,Tamil Nadu,OUT013,Dark Store,Small,ITM0168,SKU8993,Household,Regular,0.023,8.37,478.56,5,10,2153.52,0.0,2153.52,2.0,60,Debit Card,Delivered,Premium
+BLK2507200169,2025-07-20,20:25,Jaipur,Rajasthan,OUT013,Dark Store,Large,ITM0169,SKU2009,Beverages,Low Fat,0.12,0.61,328.01,2,15,557.62,25.0,582.62,3.0,38,Wallet,Returned,Premium
+BLK2506020170,2025-06-02,08:21,Jaipur,Rajasthan,OUT006,Dark Store,Medium,ITM0170,SKU6168,Beverages,Regular,0.218,1.58,311.2,3,10,840.24,20.0,860.24,4.0,53,Debit Card,Delivered,Premium
+BLK2503280171,2025-03-28,14:09,Ahmedabad,Gujarat,OUT012,Mini Store,Large,ITM0171,SKU8598,Staples,Low Fat,0.148,0.81,49.77,4,20,159.26,0.0,159.26,2.0,25,Debit Card,Returned,New
+BLK2512280172,2025-12-28,23:15,Pune,Maharashtra,OUT012,Dark Store,Small,ITM0172,SKU5740,Household,Low Fat,0.202,8.94,98.07,3,15,250.08,10.0,260.08,5.0,44,Cash,Delivered,New
+BLK2512070173,2025-12-07,16:40,Lucknow,Uttar Pradesh,OUT004,Hyperlocal Hub,Large,ITM0173,SKU7866,Snacks,Regular,0.018,5.32,282.65,7,15,1681.77,30.0,1711.77,3.0,28,UPI,Delivered,New
+BLK2502050174,2025-02-05,09:54,Jaipur,Rajasthan,OUT013,Mini Store,Small,ITM0174,SKU9294,Frozen Foods,Non-Edible,0.147,7.21,63.23,7,20,354.09,25.0,379.09,5.0,11,UPI,Delivered,Premium
+BLK2508310175,2025-08-31,14:26,Bengaluru,Karnataka,OUT008,Mini Store,Medium,ITM0175,SKU8653,Household,Low Fat,0.013,5.76,648.53,5,5,3080.52,25.0,3105.52,4.0,25,Cash,Delivered,Returning
+BLK2509200176,2025-09-20,10:38,Pune,Maharashtra,OUT005,Mini Store,Large,ITM0176,SKU3978,Personal Care,Regular,0.218,5.32,413.6,2,15,703.12,25.0,728.12,3.0,13,Credit Card,Delivered,Returning
+BLK2509250177,2025-09-25,22:49,Hyderabad,Telangana,OUT011,Dark Store,Small,ITM0177,SKU8044,Beverages,Regular,0.093,5.25,392.56,3,10,1059.91,20.0,1079.91,5.0,9,Credit Card,Delivered,New
+BLK2512110178,2025-12-11,13:30,Hyderabad,Telangana,OUT012,Hyperlocal Hub,Medium,ITM0178,SKU9110,Snacks,Non-Edible,0.029,8.05,86.62,7,10,545.71,10.0,555.71,4.0,52,UPI,Delivered,Returning
+BLK2512040179,2025-12-04,22:53,Hyderabad,Telangana,OUT001,Mini Store,Large,ITM0179,SKU7445,Fruits & Vegetables,Regular,0.238,6.86,367.92,5,5,1747.62,20.0,1767.62,4.0,18,Wallet,Delivered,New
+BLK2512090180,2025-12-09,07:31,Chennai,Tamil Nadu,OUT004,Dark Store,Small,ITM0180,SKU9231,Meat & Seafood,Low Fat,0.037,8.38,311.44,6,10,1681.78,20.0,1701.78,3.0,45,Wallet,Delivered,New
+BLK2507250181,2025-07-25,20:22,Pune,Maharashtra,OUT013,Mini Store,Medium,ITM0181,SKU5625,Dairy,Non-Edible,0.155,6.35,594.69,6,5,0.0,0.0,0.0,5.0,58,Debit Card,Cancelled,New
+BLK2508020182,2025-08-02,09:46,Bengaluru,Karnataka,OUT006,Hyperlocal Hub,Medium,ITM0182,SKU1419,Meat & Seafood,Non-Edible,0.132,2.57,27.81,2,15,47.28,15.0,62.28,4.0,35,Debit Card,Delivered,New
+BLK2504180183,2025-04-18,16:32,Kolkata,West Bengal,OUT001,Hyperlocal Hub,Small,ITM0183,SKU8341,Snacks,Low Fat,0.116,2.7,425.56,2,30,595.78,15.0,610.78,5.0,60,Cash,Delivered,Premium
+BLK2507080184,2025-07-08,18:36,Hyderabad,Telangana,OUT001,Mini Store,Large,ITM0184,SKU4330,Frozen Foods,Low Fat,0.188,5.62,45.99,3,0,137.97,15.0,152.97,5.0,27,UPI,Delivered,Returning
+BLK2511100185,2025-11-10,22:07,Mumbai,Maharashtra,OUT001,Dark Store,Small,ITM0185,SKU2801,Personal Care,Low Fat,0.084,4.51,36.39,1,25,27.29,30.0,57.29,3.0,26,UPI,Delivered,Returning
+BLK2511220186,2025-11-22,20:39,Lucknow,Uttar Pradesh,OUT015,Hyperlocal Hub,Large,ITM0186,SKU5700,Frozen Foods,Low Fat,0.103,9.51,206.1,7,25,1082.03,0.0,1082.03,4.0,57,Cash,Delivered,Premium
+BLK2502220187,2025-02-22,14:36,Delhi,Delhi,OUT008,Dark Store,Medium,ITM0187,SKU3697,Fruits & Vegetables,Regular,0.069,7.75,439.61,6,10,0.0,0.0,0.0,5.0,35,Credit Card,Cancelled,Premium
+BLK2511260188,2025-11-26,12:52,Chennai,Tamil Nadu,OUT009,Hyperlocal Hub,Small,ITM0188,SKU9939,Staples,Regular,0.073,3.49,163.85,7,30,802.87,30.0,832.87,4.0,45,Debit Card,Delivered,Returning
+BLK2508190189,2025-08-19,18:31,Lucknow,Uttar Pradesh,OUT011,Dark Store,Large,ITM0189,SKU3383,Staples,Regular,0.144,7.62,312.57,2,5,593.88,15.0,608.88,3.0,45,Wallet,Delivered,Premium
+BLK2510190190,2025-10-19,07:39,Pune,Maharashtra,OUT007,Mini Store,Medium,ITM0190,SKU5835,Frozen Foods,Regular,0.099,9.28,645.65,2,10,1162.17,30.0,1192.17,5.0,11,Cash,Delivered,New
+BLK2505250191,2025-05-25,22:23,Pune,Maharashtra,OUT009,Mini Store,Medium,ITM0191,SKU3566,Staples,Low Fat,0.154,4.73,329.71,4,20,0.0,0.0,0.0,2.0,47,Debit Card,Cancelled,Returning
+BLK2507020192,2025-07-02,09:28,Pune,Maharashtra,OUT003,Hyperlocal Hub,Large,ITM0192,SKU4240,Household,Regular,0.072,5.87,489.76,6,10,2644.7,25.0,2669.7,5.0,22,Cash,Delivered,Premium
+BLK2507060193,2025-07-06,09:56,Hyderabad,Telangana,OUT013,Hyperlocal Hub,Large,ITM0193,SKU8662,Beverages,Non-Edible,0.099,0.42,571.72,3,30,1200.61,15.0,1215.61,3.0,50,Cash,Delivered,Returning
+BLK2510240194,2025-10-24,16:42,Bengaluru,Karnataka,OUT015,Hyperlocal Hub,Small,ITM0194,SKU1267,Snacks,Non-Edible,0.063,2.55,582.27,1,5,553.16,15.0,568.16,5.0,50,Wallet,Delivered,New
+BLK2512280195,2025-12-28,13:00,Pune,Maharashtra,OUT003,Dark Store,Small,ITM0195,SKU2437,Household,Low Fat,0.196,7.43,342.74,3,20,822.58,20.0,842.58,4.0,30,Debit Card,Delivered,Premium
+BLK2504200196,2025-04-20,10:33,Lucknow,Uttar Pradesh,OUT011,Dark Store,Large,ITM0196,SKU5801,Fruits & Vegetables,Regular,0.024,5.8,191.39,1,10,172.25,15.0,187.25,4.0,21,Credit Card,Delivered,Premium
+BLK2510130197,2025-10-13,10:12,Lucknow,Uttar Pradesh,OUT013,Mini Store,Large,ITM0197,SKU9154,Snacks,Non-Edible,0.221,0.9,333.13,6,0,1998.78,10.0,2008.78,5.0,36,Debit Card,Delivered,Premium
+BLK2507110198,2025-07-11,14:39,Chennai,Tamil Nadu,OUT007,Hyperlocal Hub,Large,ITM0198,SKU3558,Personal Care,Regular,0.21,6.79,83.33,6,10,449.98,30.0,479.98,5.0,34,Credit Card,Delivered,Premium
+BLK2501180199,2025-01-18,10:45,Mumbai,Maharashtra,OUT002,Dark Store,Medium,ITM0199,SKU3828,Staples,Regular,0.16,1.12,428.62,5,15,1821.63,15.0,1836.63,3.0,33,Cash,Delivered,Premium
+BLK2507160200,2025-07-16,16:56,Mumbai,Maharashtra,OUT013,Hyperlocal Hub,Medium,ITM0200,SKU5805,Personal Care,Non-Edible,0.157,5.84,546.59,4,0,2186.36,15.0,2201.36,5.0,50,Cash,Delivered,Premium
