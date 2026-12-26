@@ -1,0 +1,201 @@
+﻿Order_ID,Order_Date,Customer_ID,Customer_Name,City,State,Product_Category,Product_Name,Quantity,Selling_Price,Cost_Price,Discount_Percent,Sales,Profit,Payment_Method,Order_Status,Rating
+MSH1001,2025-10-23,CUST170,Priya Singh,Ahmedabad,Gujarat,Clothing,Women Kurti,3,299,180,5,852.15,312.15,Net Banking,Delivered,3.2
+MSH1002,2025-10-28,CUST126,Pooja Yadav,Jaipur,Rajasthan,Clothing,Women Kurti,1,299,180,5,284.05,104.05,Debit Card,Delivered,3.1
+MSH1003,2025-09-20,CUST144,Neha Patel,Hyderabad,Telangana,Footwear,Slippers,3,199,105,0,597.0,282.0,Cash on Delivery,Shipped,
+MSH1004,2025-08-19,CUST134,Aarav Sharma,Hyderabad,Telangana,Home & Kitchen,Storage Box,1,349,210,15,296.65,86.65,Debit Card,Delivered,3.7
+MSH1005,2025-11-28,CUST180,Rohan Verma,Patna,Bihar,Clothing,Leggings,1,199,110,20,159.2,49.2,Net Banking,Processing,
+MSH1006,2025-08-10,CUST113,Sneha Gupta,Hyderabad,Telangana,Clothing,Women Kurti,2,299,180,10,538.2,178.2,Credit Card,Processing,
+MSH1007,2025-10-16,CUST110,Amit Mishra,Lucknow,Uttar Pradesh,Home & Kitchen,Storage Box,3,349,210,10,942.3,312.3,Cash on Delivery,Delivered,4.4
+MSH1008,2025-11-16,CUST172,Ananya Das,Patna,Bihar,Beauty,Face Cream,4,220,125,15,748.0,248.0,Credit Card,Returned,4.3
+MSH1009,2025-11-15,CUST173,Rohan Verma,Bengaluru,Karnataka,Beauty,Face Cream,3,220,125,15,561.0,186.0,Cash on Delivery,Delivered,4.8
+MSH1010,2025-11-13,CUST169,Neha Patel,Ahmedabad,Gujarat,Footwear,Men Casual Shoes,4,799,510,5,3036.2,996.2,Net Banking,Delivered,4.5
+MSH1011,2025-09-09,CUST107,Priya Singh,Jaipur,Rajasthan,Accessories,Watch,3,399,235,5,1137.15,432.15,Cash on Delivery,Delivered,3.2
+MSH1012,2025-08-02,CUST160,Pooja Yadav,Ahmedabad,Gujarat,Beauty,Hair Oil,4,160,90,20,512.0,152.0,Credit Card,Delivered,4.2
+MSH1013,2025-08-27,CUST101,Neha Patel,Patna,Bihar,Clothing,Women Kurti,3,299,180,10,807.3,267.3,Net Banking,Delivered,3.3
+MSH1014,2026-05-08,CUST121,Pooja Yadav,Delhi,Delhi,Accessories,Handbag,3,549,330,20,1317.6,327.6,Net Banking,Delivered,3.7
+MSH1015,2025-08-27,CUST140,Ananya Das,Bengaluru,Karnataka,Accessories,Watch,4,399,235,0,1596.0,656.0,UPI,Cancelled,
+MSH1016,2025-08-05,CUST117,Rahul Kumar,Hyderabad,Telangana,Accessories,Handbag,1,549,330,15,466.65,136.65,Debit Card,Returned,4.1
+MSH1017,2026-04-03,CUST126,Neha Patel,Patna,Bihar,Beauty,Lipstick,4,180,95,5,684.0,304.0,Debit Card,Shipped,
+MSH1018,2025-11-04,CUST176,Pooja Yadav,Ahmedabad,Gujarat,Home & Kitchen,Kitchen Organizer,4,499,310,0,1996.0,756.0,Cash on Delivery,Delivered,3.7
+MSH1019,2025-10-26,CUST143,Priya Singh,Kolkata,West Bengal,Beauty,Face Cream,1,220,125,0,220.0,95.0,Net Banking,Delivered,3.1
+MSH1020,2026-04-03,CUST174,Amit Mishra,Hyderabad,Telangana,Home & Kitchen,Bedsheet,4,599,360,5,2276.2,836.2,Debit Card,Delivered,4.9
+MSH1021,2025-08-19,CUST153,Vikram Rao,Hyderabad,Telangana,Footwear,Men Casual Shoes,2,799,510,0,1598.0,578.0,UPI,Delivered,3.7
+MSH1022,2025-08-25,CUST158,Rahul Kumar,Ahmedabad,Gujarat,Clothing,Women Kurti,4,299,180,10,1076.4,356.4,Debit Card,Delivered,3.4
+MSH1023,2026-02-12,CUST171,Priya Singh,Delhi,Delhi,Home & Kitchen,Kitchen Organizer,2,499,310,0,998.0,378.0,UPI,Processing,
+MSH1024,2025-09-24,CUST152,Aarav Sharma,Ahmedabad,Gujarat,Accessories,Handbag,1,549,330,5,521.55,191.55,Cash on Delivery,Delivered,4.0
+MSH1025,2025-11-24,CUST172,Vikram Rao,Jaipur,Rajasthan,Clothing,Leggings,3,199,110,15,507.45,177.45,Cash on Delivery,Delivered,4.9
+MSH1026,2026-04-04,CUST107,Amit Mishra,Hyderabad,Telangana,Home & Kitchen,Storage Box,1,349,210,20,279.2,69.2,Debit Card,Delivered,3.6
+MSH1027,2025-08-11,CUST109,Amit Mishra,Patna,Bihar,Accessories,Handbag,1,549,330,20,439.2,109.2,UPI,Processing,
+MSH1028,2025-11-04,CUST111,Sneha Gupta,Ahmedabad,Gujarat,Beauty,Lipstick,1,180,95,20,144.0,49.0,Net Banking,Delivered,3.1
+MSH1029,2026-06-08,CUST131,Neha Patel,Kolkata,West Bengal,Accessories,Watch,3,399,235,5,1137.15,432.15,Debit Card,Shipped,
+MSH1030,2025-07-05,CUST113,Priya Singh,Delhi,Delhi,Home & Kitchen,Kitchen Organizer,3,499,310,0,1497.0,567.0,Net Banking,Delivered,5.0
+MSH1031,2025-08-05,CUST148,Neha Patel,Hyderabad,Telangana,Accessories,Watch,2,399,235,10,718.2,248.2,Cash on Delivery,Processing,
+MSH1032,2026-05-31,CUST171,Neha Patel,Lucknow,Uttar Pradesh,Accessories,Sunglasses,3,299,170,20,717.6,207.6,UPI,Delivered,4.3
+MSH1033,2025-09-18,CUST144,Ananya Das,Delhi,Delhi,Home & Kitchen,Storage Box,1,349,210,20,279.2,69.2,Credit Card,Delivered,4.2
+MSH1034,2026-05-21,CUST101,Rohan Verma,Patna,Bihar,Footwear,Men Casual Shoes,1,799,510,0,799.0,289.0,Cash on Delivery,Delivered,3.6
+MSH1035,2026-06-27,CUST110,Rahul Kumar,Ahmedabad,Gujarat,Home & Kitchen,Storage Box,4,349,210,20,1116.8,276.8,Net Banking,Delivered,3.0
+MSH1036,2025-09-04,CUST106,Rohan Verma,Bengaluru,Karnataka,Home & Kitchen,Bedsheet,2,599,360,15,1018.3,298.3,Cash on Delivery,Delivered,3.7
+MSH1037,2026-04-13,CUST153,Amit Mishra,Ahmedabad,Gujarat,Beauty,Hair Oil,1,160,90,10,144.0,54.0,Cash on Delivery,Processing,
+MSH1038,2025-09-30,CUST143,Sneha Gupta,Hyderabad,Telangana,Beauty,Face Cream,4,220,125,0,880.0,380.0,Cash on Delivery,Shipped,
+MSH1039,2025-07-20,CUST129,Ananya Das,Chennai,Tamil Nadu,Beauty,Hair Oil,1,160,90,15,136.0,46.0,Debit Card,Processing,
+MSH1040,2026-06-03,CUST109,Neha Patel,Pune,Maharashtra,Home & Kitchen,Storage Box,2,349,210,0,698.0,278.0,Credit Card,Delivered,3.7
+MSH1041,2025-08-29,CUST134,Rahul Kumar,Ahmedabad,Gujarat,Accessories,Watch,3,399,235,0,1197.0,492.0,Net Banking,Processing,
+MSH1042,2025-12-08,CUST115,Sneha Gupta,Chennai,Tamil Nadu,Clothing,Women Kurti,4,299,180,10,1076.4,356.4,Net Banking,Delivered,5.0
+MSH1043,2026-03-24,CUST169,Ananya Das,Hyderabad,Telangana,Home & Kitchen,Storage Box,4,349,210,0,1396.0,556.0,Credit Card,Cancelled,
+MSH1044,2025-12-01,CUST142,Sneha Gupta,Jaipur,Rajasthan,Clothing,Saree,3,699,430,0,2097.0,807.0,Credit Card,Delivered,4.3
+MSH1045,2026-06-12,CUST123,Amit Mishra,Patna,Bihar,Beauty,Face Cream,4,220,125,15,748.0,248.0,Net Banking,Shipped,
+MSH1046,2025-11-24,CUST178,Rohan Verma,Chennai,Tamil Nadu,Footwear,Slippers,1,199,105,10,179.1,74.1,Debit Card,Delivered,4.6
+MSH1047,2026-02-28,CUST122,Priya Singh,Lucknow,Uttar Pradesh,Footwear,Slippers,2,199,105,20,318.4,108.4,Credit Card,Shipped,
+MSH1048,2026-06-10,CUST119,Aarav Sharma,Patna,Bihar,Accessories,Watch,1,399,235,5,379.05,144.05,UPI,Delivered,4.6
+MSH1049,2026-01-29,CUST174,Ananya Das,Hyderabad,Telangana,Footwear,Slippers,1,199,105,15,169.15,64.15,Debit Card,Processing,
+MSH1050,2025-08-24,CUST129,Rahul Kumar,Lucknow,Uttar Pradesh,Footwear,Women Sandals,2,449,270,0,898.0,358.0,Net Banking,Shipped,
+MSH1051,2025-09-07,CUST168,Pooja Yadav,Lucknow,Uttar Pradesh,Clothing,Men T-Shirt,1,249,145,15,211.65,66.65,Net Banking,Processing,
+MSH1052,2026-02-14,CUST161,Vikram Rao,Pune,Maharashtra,Footwear,Slippers,4,199,105,20,636.8,216.8,Credit Card,Processing,
+MSH1053,2025-11-18,CUST131,Neha Patel,Hyderabad,Telangana,Home & Kitchen,Bedsheet,4,599,360,5,2276.2,836.2,Credit Card,Delivered,4.4
+MSH1054,2025-10-27,CUST128,Priya Singh,Pune,Maharashtra,Accessories,Handbag,2,549,330,5,1043.1,383.1,Debit Card,Delivered,3.3
+MSH1055,2025-08-01,CUST175,Aarav Sharma,Jaipur,Rajasthan,Home & Kitchen,Bedsheet,4,599,360,15,2036.6,596.6,Net Banking,Delivered,3.8
+MSH1056,2026-01-16,CUST154,Pooja Yadav,Jaipur,Rajasthan,Footwear,Women Sandals,3,449,270,10,1212.3,402.3,Net Banking,Processing,
+MSH1057,2026-02-09,CUST152,Rahul Kumar,Kolkata,West Bengal,Beauty,Lipstick,2,180,95,10,324.0,134.0,Debit Card,Delivered,3.8
+MSH1058,2026-04-30,CUST155,Rahul Kumar,Delhi,Delhi,Accessories,Sunglasses,1,299,170,15,254.15,84.15,Debit Card,Delivered,3.1
+MSH1059,2025-10-17,CUST149,Neha Patel,Delhi,Delhi,Clothing,Saree,4,699,430,10,2516.4,796.4,Debit Card,Delivered,3.7
+MSH1060,2025-07-27,CUST109,Aarav Sharma,Chennai,Tamil Nadu,Clothing,Leggings,1,199,110,20,159.2,49.2,UPI,Returned,3.7
+MSH1061,2025-09-03,CUST128,Vikram Rao,Hyderabad,Telangana,Beauty,Face Cream,2,220,125,5,418.0,168.0,Credit Card,Delivered,3.2
+MSH1062,2025-12-07,CUST140,Amit Mishra,Pune,Maharashtra,Beauty,Hair Oil,1,160,90,5,152.0,62.0,Debit Card,Delivered,3.1
+MSH1063,2026-06-22,CUST177,Priya Singh,Jaipur,Rajasthan,Beauty,Face Cream,2,220,125,0,440.0,190.0,Net Banking,Shipped,
+MSH1064,2025-08-05,CUST154,Vikram Rao,Bengaluru,Karnataka,Home & Kitchen,Bedsheet,4,599,360,10,2156.4,716.4,UPI,Delivered,3.7
+MSH1065,2026-02-08,CUST135,Amit Mishra,Jaipur,Rajasthan,Home & Kitchen,Bedsheet,4,599,360,5,2276.2,836.2,Net Banking,Delivered,4.0
+MSH1066,2025-11-03,CUST112,Neha Patel,Lucknow,Uttar Pradesh,Footwear,Men Casual Shoes,3,799,510,10,2157.3,627.3,Debit Card,Processing,
+MSH1067,2025-07-15,CUST163,Ananya Das,Hyderabad,Telangana,Footwear,Slippers,4,199,105,10,716.4,296.4,Credit Card,Delivered,3.7
+MSH1068,2025-07-06,CUST131,Sneha Gupta,Chennai,Tamil Nadu,Home & Kitchen,Kitchen Organizer,3,499,310,20,1197.6,267.6,Debit Card,Delivered,3.4
+MSH1069,2026-02-15,CUST112,Neha Patel,Patna,Bihar,Beauty,Hair Oil,4,160,90,15,544.0,184.0,Cash on Delivery,Shipped,
+MSH1070,2026-04-10,CUST171,Rohan Verma,Jaipur,Rajasthan,Beauty,Lipstick,3,180,95,15,459.0,174.0,Credit Card,Delivered,3.9
+MSH1071,2025-10-27,CUST116,Pooja Yadav,Bhopal,Madhya Pradesh,Footwear,Men Casual Shoes,3,799,510,10,2157.3,627.3,Cash on Delivery,Delivered,3.4
+MSH1072,2026-04-28,CUST137,Priya Singh,Hyderabad,Telangana,Beauty,Hair Oil,4,160,90,10,576.0,216.0,Cash on Delivery,Returned,4.0
+MSH1073,2025-07-08,CUST117,Neha Patel,Chennai,Tamil Nadu,Beauty,Lipstick,2,180,95,10,324.0,134.0,UPI,Shipped,
+MSH1074,2025-08-22,CUST174,Neha Patel,Bengaluru,Karnataka,Accessories,Watch,2,399,235,15,678.3,208.3,Debit Card,Processing,
+MSH1075,2025-11-07,CUST162,Priya Singh,Lucknow,Uttar Pradesh,Footwear,Men Casual Shoes,2,799,510,0,1598.0,578.0,UPI,Cancelled,
+MSH1076,2025-09-15,CUST139,Priya Singh,Jaipur,Rajasthan,Footwear,Women Sandals,1,449,270,5,426.55,156.55,Cash on Delivery,Processing,
+MSH1077,2026-01-11,CUST176,Sneha Gupta,Mumbai,Maharashtra,Accessories,Watch,2,399,235,20,638.4,168.4,Credit Card,Delivered,3.9
+MSH1078,2026-05-17,CUST121,Ananya Das,Kolkata,West Bengal,Accessories,Handbag,1,549,330,5,521.55,191.55,Cash on Delivery,Delivered,4.3
+MSH1079,2026-02-16,CUST161,Neha Patel,Patna,Bihar,Clothing,Men T-Shirt,1,249,145,15,211.65,66.65,UPI,Shipped,
+MSH1080,2025-08-06,CUST134,Amit Mishra,Hyderabad,Telangana,Home & Kitchen,Bedsheet,3,599,360,15,1527.45,447.45,Cash on Delivery,Shipped,
+MSH1081,2025-09-11,CUST140,Amit Mishra,Jaipur,Rajasthan,Clothing,Men T-Shirt,2,249,145,10,448.2,158.2,Net Banking,Delivered,3.3
+MSH1082,2026-06-24,CUST170,Vikram Rao,Chennai,Tamil Nadu,Footwear,Women Sandals,4,449,270,10,1616.4,536.4,Debit Card,Delivered,3.5
+MSH1083,2026-05-06,CUST174,Amit Mishra,Mumbai,Maharashtra,Accessories,Handbag,4,549,330,10,1976.4,656.4,UPI,Delivered,3.2
+MSH1084,2026-02-26,CUST136,Rahul Kumar,Ahmedabad,Gujarat,Home & Kitchen,Bedsheet,1,599,360,5,569.05,209.05,Net Banking,Delivered,3.9
+MSH1085,2026-01-26,CUST121,Rohan Verma,Jaipur,Rajasthan,Footwear,Women Sandals,4,449,270,10,1616.4,536.4,Debit Card,Delivered,4.3
+MSH1086,2025-07-19,CUST142,Priya Singh,Bhopal,Madhya Pradesh,Footwear,Men Casual Shoes,4,799,510,20,2556.8,516.8,Debit Card,Delivered,3.6
+MSH1087,2025-10-05,CUST164,Vikram Rao,Patna,Bihar,Clothing,Leggings,4,199,110,0,796.0,356.0,UPI,Delivered,4.2
+MSH1088,2026-02-10,CUST163,Priya Singh,Hyderabad,Telangana,Home & Kitchen,Bedsheet,2,599,360,10,1078.2,358.2,UPI,Processing,
+MSH1089,2026-04-09,CUST129,Priya Singh,Ahmedabad,Gujarat,Accessories,Handbag,2,549,330,10,988.2,328.2,Debit Card,Delivered,3.8
+MSH1090,2026-06-27,CUST161,Ananya Das,Mumbai,Maharashtra,Beauty,Lipstick,3,180,95,20,432.0,147.0,Debit Card,Delivered,4.7
+MSH1091,2026-03-18,CUST118,Priya Singh,Patna,Bihar,Beauty,Lipstick,2,180,95,20,288.0,98.0,Credit Card,Shipped,
+MSH1092,2025-11-22,CUST176,Amit Mishra,Jaipur,Rajasthan,Home & Kitchen,Bedsheet,3,599,360,0,1797.0,717.0,Debit Card,Shipped,
+MSH1093,2025-12-18,CUST159,Rohan Verma,Delhi,Delhi,Footwear,Slippers,4,199,105,10,716.4,296.4,Cash on Delivery,Delivered,4.1
+MSH1094,2026-01-27,CUST149,Sneha Gupta,Bhopal,Madhya Pradesh,Beauty,Hair Oil,4,160,90,5,608.0,248.0,Cash on Delivery,Delivered,4.5
+MSH1095,2026-02-11,CUST102,Rahul Kumar,Lucknow,Uttar Pradesh,Clothing,Men T-Shirt,3,249,145,0,747.0,312.0,Debit Card,Delivered,4.8
+MSH1096,2025-12-21,CUST111,Rohan Verma,Ahmedabad,Gujarat,Beauty,Face Cream,4,220,125,10,792.0,292.0,Net Banking,Delivered,3.8
+MSH1097,2025-07-19,CUST137,Ananya Das,Jaipur,Rajasthan,Home & Kitchen,Bedsheet,4,599,360,20,1916.8,476.8,UPI,Delivered,3.5
+MSH1098,2026-06-21,CUST142,Aarav Sharma,Jaipur,Rajasthan,Clothing,Women Kurti,4,299,180,5,1136.2,416.2,Credit Card,Delivered,3.1
+MSH1099,2026-03-29,CUST124,Rahul Kumar,Pune,Maharashtra,Home & Kitchen,Kitchen Organizer,2,499,310,5,948.1,328.1,Cash on Delivery,Delivered,4.4
+MSH1100,2026-04-25,CUST133,Vikram Rao,Mumbai,Maharashtra,Accessories,Watch,2,399,235,15,678.3,208.3,Credit Card,Delivered,3.9
+MSH1101,2025-09-19,CUST176,Neha Patel,Ahmedabad,Gujarat,Clothing,Leggings,3,199,110,20,477.6,147.6,Debit Card,Delivered,4.9
+MSH1102,2026-01-13,CUST114,Ananya Das,Bhopal,Madhya Pradesh,Home & Kitchen,Kitchen Organizer,3,499,310,5,1422.15,492.15,Debit Card,Processing,
+MSH1103,2025-07-12,CUST136,Aarav Sharma,Kolkata,West Bengal,Home & Kitchen,Bedsheet,3,599,360,10,1617.3,537.3,Net Banking,Returned,4.3
+MSH1104,2026-05-07,CUST129,Ananya Das,Ahmedabad,Gujarat,Clothing,Leggings,3,199,110,5,567.15,237.15,Net Banking,Processing,
+MSH1105,2025-12-06,CUST105,Amit Mishra,Chennai,Tamil Nadu,Beauty,Hair Oil,1,160,90,0,160.0,70.0,Credit Card,Shipped,
+MSH1106,2026-01-29,CUST170,Rohan Verma,Bhopal,Madhya Pradesh,Beauty,Face Cream,3,220,125,10,594.0,219.0,Net Banking,Delivered,3.3
+MSH1107,2025-11-29,CUST144,Priya Singh,Patna,Bihar,Home & Kitchen,Storage Box,3,349,210,15,889.95,259.95,Debit Card,Shipped,
+MSH1108,2026-01-04,CUST134,Pooja Yadav,Mumbai,Maharashtra,Beauty,Face Cream,4,220,125,20,704.0,204.0,UPI,Delivered,3.8
+MSH1109,2026-01-12,CUST148,Priya Singh,Lucknow,Uttar Pradesh,Home & Kitchen,Bedsheet,3,599,360,20,1437.6,357.6,Cash on Delivery,Processing,
+MSH1110,2026-05-22,CUST139,Sneha Gupta,Lucknow,Uttar Pradesh,Clothing,Saree,2,699,430,0,1398.0,538.0,UPI,Processing,
+MSH1111,2025-08-29,CUST118,Sneha Gupta,Delhi,Delhi,Clothing,Women Kurti,3,299,180,15,762.45,222.45,Debit Card,Delivered,4.8
+MSH1112,2026-06-01,CUST153,Neha Patel,Pune,Maharashtra,Accessories,Watch,2,399,235,15,678.3,208.3,UPI,Delivered,4.0
+MSH1113,2025-10-29,CUST113,Rohan Verma,Bhopal,Madhya Pradesh,Home & Kitchen,Storage Box,4,349,210,15,1186.6,346.6,Net Banking,Processing,
+MSH1114,2025-10-06,CUST159,Priya Singh,Ahmedabad,Gujarat,Home & Kitchen,Storage Box,4,349,210,10,1256.4,416.4,Cash on Delivery,Returned,4.9
+MSH1115,2025-11-02,CUST127,Priya Singh,Ahmedabad,Gujarat,Accessories,Handbag,1,549,330,10,494.1,164.1,Net Banking,Returned,4.6
+MSH1116,2025-09-14,CUST177,Aarav Sharma,Hyderabad,Telangana,Accessories,Handbag,2,549,330,10,988.2,328.2,Credit Card,Shipped,
+MSH1117,2025-08-26,CUST102,Rohan Verma,Delhi,Delhi,Beauty,Hair Oil,3,160,90,5,456.0,186.0,Cash on Delivery,Delivered,3.1
+MSH1118,2025-07-27,CUST115,Priya Singh,Kolkata,West Bengal,Home & Kitchen,Storage Box,2,349,210,10,628.2,208.2,Debit Card,Delivered,3.8
+MSH1119,2026-03-15,CUST167,Neha Patel,Lucknow,Uttar Pradesh,Home & Kitchen,Bedsheet,1,599,360,15,509.15,149.15,Debit Card,Delivered,4.2
+MSH1120,2026-02-04,CUST163,Vikram Rao,Ahmedabad,Gujarat,Clothing,Women Kurti,4,299,180,15,1016.6,296.6,UPI,Shipped,
+MSH1121,2025-09-03,CUST171,Rohan Verma,Mumbai,Maharashtra,Home & Kitchen,Bedsheet,2,599,360,0,1198.0,478.0,Debit Card,Delivered,4.3
+MSH1122,2026-05-06,CUST115,Pooja Yadav,Kolkata,West Bengal,Accessories,Watch,4,399,235,20,1276.8,336.8,Cash on Delivery,Delivered,4.6
+MSH1123,2026-02-18,CUST141,Sneha Gupta,Jaipur,Rajasthan,Footwear,Women Sandals,4,449,270,10,1616.4,536.4,Credit Card,Delivered,4.5
+MSH1124,2025-08-04,CUST156,Priya Singh,Ahmedabad,Gujarat,Home & Kitchen,Kitchen Organizer,2,499,310,15,848.3,228.3,Credit Card,Delivered,3.2
+MSH1125,2026-01-27,CUST155,Aarav Sharma,Delhi,Delhi,Accessories,Handbag,3,549,330,0,1647.0,657.0,Credit Card,Delivered,4.3
+MSH1126,2026-03-17,CUST129,Priya Singh,Kolkata,West Bengal,Home & Kitchen,Kitchen Organizer,1,499,310,20,399.2,89.2,Credit Card,Delivered,4.3
+MSH1127,2025-10-24,CUST172,Amit Mishra,Patna,Bihar,Home & Kitchen,Storage Box,3,349,210,20,837.6,207.6,Net Banking,Processing,
+MSH1128,2025-10-01,CUST144,Rohan Verma,Ahmedabad,Gujarat,Accessories,Handbag,3,549,330,0,1647.0,657.0,UPI,Delivered,4.5
+MSH1129,2025-09-11,CUST104,Priya Singh,Delhi,Delhi,Beauty,Hair Oil,4,160,90,0,640.0,280.0,Net Banking,Shipped,
+MSH1130,2025-09-19,CUST173,Amit Mishra,Hyderabad,Telangana,Footwear,Men Casual Shoes,4,799,510,10,2876.4,836.4,UPI,Delivered,4.4
+MSH1131,2025-11-17,CUST178,Vikram Rao,Bengaluru,Karnataka,Beauty,Face Cream,1,220,125,0,220.0,95.0,Debit Card,Delivered,3.8
+MSH1132,2026-02-06,CUST176,Vikram Rao,Chennai,Tamil Nadu,Beauty,Hair Oil,1,160,90,10,144.0,54.0,Net Banking,Delivered,4.4
+MSH1133,2026-05-03,CUST128,Rahul Kumar,Ahmedabad,Gujarat,Home & Kitchen,Storage Box,2,349,210,15,593.3,173.3,Credit Card,Delivered,3.4
+MSH1134,2026-02-06,CUST130,Pooja Yadav,Chennai,Tamil Nadu,Home & Kitchen,Storage Box,1,349,210,15,296.65,86.65,Net Banking,Delivered,3.8
+MSH1135,2026-02-09,CUST141,Amit Mishra,Ahmedabad,Gujarat,Home & Kitchen,Storage Box,4,349,210,0,1396.0,556.0,Debit Card,Delivered,4.8
+MSH1136,2025-08-28,CUST122,Amit Mishra,Kolkata,West Bengal,Footwear,Slippers,4,199,105,10,716.4,296.4,Debit Card,Delivered,4.9
+MSH1137,2025-11-02,CUST111,Sneha Gupta,Bhopal,Madhya Pradesh,Home & Kitchen,Storage Box,4,349,210,0,1396.0,556.0,Credit Card,Delivered,3.8
+MSH1138,2025-08-09,CUST166,Ananya Das,Bhopal,Madhya Pradesh,Home & Kitchen,Storage Box,3,349,210,5,994.65,364.65,Credit Card,Delivered,3.2
+MSH1139,2025-11-09,CUST110,Rahul Kumar,Pune,Maharashtra,Beauty,Face Cream,1,220,125,5,209.0,84.0,Debit Card,Delivered,4.2
+MSH1140,2026-05-26,CUST141,Rahul Kumar,Lucknow,Uttar Pradesh,Accessories,Sunglasses,4,299,170,20,956.8,276.8,Debit Card,Delivered,4.2
+MSH1141,2026-04-29,CUST140,Vikram Rao,Mumbai,Maharashtra,Footwear,Men Casual Shoes,3,799,510,10,2157.3,627.3,Debit Card,Delivered,4.0
+MSH1142,2026-05-27,CUST112,Amit Mishra,Bengaluru,Karnataka,Clothing,Saree,3,699,430,0,2097.0,807.0,Net Banking,Processing,
+MSH1143,2026-04-19,CUST161,Pooja Yadav,Patna,Bihar,Footwear,Men Casual Shoes,1,799,510,15,679.15,169.15,Cash on Delivery,Delivered,3.6
+MSH1144,2026-03-16,CUST157,Vikram Rao,Bengaluru,Karnataka,Footwear,Women Sandals,3,449,270,0,1347.0,537.0,Net Banking,Delivered,3.1
+MSH1145,2025-11-22,CUST177,Aarav Sharma,Patna,Bihar,Accessories,Handbag,3,549,330,10,1482.3,492.3,Credit Card,Delivered,4.5
+MSH1146,2025-11-07,CUST178,Rahul Kumar,Mumbai,Maharashtra,Home & Kitchen,Storage Box,4,349,210,10,1256.4,416.4,Credit Card,Shipped,
+MSH1147,2025-12-06,CUST151,Rahul Kumar,Mumbai,Maharashtra,Accessories,Sunglasses,2,299,170,10,538.2,198.2,Net Banking,Returned,4.4
+MSH1148,2025-09-04,CUST168,Priya Singh,Bhopal,Madhya Pradesh,Clothing,Saree,4,699,430,10,2516.4,796.4,Debit Card,Delivered,4.7
+MSH1149,2025-10-01,CUST144,Vikram Rao,Patna,Bihar,Home & Kitchen,Storage Box,3,349,210,10,942.3,312.3,Cash on Delivery,Cancelled,
+MSH1150,2025-08-21,CUST168,Aarav Sharma,Hyderabad,Telangana,Beauty,Face Cream,1,220,125,10,198.0,73.0,Credit Card,Delivered,4.1
+MSH1151,2025-09-22,CUST180,Rahul Kumar,Kolkata,West Bengal,Beauty,Hair Oil,4,160,90,5,608.0,248.0,Debit Card,Delivered,4.4
+MSH1152,2026-05-09,CUST158,Ananya Das,Bengaluru,Karnataka,Footwear,Men Casual Shoes,2,799,510,15,1358.3,338.3,Net Banking,Delivered,4.5
+MSH1153,2026-06-13,CUST157,Vikram Rao,Hyderabad,Telangana,Home & Kitchen,Kitchen Organizer,2,499,310,10,898.2,278.2,Credit Card,Cancelled,
+MSH1154,2025-10-11,CUST118,Neha Patel,Jaipur,Rajasthan,Accessories,Sunglasses,4,299,170,5,1136.2,456.2,UPI,Processing,
+MSH1155,2025-09-02,CUST135,Vikram Rao,Ahmedabad,Gujarat,Footwear,Men Casual Shoes,1,799,510,20,639.2,129.2,Net Banking,Delivered,4.5
+MSH1156,2025-12-26,CUST154,Aarav Sharma,Delhi,Delhi,Footwear,Women Sandals,2,449,270,15,763.3,223.3,Debit Card,Cancelled,
+MSH1157,2026-01-08,CUST113,Rohan Verma,Patna,Bihar,Home & Kitchen,Storage Box,4,349,210,0,1396.0,556.0,Cash on Delivery,Delivered,3.6
+MSH1158,2026-06-27,CUST111,Aarav Sharma,Delhi,Delhi,Clothing,Saree,4,699,430,5,2656.2,936.2,Credit Card,Delivered,4.2
+MSH1159,2025-11-25,CUST131,Sneha Gupta,Hyderabad,Telangana,Beauty,Hair Oil,4,160,90,0,640.0,280.0,Net Banking,Delivered,3.2
+MSH1160,2026-04-01,CUST131,Rahul Kumar,Lucknow,Uttar Pradesh,Clothing,Women Kurti,4,299,180,20,956.8,236.8,Credit Card,Delivered,4.0
+MSH1161,2026-01-30,CUST168,Rohan Verma,Jaipur,Rajasthan,Clothing,Saree,2,699,430,20,1118.4,258.4,UPI,Delivered,4.3
+MSH1162,2026-02-26,CUST148,Neha Patel,Patna,Bihar,Accessories,Sunglasses,1,299,170,15,254.15,84.15,UPI,Delivered,3.8
+MSH1163,2026-04-24,CUST143,Rahul Kumar,Pune,Maharashtra,Clothing,Saree,2,699,430,0,1398.0,538.0,UPI,Shipped,
+MSH1164,2026-06-22,CUST118,Priya Singh,Pune,Maharashtra,Accessories,Watch,2,399,235,15,678.3,208.3,Debit Card,Delivered,3.4
+MSH1165,2025-07-22,CUST151,Pooja Yadav,Bengaluru,Karnataka,Home & Kitchen,Storage Box,1,349,210,5,331.55,121.55,Debit Card,Delivered,3.6
+MSH1166,2025-07-25,CUST143,Neha Patel,Chennai,Tamil Nadu,Clothing,Men T-Shirt,3,249,145,10,672.3,237.3,UPI,Processing,
+MSH1167,2025-12-21,CUST164,Rohan Verma,Pune,Maharashtra,Footwear,Men Casual Shoes,4,799,510,15,2716.6,676.6,Net Banking,Returned,4.0
+MSH1168,2026-05-05,CUST138,Rohan Verma,Chennai,Tamil Nadu,Clothing,Leggings,1,199,110,15,169.15,59.15,UPI,Returned,3.4
+MSH1169,2026-02-14,CUST157,Rohan Verma,Mumbai,Maharashtra,Home & Kitchen,Bedsheet,3,599,360,10,1617.3,537.3,Debit Card,Delivered,3.9
+MSH1170,2026-05-24,CUST110,Sneha Gupta,Bengaluru,Karnataka,Home & Kitchen,Bedsheet,4,599,360,10,2156.4,716.4,Credit Card,Returned,4.9
+MSH1171,2026-06-13,CUST105,Rahul Kumar,Patna,Bihar,Beauty,Face Cream,2,220,125,20,352.0,102.0,UPI,Shipped,
+MSH1172,2025-07-17,CUST148,Rohan Verma,Hyderabad,Telangana,Home & Kitchen,Kitchen Organizer,4,499,310,20,1596.8,356.8,Debit Card,Delivered,4.4
+MSH1173,2025-12-08,CUST115,Aarav Sharma,Mumbai,Maharashtra,Accessories,Handbag,3,549,330,15,1399.95,409.95,Cash on Delivery,Delivered,3.5
+MSH1174,2025-11-11,CUST128,Amit Mishra,Lucknow,Uttar Pradesh,Accessories,Watch,1,399,235,10,359.1,124.1,Credit Card,Shipped,
+MSH1175,2025-08-07,CUST157,Priya Singh,Bhopal,Madhya Pradesh,Footwear,Women Sandals,1,449,270,5,426.55,156.55,Credit Card,Delivered,4.8
+MSH1176,2026-04-04,CUST121,Rahul Kumar,Ahmedabad,Gujarat,Home & Kitchen,Bedsheet,1,599,360,20,479.2,119.2,Credit Card,Delivered,3.6
+MSH1177,2025-10-30,CUST104,Rohan Verma,Patna,Bihar,Beauty,Face Cream,2,220,125,5,418.0,168.0,Net Banking,Shipped,
+MSH1178,2025-08-14,CUST162,Pooja Yadav,Kolkata,West Bengal,Home & Kitchen,Kitchen Organizer,2,499,310,20,798.4,178.4,Debit Card,Delivered,3.8
+MSH1179,2026-05-25,CUST167,Rohan Verma,Jaipur,Rajasthan,Accessories,Handbag,2,549,330,10,988.2,328.2,Cash on Delivery,Delivered,3.9
+MSH1180,2026-03-15,CUST108,Priya Singh,Patna,Bihar,Accessories,Handbag,2,549,330,15,933.3,273.3,Net Banking,Cancelled,
+MSH1181,2026-06-29,CUST167,Neha Patel,Delhi,Delhi,Home & Kitchen,Storage Box,2,349,210,10,628.2,208.2,UPI,Delivered,4.9
+MSH1182,2026-05-17,CUST165,Rahul Kumar,Chennai,Tamil Nadu,Beauty,Hair Oil,3,160,90,5,456.0,186.0,Net Banking,Delivered,4.1
+MSH1183,2025-07-22,CUST104,Priya Singh,Kolkata,West Bengal,Beauty,Face Cream,3,220,125,20,528.0,153.0,UPI,Processing,
+MSH1184,2026-01-30,CUST170,Neha Patel,Ahmedabad,Gujarat,Accessories,Watch,2,399,235,20,638.4,168.4,Credit Card,Delivered,3.1
+MSH1185,2026-02-18,CUST157,Sneha Gupta,Lucknow,Uttar Pradesh,Beauty,Hair Oil,4,160,90,10,576.0,216.0,Debit Card,Delivered,3.1
+MSH1186,2025-12-11,CUST145,Sneha Gupta,Lucknow,Uttar Pradesh,Beauty,Lipstick,2,180,95,10,324.0,134.0,Cash on Delivery,Shipped,
+MSH1187,2025-11-01,CUST132,Rahul Kumar,Pune,Maharashtra,Accessories,Sunglasses,1,299,170,10,269.1,99.1,UPI,Delivered,3.5
+MSH1188,2025-09-20,CUST174,Rohan Verma,Bengaluru,Karnataka,Home & Kitchen,Kitchen Organizer,4,499,310,5,1896.2,656.2,Cash on Delivery,Processing,
+MSH1189,2025-12-05,CUST151,Pooja Yadav,Delhi,Delhi,Footwear,Slippers,4,199,105,15,676.6,256.6,Debit Card,Delivered,3.2
+MSH1190,2025-07-26,CUST161,Neha Patel,Hyderabad,Telangana,Beauty,Hair Oil,3,160,90,0,480.0,210.0,Net Banking,Delivered,4.2
+MSH1191,2026-01-04,CUST147,Aarav Sharma,Bengaluru,Karnataka,Clothing,Leggings,2,199,110,10,358.2,138.2,Debit Card,Shipped,
+MSH1192,2026-04-10,CUST158,Pooja Yadav,Bengaluru,Karnataka,Accessories,Sunglasses,2,299,170,10,538.2,198.2,Credit Card,Delivered,3.8
+MSH1193,2026-01-18,CUST172,Rohan Verma,Kolkata,West Bengal,Accessories,Handbag,2,549,330,0,1098.0,438.0,Cash on Delivery,Delivered,5.0
+MSH1194,2025-07-21,CUST143,Vikram Rao,Hyderabad,Telangana,Accessories,Sunglasses,4,299,170,20,956.8,276.8,Net Banking,Delivered,3.3
+MSH1195,2026-05-10,CUST179,Neha Patel,Lucknow,Uttar Pradesh,Beauty,Hair Oil,2,160,90,10,288.0,108.0,Net Banking,Delivered,3.8
+MSH1196,2025-12-01,CUST143,Priya Singh,Pune,Maharashtra,Accessories,Sunglasses,4,299,170,20,956.8,276.8,Debit Card,Delivered,3.0
+MSH1197,2026-02-28,CUST175,Amit Mishra,Kolkata,West Bengal,Home & Kitchen,Bedsheet,1,599,360,20,479.2,119.2,Cash on Delivery,Delivered,4.3
+MSH1198,2026-05-19,CUST149,Rahul Kumar,Bhopal,Madhya Pradesh,Clothing,Leggings,2,199,110,20,318.4,98.4,Cash on Delivery,Shipped,
+MSH1199,2025-07-10,CUST153,Ananya Das,Bengaluru,Karnataka,Accessories,Sunglasses,1,299,170,5,284.05,114.05,Debit Card,Delivered,3.8
+MSH1200,2026-03-23,CUST162,Pooja Yadav,Patna,Bihar,Accessories,Watch,1,399,235,5,379.05,144.05,Debit Card,Delivered,3.7
