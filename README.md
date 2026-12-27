@@ -1,227 +1,375 @@
-# Week 3 - Day 4: Interactive Sales Dashboard Development using Looker Studio
+# Week 3 -- Day 5: Flipkart Sales Performance Analysis -- KPI Dashboard
 
 ## 1. Project Overview
 
-This project focuses on building an interactive Meesho Sales Dashboard
-using Google Looker Studio connected to a Google Sheets dataset. The
-objective is to monitor sales performance, track key performance
-indicators (KPIs), compare product-category sales, understand
-order-status distribution, and review product-level performance.
+This project focuses on analyzing a sample Flipkart retail sales dataset
+and developing a single-page interactive **Flipkart Sales Performance
+Dashboard** using Microsoft Power BI.
 
-The dashboard converts sales data into visual business information
-through scorecards, charts, a data table, and interactive filters.
+The objective is to monitor sales performance, measure profitability,
+track order fulfilment, analyze cancellations and returns, evaluate
+delivery performance, and identify product and category-level trends.
+
+The dashboard converts sales data into useful business information
+through KPI cards, charts, and interactive slicers.
 
 **Project Type:** Data Analysis and Business Intelligence\
-**Platform:** Google Looker Studio\
-**Data Source:** Google Sheets\
-**Dataset:** `Meesho_sales_data`
+**Platform:** Microsoft Power BI\
+**Data Source:** CSV\
+**Dataset:** `Flipkart_Sales_Data.csv`
 
-### Dashboard Link
+### Dashboard Preview
 
-**Public Looker Studio Dashboard:** [Open Meesho Sales
-Dashboard](PASTE_PUBLIC_LOOKER_STUDIO_LINK_HERE)
+Save the final dashboard screenshot in the project folder using the
+suggested path:
 
-> Replace `PASTE_PUBLIC_LOOKER_STUDIO_LINK_HERE` with the actual public
-> Looker Studio report URL after enabling link sharing.
+`Dashboard_Screenshots/Flipkart_Sales_Performance_Dashboard.png`
+
+**Power BI Report:** `Flipkart_Sales_KPI_Dashboard.pbix`
+
+> Add the actual Power BI Service report link here if the dashboard is
+> published online. Do not add a placeholder URL as a working dashboard
+> link.
 
 ## 2. Dataset Structure
 
-The project uses a Meesho sales dataset stored in Google Sheets.
+The project uses a sample Flipkart sales dataset containing 20 columns.
 
-### Key Fields
+### Dataset Fields
 
-  Field              Description
-  ------------------ -------------------------
-  City               Customer/order city
-  State              Customer/order state
-  Cost_Price         Product cost price
-  Customer_ID        Customer identifier
-  Customer_Name      Customer name
-  Discount_Percent   Discount percentage
-  Order_Date         Date of the order
-  Order_ID           Unique order identifier
-  Order_Status       Current order status
-  Payment_Method     Payment method
-  Product_Category   Product category
-  Product_Name       Product name
-  Profit             Profit amount
-  Quantity           Quantity ordered
-  Rating             Product/customer rating
-  Sales              Sales amount
-  Selling_Price      Product selling price
+  Field                       Description
+  --------------------------- ---------------------------------------
+  `Order_ID`                  Unique order identifier
+  `Order_Date`                Date when the order was placed
+  `Delivery_Date`             Actual delivery date
+  `Customer_ID`               Unique customer identifier
+  `Customer_Age`              Customer age
+  `Gender`                    Customer gender
+  `City`                      Customer/order city
+  `State`                     Customer/order state
+  `Product_Name`              Name of the purchased product
+  `Category`                  Product category
+  `Quantity`                  Number of units ordered
+  `Unit_Price_INR`            Product unit price in INR
+  `Discount_Percent`          Discount percentage applied
+  `Shipping_Charges_INR`      Shipping charges in INR
+  `Total_Amount_INR`          Total order amount in INR
+  `Payment_Method`            Payment method used
+  `Sales_Channel`             Sales channel, such as App or Website
+  `Order_Status`              Delivered, Cancelled or Returned
+  `Estimated_Delivery_Days`   Estimated delivery duration
+  `Profit_INR`                Profit amount in INR
 
-### Data Connection Steps
+### Data Preparation
 
-1.  Prepared the Meesho sales dataset in Google Sheets.
-2.  Opened Google Looker Studio and created a new report.
-3.  Selected the Google Sheets connector.
-4.  Authorized access to the Google account.
-5.  Selected the `Meesho_sales_data` spreadsheet and its worksheet.
-6.  Connected the data source and reviewed the available fields and data
-    types.
+1.  Imported `Flipkart_Sales_Data.csv` into Power BI.
+2.  Reviewed column names and data types in Power Query.
+3.  Checked date columns and numeric fields.
+4.  Used `Order_ID` as the unique order identifier.
+5.  Created DAX measures for sales, profit, order status, discounts and
+    delivery metrics.
+6.  Validated KPI calculations against the selected dashboard filter
+    context.
 
-## 3. Dashboard Design & Theme
+## 3. KPI Framework
 
-The report is titled **MEESHO SALES DASHBOARD**.
+Ten retail KPIs were defined to evaluate business performance. The
+targets below are illustrative project targets and are not official
+Flipkart targets.
 
-A custom visual theme was applied using a green title/header area and
-pink chart/card backgrounds, with contrasting chart colours. The layout
-groups filters, KPI scorecards, charts, and the product table for easy
-reading.
+  ---------------------------------------------------------------------------------------
+             No. KPI            Formula              Owner        Frequency   Target
+  -------------- -------------- -------------------- ------------ ----------- -----------
+               1 Total Sales    Sum of delivered     Sales        Daily /     ≥ ₹3,00,000
+                                order                Manager      Monthly     per month
+                                `Total_Amount_INR`                            
 
-## 4. KPI Scorecards
+               2 Total Profit   Sum of delivered     Finance      Monthly     ≥ ₹60,000
+                                order `Profit_INR`   Manager                  per month
 
-The dashboard includes four scorecards:
+               3 Profit Margin  (Total Profit ÷      Finance      Monthly     ≥ 20%
+                 %              Total Sales) × 100   Manager                  
 
-  KPI              Source Field   Aggregation
-  ---------------- -------------- ----------------
-  Total Sales      Sales          SUM
-  Total Orders     Order_ID       COUNT DISTINCT
-  Total Quantity   Quantity       SUM
-  Total Profit     Profit         SUM
+               4 Average Order  Total Sales ÷        Sales        Weekly      ≥ ₹15,000
+                 Value          Delivered Orders     Manager                  
 
-The displayed screenshot shows the following values for the currently
-selected filter context:
+               5 Order          (Delivered Orders ÷  Operations   Daily       ≥ 85%
+                 Completion     Total Orders) × 100  Manager                  
+                 Rate                                                         
 
-  KPI                Displayed Value
-  ---------------- -----------------
-  Total Sales                2,516.4
-  Total Orders                     1
-  Total Quantity                   4
-  Total Profit                 796.4
+               6 Cancellation   (Cancelled Orders ÷  Operations   Daily       ≤ 5%
+                 Rate           Total Orders) × 100  Manager                  
 
-**Note:** These are the values visible in the supplied dashboard
-screenshot, not necessarily totals for the full unfiltered dataset. The
-report currently displays a selected State filter, so scorecards may
-change when filters are changed.
+               7 Return Rate    (Returned Orders ÷   Customer     Weekly      ≤ 5%
+                                Total Orders) × 100  Service                  
+                                                     Manager                  
 
-## 5. Dashboard Visualizations
+               8 Average        Average of           Marketing    Weekly      ≤ 15%
+                 Discount %     `Discount_Percent`   Manager                  
 
-Five required chart types were created.
+               9 On-Time        (On-time Delivered   Logistics    Daily       ≥ 95%
+                 Delivery Rate  Orders ÷ Delivered   Manager                  
+                                Orders) × 100                                 
 
-### 5.1 Scorecard
+              10 Average        Average actual       Logistics    Weekly      ≤ 5 days
+                 Delivery Time  delivery days for    Manager                  
+                                delivered orders                              
+  ---------------------------------------------------------------------------------------
 
-Displays the four headline KPIs: Total Sales, Total Orders, Total
-Quantity, and Total Profit.
+## 4. Leading and Lagging KPI Classification
 
-### 5.2 Bar Chart -- Category-wise Sales Performance
+### Leading Indicators
 
-  Setting       Field
-  ------------- ------------------
-  Dimension     Product_Category
-  Metric        Sales
-  Aggregation   SUM
+Leading indicators provide early signals that may influence future
+business outcomes.
 
-**Purpose:** Compares sales performance across product categories such
-as Footwear, Clothing, Home & Kitchen, and Beauty.
+-   **Cancellation Rate:** A rising rate can warn of future lost sales
+    and order fulfilment issues.
+-   **Return Rate:** Increasing returns can indicate product quality or
+    customer expectation problems.
+-   **Average Discount %:** Discount decisions can influence future
+    demand and profit margins.
+-   **On-Time Delivery Rate:** Delivery performance can influence
+    customer satisfaction and repeat purchases.
+-   **Average Delivery Time:** Longer delivery times can create future
+    customer dissatisfaction.
 
-### 5.3 Line Chart -- Monthly Sales Trend
+### Lagging Indicators
 
-  Setting            Field
-  ------------------ ------------
-  Date Dimension     Order_Date
-  Metric             Sales
-  Aggregation        SUM
-  Date Granularity   Year Month
+Lagging indicators measure results that have already occurred.
 
-**Purpose:** Shows how sales change over time and supports trend
-analysis.
+-   **Total Sales:** Measures revenue generated from delivered orders.
+-   **Total Profit:** Measures profit already generated.
+-   **Profit Margin %:** Measures realised profitability.
+-   **Average Order Value:** Measures average sales value per delivered
+    order.
+-   **Order Completion Rate:** Measures the share of all orders
+    successfully delivered.
 
-### 5.4 Pie Chart -- Order Status Distribution
+## 5. Dashboard Design and KPI Scorecards
 
-  Setting       Field
-  ------------- ----------------
-  Dimension     Order_Status
-  Metric        Order_ID
-  Aggregation   COUNT DISTINCT
+The report is titled **FLIPKART SALES PERFORMANCE ANALYSIS**.
 
-**Purpose:** Shows the proportion of orders across statuses, such as
-Shipped and Delivered.
+The dashboard uses a single-page layout with KPI cards, slicers and
+charts. A consistent title/header area and contrasting visual colours
+help separate the key sections.
 
-### 5.5 Table -- Product Performance
+### KPI Cards
 
-  Column     Field / Aggregation
-  ---------- ---------------------
-  Product    Product_Name
-  Category   Product_Category
-  Quantity   SUM(Quantity)
-  Sales      SUM(Sales)
-  Profit     SUM(Profit)
-  Rating     AVG(Rating)
+The dashboard includes the following ten KPI cards:
 
-**Purpose:** Provides product-level details for comparing quantity,
-sales, profit, and rating.
+  KPI                     Dashboard Measure
+  ----------------------- ---------------------------------------------
+  Total Sales             Sum of delivered order sales
+  Total Profit            Sum of delivered order profit
+  Profit Margin %         Total Profit ÷ Total Sales
+  Average Order Value     Total Sales ÷ Delivered Orders
+  Delivered Orders        Distinct count of delivered orders
+  Cancellation Rate %     Cancelled Orders ÷ Total Orders
+  Return Rate %           Returned Orders ÷ Total Orders
+  Average Discount %      Average discount percentage
+  On-Time Delivery %      On-time Delivered Orders ÷ Delivered Orders
+  Average Delivery Days   Average actual delivery duration
 
-## 6. Interactive Filters & Date Range
+## 6. Dashboard Visualizations
 
-The dashboard includes drop-down filters for:
+The single-page dashboard includes the following charts.
 
--   State
--   Product_Category
--   Payment_Method
--   Order_Status
+### 6.1 Line Chart -- Monthly Sales Trend
 
-These controls allow viewers to filter the dashboard by geography,
-product category, payment method, and order status.
+  Setting      Field / Measure
+  ------------ ----------------------
+  X-axis       `Order_Date` (Month)
+  Y-axis       Total Sales
+  Chart Type   Line Chart
 
-**Date range control:** Add a Looker Studio date range control using
-`Order_Date` so viewers can select a reporting period. Confirm that the
-date field is configured as a Date type and that the control affects the
-relevant charts before marking this requirement complete.
+**Purpose:** Displays monthly sales movement and helps identify high-
+and low-performing periods.
 
-## 7. Dashboard Screenshot
+### 6.2 Column Chart -- Profit by Category
 
-Save an image of the final Looker Studio report in the project folder
-using this suggested path:
+  Setting      Field / Measure
+  ------------ ------------------------
+  X-axis       `Category`
+  Y-axis       Total Profit
+  Chart Type   Clustered Column Chart
 
-`Dashboard_Screenshots/Meesho_Sales_Dashboard.png`
+**Purpose:** Compares profitability across product categories.
 
-The supplied dashboard PDF can also be retained as a project preview:
+### 6.3 Donut Chart -- Orders by Status
 
-`Dashboard_Screenshots/Meesho_Dashboard.pdf`
+  Setting      Field / Measure
+  ------------ ------------------------------
+  Legend       `Order_Status`
+  Values       Distinct Count of `Order_ID`
+  Chart Type   Donut Chart
 
-The screenshot shows the dashboard title, filter controls, four KPI
-cards, category-wise bar chart, sales trend line chart, order-status pie
-chart, and product performance table.
+**Purpose:** Shows the distribution of Delivered, Cancelled and Returned
+orders.
 
-## 8. Key Observations
+### 6.4 Bar Chart -- Sales by City
 
-Based on the supplied dashboard screenshot and its currently selected
-filter context:
+  Setting      Field / Measure
+  ------------ -----------------
+  Y-axis       `City`
+  X-axis       Total Sales
+  Chart Type   Bar Chart
 
--   The displayed Total Sales value is 2,516.4.
--   The displayed Total Profit value is 796.4.
--   The displayed Total Orders value is 1.
--   The displayed Total Quantity value is 4.
--   The order-status pie chart shows Shipped and Delivered with equal
-    displayed shares.
--   The category bar chart compares sales across the visible product
-    categories.
--   The product table displays a Saree in the Clothing category, with
-    quantity 4, sales 2,516.4, profit 796.4, and rating 4.7.
+**Purpose:** Compares sales performance across cities.
 
-These are observations from the visible report state. They should not be
-treated as full-dataset business conclusions until the filters are
-cleared and the complete dataset is checked.
+### 6.5 Bar Chart -- Top 10 Products by Sales
 
-## 9. Tools & Technologies Used
+  Setting      Field / Measure
+  ------------ ---------------------------
+  Y-axis       `Product_Name`
+  X-axis       Total Sales
+  Filter       Top N = 10 by Total Sales
+  Chart Type   Bar Chart
 
-  Tool / Technology      Purpose
-  ---------------------- --------------------------------------
-  Google Sheets          Dataset storage and live data source
-  Google Looker Studio   Dashboard creation and visualization
-  Scorecards             KPI reporting
-  Bar Chart              Category-wise sales comparison
-  Line Chart             Sales trend analysis
-  Pie Chart              Order-status distribution
-  Table                  Product-level performance details
-  Git                    Version control
-  GitHub                 Project documentation and submission
+**Purpose:** Identifies the ten products generating the highest sales.
 
-## 10. Git and GitHub Workflow
+### 6.6 Bar Chart -- Top 5 Sales by Category
 
-Git and GitHub are used to track changes and submit the completed
-internship work.
+  Setting      Field / Measure
+  ------------ --------------------------
+  Y-axis       `Category`
+  X-axis       Total Sales
+  Filter       Top N = 5 by Total Sales
+  Chart Type   Bar Chart
+
+**Purpose:** Highlights the five leading product categories by sales.
+
+## 7. Interactive Filters and Slicers
+
+The dashboard includes six interactive slicers:
+
+-   `Order_Date`
+-   `City`
+-   `Category`
+-   `Gender`
+-   `Payment_Method`
+-   `Sales_Channel`
+
+These slicers allow viewers to explore performance by date, geography,
+product category, customer gender, payment method and sales channel.
+
+**Important:** KPI values and chart results change according to the
+selected filter context. Clear all slicers before capturing or reporting
+overall dataset results. If a filtered screenshot is used, mention the
+selected filter.
+
+## 8. Dashboard Screenshot and Observations
+
+The supplied final dashboard screenshot shows **Bengaluru selected** in
+the City slicer. The values below therefore describe the
+Bengaluru-filtered view, not the full dataset.
+
+### Displayed KPI Values
+
+  KPI                       Displayed Value
+  ----------------------- -----------------
+  Total Sales                      ₹223.75K
+  Total Profit                      ₹41.64K
+  Profit Margin %                    18.61%
+  Average Order Value               ₹18.65K
+  Delivered Orders                       12
+  Cancellation Rate %                11.11%
+  Return Rate %                      22.22%
+  Average Discount %                 11.94%
+  On-Time Delivery %                   100%
+  Average Delivery Days                4.25
+
+### Order Status Distribution
+
+The Orders by Status chart shows 18 orders in the current filter
+context:
+
+  Order Status     Orders      Share
+  -------------- -------- ----------
+  Delivered            12     66.67%
+  Returned              4     22.22%
+  Cancelled             2     11.11%
+  **Total**        **18**   **100%**
+
+### Key Observations
+
+-   Total Sales are ₹223.75K and Total Profit is ₹41.64K in the
+    displayed Bengaluru view.
+-   Profit Margin is 18.61%, slightly below the illustrative 20% target.
+-   Return Rate is 22.22%, above the illustrative 5% target.
+-   Cancellation Rate is 11.11%, also above the illustrative 5% target.
+-   On-Time Delivery is 100% and Average Delivery Days are 4.25 in the
+    displayed records.
+-   Average Discount is 11.94%, within the illustrative 15% ceiling.
+-   Electronics is the leading category in the displayed category sales
+    chart.
+-   Laptop is the leading product in the displayed Top 10 Products by
+    Sales chart.
+
+These observations describe the screenshot's current filter state. Clear
+the City slicer and validate the full dataset before making overall
+business conclusions.
+
+## 9. KPI Narrative -- Trends, Anomalies and Recommendations
+
+### Business Trends
+
+The Bengaluru-filtered dashboard reports ₹223.75K in sales and ₹41.64K
+in profit, with an 18.61% profit margin. The average order value is
+₹18.65K. The order-status chart shows 12 delivered orders out of 18
+total orders in the selected view.
+
+Delivery performance appears positive in the displayed records, with a
+100% on-time delivery rate and an average delivery time of 4.25 days.
+The average discount is 11.94%, which is within the illustrative target
+ceiling of 15%.
+
+### Anomalies Identified
+
+1.  **High Return Rate:** 22.22% of orders are returned, above the
+    illustrative 5% target.
+2.  **High Cancellation Rate:** 11.11% of orders are cancelled, above
+    the illustrative 5% target.
+3.  **Profit Margin Gap:** The 18.61% profit margin is below the
+    illustrative 20% target.
+4.  **Small Filtered Sample:** The order-status chart contains 18
+    orders, so percentages may change significantly when more records
+    are included.
+5.  **Category Concentration:** Electronics leads the displayed category
+    sales chart. Category concentration should be checked using the
+    unfiltered dataset.
+
+### Business Recommendations
+
+-   Investigate return reasons, product quality and differences between
+    product listings and customer expectations.
+-   Review cancellation causes such as stock availability, payment
+    failures and order confirmation.
+-   Analyze product-level profit margins, shipping charges and discount
+    strategies.
+-   Maintain delivery performance and validate it using actual delivery
+    records.
+-   Compare cities, categories, payment methods and sales channels using
+    the interactive slicers.
+-   Review the complete unfiltered dataset before presenting overall
+    business results.
+
+## 10. Tools and Technologies Used
+
+  Tool / Technology    Purpose
+  -------------------- --------------------------------------
+  Microsoft Power BI   Dashboard development and reporting
+  Power Query          Data import and preparation
+  DAX                  KPI calculations and measures
+  Microsoft Excel      Dataset review and validation
+  CSV                  Dataset storage and input
+  Git                  Version control
+  GitHub               Project documentation and submission
+
+## 11. Git and GitHub Workflow
+
+Git and GitHub are used to track project changes and submit the
+completed work.
 
 ### Step 1: Check Git Status
 
@@ -229,16 +377,16 @@ internship work.
 git status
 ```
 
-### Step 2: Create the Feature Branch
+### Step 2: Create or Switch to the Feature Branch
 
 ``` bash
-git checkout -b feature/week-3-day-4
+git checkout -b feature/flipkart-kpi-dashboard
 ```
 
-If the branch already exists, switch to it instead:
+If the branch already exists:
 
 ``` bash
-git checkout feature/week-3-day-4
+git checkout feature/flipkart-kpi-dashboard
 ```
 
 ### Step 3: Add Project Files
@@ -250,13 +398,13 @@ git add .
 ### Step 4: Commit Changes
 
 ``` bash
-git commit -m "feat: looker-studio week-3-day-4 complete"
+git commit -m "feat: flipkart sales KPI dashboard complete"
 ```
 
 ### Step 5: Push to GitHub
 
 ``` bash
-git push -u origin feature/week-3-day-4
+git push -u origin feature/flipkart-kpi-dashboard
 ```
 
 ### Step 6: Create a Pull Request
@@ -265,87 +413,97 @@ git push -u origin feature/week-3-day-4
 2.  Select **Pull Requests**.
 3.  Click **New Pull Request**.
 4.  Select `main` as the base branch.
-5.  Select `feature/week-3-day-4` as the compare branch.
-6.  Create the pull request with the title and description below.
+5.  Select `feature/flipkart-kpi-dashboard` as the compare branch.
+6.  Review the changed files and create the pull request.
 
-## 11. Pull Request Details
+## 12. Pull Request Details
 
 **PR Title:**
 
-Week 3 Day 4 - Interactive Meesho Sales Dashboard using Looker Studio
+Flipkart Sales Performance Analysis -- KPI Dashboard using Power BI
 
 **PR Description:**
 
 ### Overview
 
-Completed the Week 3 Day 4 Looker Studio dashboard task by connecting a
-Meesho sales dataset from Google Sheets and building an interactive
-sales performance report.
+Completed the Flipkart Sales Performance Analysis project by preparing a
+retail KPI framework and developing a single-page interactive Power BI
+dashboard.
 
 ### Tasks Completed
 
--   Connected Google Sheets as the Looker Studio data source.
--   Reviewed the available dataset fields and data types.
--   Created KPI scorecards for Total Sales, Total Orders, Total
-    Quantity, and Total Profit.
--   Created a category-wise sales bar chart.
--   Created a sales trend time-series chart using Order_Date.
--   Created an order-status pie chart.
--   Created a product performance table.
--   Added interactive filters for State, Product_Category,
-    Payment_Method, and Order_Status.
--   Applied a custom dashboard theme using green and pink styling.
--   Prepared dashboard documentation and screenshot deliverables.
+-   Imported and reviewed the Flipkart sales CSV dataset.
+-   Defined ten retail KPIs with formulas, owners, frequencies and
+    illustrative targets.
+-   Classified KPIs into leading and lagging indicators.
+-   Created KPI cards for sales, profit, margin, AOV, delivered orders,
+    cancellation rate, return rate, discounts and delivery performance.
+-   Created a monthly sales trend line chart.
+-   Created a profit-by-category chart.
+-   Created an orders-by-status donut chart.
+-   Created a sales-by-city bar chart.
+-   Created Top 10 Products by Sales and Top 5 Sales by Category charts.
+-   Added slicers for Order Date, City, Category, Gender, Payment Method
+    and Sales Channel.
+-   Prepared KPI narrative, business insights and recommendations.
+-   Documented the project in README and KPI framework files.
 
 ### Deliverables
 
 -   `README.md`
--   Public Looker Studio dashboard link
+-   `Flipkart_Sales_Data.csv`
+-   `Flipkart_Sales_KPI_Dashboard.pbix`
+-   `kpi_framework.md`
+-   `Flipkart_Sales_Performance_Report.pdf`
 -   Dashboard screenshot
--   Meesho dashboard PDF preview, if included in the repository
 
-### Learning Outcome
+### Learning Outcomes
 
-Learned how to connect Google Sheets to Looker Studio, configure
-scorecards and chart types, create interactive filters, and design a
-business dashboard for sales analysis.
+Learned how to define retail KPIs, distinguish leading and lagging
+indicators, create DAX measures, build interactive Power BI dashboards,
+analyze business trends and document data-driven recommendations.
 
-**Status:** Ready for Review after the public dashboard link and date
-range control have been verified.
+**Status:** Ready for review after confirming that the listed
+deliverables are included in the repository.
 
-## 12. Suggested Project Folder Structure
+## 13. Suggested Project Folder Structure
 
 ``` text
-week3/
-└── Day4/
-    ├── README.md
-    └── Dashboard_Screenshots/
-        ├── Meesho_Sales_Dashboard.png
-        └── Meesho_Dashboard.pdf
+Flipkart-Sales-KPI-Dashboard/
+│
+├── data/
+│   └── Flipkart_Sales_Data.csv
+│
+├── dashboard/
+│   └── Flipkart_Sales_KPI_Dashboard.pbix
+│
+├── Dashboard_Screenshots/
+│   └── Flipkart_Sales_Performance_Dashboard.png
+│
+├── documentation/
+│   ├── kpi_framework.md
+│   └── Flipkart_Sales_Performance_Report.pdf
+│
+└── README.md
 ```
 
-Adjust the folder and screenshot names to match the files committed to
-the repository.
+Adjust folder and file names to match the actual files committed to the
+repository.
 
-## 13. Conclusion
+## 14. Conclusion
 
-This project provided practical experience in building an interactive
-business intelligence dashboard using Google Looker Studio. The Meesho
-sales dataset was connected through Google Sheets and used to create KPI
-scorecards, a category-wise bar chart, a sales trend line chart, an
-order-status pie chart, and a product performance table.
+This project provided practical experience in retail sales analysis, KPI
+development and business intelligence reporting using Microsoft Power
+BI. The dashboard combines ten KPI cards, sales and profitability
+charts, order-status analysis, product rankings and interactive slicers.
 
-Interactive filters support analysis by state, product category, payment
-method, and order status. The dashboard presents important sales and
-profitability metrics in a visual format that can help stakeholders
-monitor performance and explore the data.
+The analysis highlights the importance of monitoring profitability,
+cancellations, returns and delivery performance together. The KPI
+framework and dashboard can help stakeholders identify performance gaps
+and explore sales data from multiple business perspectives.
 
-The project also strengthened practical skills in data visualization,
-KPI reporting, dashboard layout, Google Sheets connectivity, and
-Git/GitHub documentation.
-
-**Week 3 Day 4: Looker Studio Dashboard Development -- Completed
-(subject to final link and date-range verification).**
+**Week 3 -- Flipkart Sales KPI Dashboard: Completed for portfolio
+demonstration.**
 
 ------------------------------------------------------------------------
 
@@ -353,6 +511,7 @@ Git/GitHub documentation.
 
 **Raman Kumar**
 
-**Project:** Meesho Sales Dashboard -- Looker Studio\
-**Focus Area:** Data Analysis & Business Intelligence\
-**Technology:** Google Sheets, Google Looker Studio, Git & GitHub
+**Project:** Flipkart Sales Performance Analysis -- KPI Dashboard\
+**Focus Area:** Data Analysis and Business Intelligence\
+**Technologies:** Microsoft Power BI, Power Query, DAX, Excel, CSV, Git
+and GitHub
