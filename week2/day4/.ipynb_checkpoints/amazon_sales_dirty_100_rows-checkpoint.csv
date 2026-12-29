@@ -1,0 +1,101 @@
+﻿order_id,customer_id,order_date,product_name,category,unit_price,quantity,rating,order_status,sales_channel
+ORD10001,CUST1007,2025/02/27,Power Bank, Electronics ,419.09,3,2.7,SHIPPED,Amazon
+ORD10002, CUST1018 ,2025-04-12, Cotton T-Shirt, Fashion ,Rs. 6499.97,5 pcs,3.3,RETURNED,Amazon
+ORD10003,CUST1030,,Bluetooth Headphones, Electronics ,, 3 ,3.8/5,delivered,Amazon
+ORD10004,CUST1007,05 Dec 2025,Wireless Mouse , Electronics ,Rs. 2204.5,3,5.0/5,shipped,amazon.in
+ORD10005,CUST1011,16 Dec 2025,  Notebook Set  ,STATIONERY,₹5901.71, 5 ,3.9/5,Shipped,Amazon
+ORD10006, CUST1014 ,11 Jun 2025,, Mobiles ,₹3729.25,1 pcs,,CANCELLED,AMZN
+ORD10007, CUST1033 ,26 Oct 2025,Gaming Keyboard,Electronics,3713.72,2,5.0 stars,SHIPPED,Amazon
+ORD10008, CUST1008 ,2025/07/15,  bt headphones ,BAGS,5442.82,4 pcs,3.6/5,DELIVERED,Amazon
+ORD10009,,2025/05/15, Notebook Set,stationery,,2,3.5 stars,Delivered,
+ORD10010,CUST1006,2025-02-27,  Wireless Mouse  ,Electronics,₹8375.07,3,2.7 stars, Shipped ,amazon.in
+ORD10011,CUST1020,07 Nov 2025,Cotton T-Shirt ,Elect.,3922.61 INR,2,4.8,SHIPPED,amazon.in
+ORD10012, CUST1004 ,29/10/2025,Wireless Mouse,Electronics,Rs. 5073.51,5,2.7 stars,DELIVERED,AMZN
+ORD10013, CUST1031 ,04 Oct 2025, Smart Watch,Electronics,1363.34, 5 ,3.7/5,shipped,AMZN
+ORD10014, CUST1007 ,28/01/2025, Running Shoes,fashion,6124.61 INR,,2.2/5,CANCELLED,AMZN
+ORD10015,CUST1006,08/02/2025, Smart Watch, Electronics ,4098.55 INR,two,2.3, Delivered ,AMZ
+ORD10016,CUST1019,02 Jan 2025,  Backpack  ,bags,₹8869.72,3 pcs,4.8,Returned,amazon.in
+ORD10017, CUST1004 ,2025/01/26,Wireless Mouse,electronics,5339.76, 5 ,4.8,SHIPPED,Amazon
+ORD10018,CUST1027,2025/10/19,Gaming Keyboard ,ELECTRONICS,₹2365.7, 5 ,,delivered,
+ORD10019, CUST1001 ,09 Mar 2025,Backpack,Bags,₹6109.87, 3 ,3.4/5,DELIVERED,Amazon
+ORD10020,CUST1034,2025-05-06,W/MOUSE,Electronics,₹3450.84,2 pcs,3.3,Cancelled,amazon.in
+ORD10021,CUST1033,06 Nov 2025,Water Bottle ,Home & Kitchen,2052.54, 3 ,2.6/5,cancelled,Amazon
+ORD10022, CUST1028 ,2025/03/08,Coffee Mug,Home & Kitchen,5805.6, 3 ,2.5,Returned,AMZ
+ORD10023,CUST1023,07/03/2025, Backpack,Bags,Rs. 567.09, 3 ,five,DELIVERED,AMZ
+ORD10024,CUST1027,01/04/2025,Phone Case ,mobiles,7955.46,1 pcs,2.5, Cancelled ,
+ORD10025, CUST1026 ,08-24-2025,Yoga Mat ,Sports,Rs. 3275.99,2 pcs,2.7 stars, Shipped ,Amazon
+ORD10026,CUST1023,05-14-2025,  Bluetooth Headphones  ,Electronics,1770.4 INR, 3 ,2.1,returned,AMZN
+ORD10027, CUST1024 ,24 Sep 2025,Wireless Mouse,ELECTRONICS,Rs. 8344.06, 5 ,4.1,shipped,AMZN
+ORD10028, CUST1025 ,26/07/2025,Coffee Mug ,H&K,6334.43,5 pcs,2.4/5,RETURNED,amazon.in
+ORD10029,CUST1006,08-15-2025,Running Shoes ,Fashion,₹4090.01, 2 ,3.5/5,SHIPPED,AMZ
+ORD10030,CUST1030,24 Jan 2025, Wireless Mouse, Electronics ,2353.61 INR,4 pcs,3.8,DELIVERED,Amazon
+ORD10031, CUST1008 ,06 Aug 2025, Phone Case, Mobiles ,,5 pcs,3.4 stars, Shipped ,AMZ
+ORD10032,CUST1034,01 Sep 2025, Notebook Set,STATIONERY,4159.61 INR,2,4.5 stars,deliv.,amazon.in
+ORD10033, CUST1025 ,13/06/2025, Coffee Mug,,8057.64 INR,1 pcs,2.4/5, Shipped ,Amazon
+ORD10034, CUST1025 ,04 Aug 2025,Smart Watch,ELECTRONICS,Rs. 3626.4,5 pcs,4.8/5,DELIVERED,AMZ
+ORD10035,CUST1011,12 Aug 2025, Water Bottle,Home & Kitchen,4472.65 INR, 4 ,3.0 stars,Returned,AMZN
+ORD10036, CUST1030 ,08-25-2025,USB-C Cable , Electronics ,Rs. 1798.22,3 pcs,3.1/5,Shipped,Amazon
+ORD10037,CUST1003,2025-10-04, Notebook Set,stationery,657.35, 3 ,2.7,DELIVERED,AMZN
+ORD10038, CUST1024 ,28/02/2025,Power Bank,electronics,Rs. 5161.93,2,3.4 stars,Cancelled,AMZN
+ORD10039, CUST1008 ,2025/04/12,USB c cable,BAGS,867.77 INR, 2 ,2.3/5,Cancelled,Amazon
+ORD10040, CUST1030 ,04/08/2025,  Yoga Mat  ,sports,Rs. 7435.51, 1 ,3.3 stars, Cancelled ,AMZN
+ORD10041, CUST1018 ,31 Oct 2025, Yoga Mat, Sports ,2560.88 INR,2 pcs,4.5, Delivered ,AMZ
+ORD10042,CUST1001,2025/04/19, Running Shoes,Fashion,₹3321.46, 3 ,3.0/5, Cancelled ,AMZN
+ORD10043, CUST1026 ,09/09/2025,Power Bank ,ELECTRONICS,4142.94 INR, 1 ,,shipped,amazon.in
+ORD10044, CUST1021 ,2025-08-21, Coffee Mug,home & kitchen,₹2583.06, 3 ,,shipped,Amazon
+ORD10045, CUST1035 ,10/04/2025,Yoga Mat ,Sports,, 3 ,2.5/5,DELIVERED,Amazon
+ORD10013,CUST1012,2025-01-07,Yoga Mat , Sports ,,4,, Cancelled ,Amazon
+ORD10047,,2025/03/18,  USB-C Cable  ,electronics,7337.05 INR,3 pcs,N/A,shipped,amazon.in
+ORD10048,CUST1014,11-14-2025,Desk Lamp,,₹729.03,1,4.8 stars,Shipped,Amazon
+ORD10049, CUST1019 ,08-19-2025,  Backpack  ,Bags,₹6265.47,4 pcs,2.9 stars,SHIPPED,Amazon
+ORD10050, CUST1004 ,,Cotton T-Shirt ,,5898.19 INR,3,4.5/5,delivered,amazon.in
+ORD10051, CUST1021 ,2025/10/04,Cotton T-Shirt ,Fashion,4544.4,1,3.8 stars,Returned,Amazon
+ORD10052,CUST1028,31 Mar 2025,Phone Case, Mobiles ,Rs. 4339.41,0,4.7/5,shipped,AMZ
+ORD10053,CUST1003,30 Jul 2025,Coffee Mug,HOME & KITCHEN,Rs. 6303.33,3 pcs,4.0, Returned ,AMZN
+ORD10054,CUST1029,2025-01-28, Backpack,BAGS,₹1849.73,3 pcs,3.9/5, Returned ,Amazon
+ORD10055, CUST1027 ,2025-11-08, Power Bank,Electronics,7232.96 INR,2,2.9 stars,DELIVERED,amazon.in
+ORD10056,CUST1030,2025/05/20, Cotton T-Shirt, Fashion ,₹3855.32, 4 ,4.9 stars,SHIPPED,amazon.in
+ORD10057, CUST1019 ,08-01-2025,  Phone Case  ,mobiles,3189.9 INR, 5 ,2.8/5,delivered,AMZN
+ORD10058, CUST1027 ,2025-06-14,Running Shoes , Fashion ,7851.49 INR,2 pcs,3.7 stars,SHIPPED,Amazon
+ORD10059,CUST1007,2025/09/15,  USB-C Cable  ,Electronics,₹8694.11,3 pcs,4.6 stars,In Transit,AMZN
+ORD10060, CUST1035 ,16 May 2025,Phone Case , Mobiles ,3178.34, 4 ,3.9,,AMZ
+ORD10061, CUST1029 ,16/02/2025,,Stationery,4017.95,1 pcs,4.3,delivered,amazon.in
+ORD10062,CUST1011,16/03/2025,Backpack, Bags ,₹2347.94,4 pcs,3.7 stars,,AMZN
+ORD10063, CUST1019 ,2025/05/11, Power Bank,Electronics,4243.22 INR,1 pcs,4.7 stars,returned,amazon.in
+ORD10064, CUST1016 ,04 Jun 2025,Running Shoes ,FASHION,Rs. 1952.11,4,4.6 stars, Delivered ,Amazon
+ORD10065,,,SmartWatch,home & kitchen,₹8212.43, 4 ,4.5/5,CANCELLED,Amazon
+ORD10066, CUST1019 ,08-14-2025,  Water Bottle  ,home & kitchen,₹492.61,3,4.2 stars,delivered,AMZ
+ORD10067, CUST1008 ,04 Sep 2025,Water Bottle,home & kitchen,₹8711.98, 3 ,4.2 stars, Cancelled ,Amazon
+ORD10068,,2025/07/22,  Phone Case  ,MOBILES,321.48, 5 ,2.4, Cancelled ,amazon.in
+ORD10069,CUST1020,09 Nov 2025,Gaming Keyboard,electronics,2147.03,1,3.9/5, Returned ,Amazon
+ORD10070,,03 Oct 2025,Smart Watch, Electronics ,1392.84 INR,4 pcs,,returned,AMZN
+ORD10071,CUST1035,,Running Shoes, Fashion ,Rs. 7726.96,1,4.9, Cancelled ,AMZ
+ORD10072, CUST1016 ,24/11/2025, Power Bank,Electronics,₹5453.88, 1 ,2.2,CANCELLED,AMZ
+ORD10073,CUST1012,2025-11-02,Phone Case,mobiles,223.95,2 pcs,5.0,cancelled,AMZ
+ORD10074, CUST1031 ,27 Jan 2025,Water Bottle , Fashn ,1314.48 INR, 4 ,3.6,Delivered,AMZN
+ORD10075,CUST1007,16 Jan 2025,  Power Bank  ,Electronics,734.26,,4.5 stars,RETURNED,AMZ
+ORD10076, CUST1034 ,11-16-2025,  Water Bottle  , Home & Kitchen ,5770.08, 5 ,4.1,RETURNED,AMZN
+ORD10077,CUST1021,27 Apr 2025,Gaming Keyboard ,ELECTRONICS,Rs. 3840.56,4,3.2 stars, Delivered ,Amazon
+ORD10078,CUST1009,2025/02/13,Yoga Mat,SPORTS,1019.42,1 pcs,4.2/5, Cancelled ,amazon.in
+ORD10079, CUST1031 ,09/06/2025,Desk Lamp,HOME & KITCHEN,Rs. 3293.49,5,3.5/5,SHIPPED,Amazon
+ORD10034,CUST1020,12-03-2025,Desk Lamp ,Home & Kitchen,₹7498.25,3,2.1 stars, Cancelled ,AMZ
+ORD10081,CUST1025,21 Nov 2025,  Notebook Set  ,STATIONERY,₹8750.93,,4.2/5,,Amazon
+ORD10082, CUST1029 ,22 Mar 2025,, Electronics ,6838.04 INR,1 pcs,4.0,Cancelled,AMZN
+ORD10083,CUST1003,26/05/2025,  Bluetooth Headphones  ,Electronics,6167.32,5,,CNL,amazon.in
+ORD10084, CUST1009 ,17 Jun 2025, Water Bottle,HOME & KITCHEN,1254.86,4 pcs,4.2 stars,Shipped,Amazon
+ORD10085, CUST1027 ,02-09-2025,Running Shoes, Fashion ,7785.57,,3.3, Returned ,Amazon
+ORD10086,CUST1026,02-24-2025,Backpack ,bags,Rs. 2340.18,5,3.2,Delivered,amazon.in
+ORD10087, CUST1013 ,27/11/2025, Coffee Mug,Home & Kitchen,₹7371.33, 2 ,2.3/5, Cancelled ,amazon.in
+ORD10088,CUST1020,11-18-2025,Yoga Mat,SPORTS,2981.02,4 pcs,, Returned ,Amazon
+ORD10089,CUST1030,2025/05/27,Coffee Mug, Home & Kitchen ,₹874.23,-1,3.8 stars, Returned ,Amazon
+ORD10090, CUST1033 ,22/02/2025,Running Shoes,fashion,7335.51 INR,3 pcs,4.9 stars,,amazon.in
+ORD10091, CUST1022 ,2025-05-25,Gaming Keyboard ,Electronics,3608.27 INR,3 pcs,4.0/5,DELIVERED,Amazon
+ORD10092,CUST1009,2025/12/06,Desk Lamp,HOME & KITCHEN,1443.57 INR, 3 ,6/5,RETURNED,
+ORD10093,CUST1022,05 Jul 2025, Cotton T-Shirt,fashion,₹359.43,3,2.5,shipped,Amazon
+ORD10094,CUST1010,22/06/2025, Power Bank,electronics,,5,2.4/5,returned,AMZN
+ORD10095, CUST1020 ,26 May 2025, Desk Lamp,HOME & KITCHEN,6820.04 INR,4 pcs,, Shipped ,AMZ
+ORD10096, CUST1031 ,04-13-2025,Yoga Mat,,Rs. 7250.08,2,4.6,delivered,AMZ
+ORD10097, CUST1002 ,12 Aug 2025,Yoga Mat, Sports ,Rs. 1006.08,2,,Cancelled,AMZ
+ORD10098,CUST1003,06-13-2025,  Wireless Mouse  ,electronics,8390.27 INR,3 pcs,4.4 stars,Shipped,Amazon
+ORD10099, CUST1008 ,04-21-2025, Water Bottle,HOME & KITCHEN,7546.68,,4.8, Returned ,Amazon
+ORD10100,CUST1010,09-13-2025,  Bluetooth Headphones  ,Electronics,Rs. 5450.3,1,, Shipped ,
