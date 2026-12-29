@@ -1,0 +1,201 @@
+﻿Order_ID,Order_Date,Delivery_Date,Customer_ID,Customer_Age,Gender,City,State,Product_Name,Category,Quantity,Unit_Price_INR,Discount_Percent,Shipping_Charges_INR,Total_Amount_INR,Payment_Method,Sales_Channel,Order_Status,Estimated_Delivery_Days,Profit_INR
+FK202500001,2025-12-13,2025-12-15,CUST1076,45,Male,Delhi,Delhi,Office Chair,Furniture,1,6324,25,0,4743.0,UPI,Flipkart App,Delivered,2,703.39
+FK202500002,2025-04-23,,CUST1076,35,Male,Lucknow,Uttar Pradesh,Smartwatch,Electronics,3,9123,20,0,21895.2,Credit Card,Flipkart Website,Cancelled,8,0.0
+FK202500003,2025-07-03,2025-07-09,CUST1078,34,Male,Kolkata,West Bengal,Women Kurti,Fashion,1,1537,5,0,1460.15,EMI,Flipkart Website,Delivered,6,530.99
+FK202500004,2025-10-23,2025-10-27,CUST1091,22,Male,Ahmedabad,Gujarat,Mixer Grinder,Home Appliances,2,2822,0,60,5704.0,EMI,Flipkart App,Delivered,4,2033.35
+FK202500005,2025-08-21,2025-08-27,CUST1021,41,Female,Kolkata,West Bengal,Cookware Set,Home & Kitchen,1,3369,30,0,2358.3,Credit Card,Flipkart Website,Delivered,6,-296.32
+FK202500006,2025-08-25,2025-09-01,CUST1035,58,Other,Hyderabad,Telangana,Bedsheet Set,Home & Kitchen,3,791,25,0,1779.75,Net Banking,Flipkart App,Delivered,7,99.21
+FK202500007,2025-02-03,2025-02-07,CUST1117,54,Other,Kolkata,West Bengal,Office Chair,Furniture,1,9813,5,0,9322.35,Debit Card,Flipkart App,Delivered,4,1734.83
+FK202500008,2025-10-15,2025-10-20,CUST1096,55,Female,Delhi,Delhi,Office Chair,Furniture,2,12679,25,40,19058.5,Net Banking,Flipkart Website,Delivered,5,3481.35
+FK202500009,2025-03-20,2025-03-23,CUST1102,45,Other,Bengaluru,Karnataka,Women Kurti,Fashion,1,1297,20,40,1077.6,UPI,Flipkart Website,Delivered,3,297.04
+FK202500010,2025-12-16,2025-12-21,CUST1099,59,Female,Bengaluru,Karnataka,Running Shoes,Fashion,2,5880,20,0,9408.0,UPI,Flipkart Website,Delivered,5,-153.57
+FK202500011,2025-04-02,2025-04-04,CUST1112,58,Female,Chennai,Tamil Nadu,Running Shoes,Fashion,2,2294,0,80,4668.0,EMI,Flipkart App,Returned,2,0.0
+FK202500012,2025-09-08,2025-09-09,CUST1015,41,Female,Ahmedabad,Gujarat,Bluetooth Earbuds,Electronics,1,3763,20,60,3070.4,Credit Card,Flipkart App,Delivered,1,58.35
+FK202500013,2025-03-07,2025-03-15,CUST1071,28,Female,Lucknow,Uttar Pradesh,Smartwatch,Electronics,1,4080,25,40,3100.0,Net Banking,Flipkart Website,Delivered,8,-65.45
+FK202500014,2025-09-22,,CUST1016,33,Male,Pune,Maharashtra,Smartwatch,Electronics,3,8091,10,40,21885.7,UPI,Flipkart Website,Cancelled,8,0.0
+FK202500015,2025-04-28,2025-04-30,CUST1116,20,Female,Mumbai,Maharashtra,Smartphone,Electronics,3,50555,5,60,144141.75,UPI,Flipkart App,Delivered,2,48160.23
+FK202500016,2025-08-31,2025-09-04,CUST1101,48,Female,Ahmedabad,Gujarat,Men T-Shirt,Fashion,1,1293,20,0,1034.4,Credit Card,Flipkart App,Returned,4,0.0
+FK202500017,2025-02-01,2025-02-08,CUST1094,39,Male,Bengaluru,Karnataka,Laptop,Electronics,2,91498,15,40,155586.6,Credit Card,Flipkart App,Delivered,7,28937.64
+FK202500018,2025-08-15,2025-08-17,CUST1007,59,Other,Hyderabad,Telangana,Smartwatch,Electronics,1,16200,15,0,13770.0,UPI,Flipkart App,Delivered,2,3291.02
+FK202500019,2025-03-26,2025-04-02,CUST1001,42,Female,Kolkata,West Bengal,Cricket Bat,Sports,1,2735,15,40,2364.75,Cash on Delivery,Flipkart Website,Delivered,7,462.49
+FK202500020,2025-01-30,2025-01-31,CUST1096,38,Male,Chennai,Tamil Nadu,Running Shoes,Fashion,3,5551,25,40,12529.75,UPI,Flipkart Website,Delivered,1,2252.33
+FK202500021,2025-11-01,2025-11-03,CUST1087,33,Female,Delhi,Delhi,Mixer Grinder,Home Appliances,1,6150,0,60,6210.0,UPI,Flipkart App,Delivered,2,2524.76
+FK202500022,2025-06-11,2025-06-16,CUST1027,60,Other,Ahmedabad,Gujarat,Air Fryer,Home Appliances,3,4151,0,40,12493.0,Debit Card,Flipkart App,Returned,5,0.0
+FK202500023,2025-01-05,2025-01-13,CUST1080,54,Male,Pune,Maharashtra,Men T-Shirt,Fashion,1,1109,25,80,911.75,UPI,Flipkart App,Delivered,8,188.68
+FK202500024,2025-03-22,2025-03-30,CUST1107,52,Other,Pune,Maharashtra,Mixer Grinder,Home Appliances,1,3972,10,0,3574.8,Debit Card,Flipkart App,Delivered,8,432.85
+FK202500025,2025-03-01,2025-03-03,CUST1096,53,Male,Delhi,Delhi,Office Chair,Furniture,3,17887,10,80,48374.9,Debit Card,Flipkart Website,Delivered,2,15917.47
+FK202500026,2025-09-08,2025-09-13,CUST1116,21,Male,Chennai,Tamil Nadu,Air Fryer,Home Appliances,3,6950,10,0,18765.0,EMI,Flipkart Website,Returned,5,0.0
+FK202500027,2025-08-15,2025-08-22,CUST1072,18,Male,Chennai,Tamil Nadu,Fiction Book,Books,1,482,0,0,482.0,UPI,Flipkart App,Delivered,7,113.24
+FK202500028,2025-06-07,2025-06-13,CUST1116,20,Female,Delhi,Delhi,Mixer Grinder,Home Appliances,2,2095,20,60,3412.0,Credit Card,Flipkart App,Delivered,6,832.88
+FK202500029,2025-03-21,2025-03-25,CUST1111,28,Male,Kolkata,West Bengal,Office Chair,Furniture,2,6184,30,60,8717.6,Cash on Delivery,Flipkart App,Returned,4,0.0
+FK202500030,2025-03-23,2025-03-25,CUST1049,20,Female,Hyderabad,Telangana,Bluetooth Earbuds,Electronics,2,6733,30,40,9466.2,Credit Card,Flipkart App,Delivered,2,-936.78
+FK202500031,2025-06-18,,CUST1111,22,Female,Hyderabad,Telangana,Fiction Book,Books,2,670,10,0,1206.0,Debit Card,Flipkart Website,Cancelled,5,0.0
+FK202500032,2025-10-25,2025-10-30,CUST1005,24,Other,Chennai,Tamil Nadu,Office Chair,Furniture,2,13285,0,0,26570.0,Cash on Delivery,Flipkart Website,Delivered,5,5566.7
+FK202500033,2025-05-11,2025-05-12,CUST1091,45,Male,Ahmedabad,Gujarat,Bedsheet Set,Home & Kitchen,2,1783,20,60,2912.8,Net Banking,Flipkart App,Delivered,1,745.55
+FK202500034,2025-09-17,2025-09-22,CUST1086,44,Female,Mumbai,Maharashtra,Women Kurti,Fashion,1,2165,25,0,1623.75,Cash on Delivery,Flipkart Website,Delivered,5,44.26
+FK202500035,2025-10-19,2025-10-24,CUST1052,53,Male,Delhi,Delhi,Mixer Grinder,Home Appliances,1,2842,15,80,2495.7,Debit Card,Flipkart Website,Returned,5,0.0
+FK202500036,2025-12-12,,CUST1066,48,Other,Jaipur,Rajasthan,Smartwatch,Electronics,3,15586,20,80,37486.4,Credit Card,Flipkart App,Cancelled,4,0.0
+FK202500037,2025-04-26,2025-04-30,CUST1019,19,Male,Hyderabad,Telangana,Men T-Shirt,Fashion,3,1354,25,60,3106.5,Credit Card,Flipkart Website,Delivered,4,423.77
+FK202500038,2025-07-24,,CUST1019,59,Other,Kolkata,West Bengal,Air Fryer,Home Appliances,2,4693,15,80,8058.1,UPI,Flipkart App,Cancelled,4,0.0
+FK202500039,2025-05-08,2025-05-10,CUST1059,26,Female,Bengaluru,Karnataka,Cookware Set,Home & Kitchen,1,4481,5,80,4336.95,EMI,Flipkart Website,Returned,2,0.0
+FK202500040,2025-08-17,2025-08-20,CUST1096,48,Female,Kolkata,West Bengal,Cookware Set,Home & Kitchen,3,4624,30,80,9790.4,Debit Card,Flipkart App,Returned,3,0.0
+FK202500041,2025-08-14,2025-08-16,CUST1092,36,Male,Hyderabad,Telangana,Fiction Book,Books,2,851,30,60,1251.4,Debit Card,Flipkart Website,Delivered,2,66.29
+FK202500042,2025-02-02,2025-02-09,CUST1053,39,Other,Delhi,Delhi,Women Kurti,Fashion,1,729,5,0,692.55,Cash on Delivery,Flipkart Website,Delivered,7,202.71
+FK202500043,2025-07-14,2025-07-22,CUST1001,40,Female,Bengaluru,Karnataka,Smartphone,Electronics,2,25555,15,60,43503.5,Cash on Delivery,Flipkart Website,Returned,8,0.0
+FK202500044,2025-01-15,,CUST1044,60,Other,Kolkata,West Bengal,Mixer Grinder,Home Appliances,3,6273,5,40,17918.05,Cash on Delivery,Flipkart App,Cancelled,7,0.0
+FK202500045,2025-10-16,2025-10-17,CUST1011,59,Female,Kolkata,West Bengal,Fiction Book,Books,1,677,20,60,601.6,Credit Card,Flipkart Website,Returned,1,0.0
+FK202500046,2025-07-14,2025-07-19,CUST1097,44,Female,Pune,Maharashtra,Bluetooth Earbuds,Electronics,2,1111,15,0,1888.7,UPI,Flipkart Website,Delivered,5,487.07
+FK202500047,2025-01-16,2025-01-20,CUST1026,19,Other,Mumbai,Maharashtra,Smartphone,Electronics,3,61088,0,0,183264.0,Credit Card,Flipkart App,Delivered,4,67108.84
+FK202500048,2025-07-08,2025-07-11,CUST1078,56,Other,Jaipur,Rajasthan,Bluetooth Earbuds,Electronics,3,4579,0,60,13797.0,EMI,Flipkart App,Delivered,3,2704.9
+FK202500049,2025-12-13,2025-12-20,CUST1051,30,Male,Chennai,Tamil Nadu,Cookware Set,Home & Kitchen,2,2340,0,60,4740.0,Net Banking,Flipkart App,Returned,7,0.0
+FK202500050,2025-06-27,2025-07-04,CUST1085,41,Male,Ahmedabad,Gujarat,Laptop,Electronics,3,74529,20,0,178869.6,Net Banking,Flipkart Website,Delivered,7,6462.89
+FK202500051,2025-08-11,2025-08-14,CUST1094,51,Other,Jaipur,Rajasthan,Smartphone,Electronics,2,39528,0,40,79096.0,Debit Card,Flipkart Website,Delivered,3,15014.07
+FK202500052,2025-05-23,2025-05-31,CUST1032,47,Other,Hyderabad,Telangana,Backpack,Accessories,3,2283,20,0,5479.2,Net Banking,Flipkart Website,Delivered,8,976.99
+FK202500053,2025-05-13,2025-05-19,CUST1036,56,Other,Hyderabad,Telangana,Women Kurti,Fashion,2,516,30,0,722.4,Debit Card,Flipkart App,Delivered,6,78.8
+FK202500054,2025-12-20,2025-12-28,CUST1083,49,Female,Lucknow,Uttar Pradesh,Mixer Grinder,Home Appliances,1,3365,5,80,3276.75,UPI,Flipkart App,Delivered,8,996.82
+FK202500055,2025-08-31,2025-09-06,CUST1055,53,Female,Ahmedabad,Gujarat,Men T-Shirt,Fashion,2,752,25,0,1128.0,Debit Card,Flipkart Website,Delivered,6,145.15
+FK202500056,2025-10-02,2025-10-05,CUST1025,31,Other,Pune,Maharashtra,Men T-Shirt,Fashion,2,926,5,0,1759.4,Cash on Delivery,Flipkart Website,Delivered,3,364.64
+FK202500057,2025-04-27,2025-05-03,CUST1023,37,Male,Hyderabad,Telangana,Bedsheet Set,Home & Kitchen,3,2913,20,0,6991.2,EMI,Flipkart App,Delivered,6,-133.9
+FK202500058,2025-02-22,,CUST1074,36,Female,Delhi,Delhi,Men T-Shirt,Fashion,1,392,20,0,313.6,Cash on Delivery,Flipkart Website,Cancelled,1,0.0
+FK202500059,2025-09-09,,CUST1074,58,Other,Mumbai,Maharashtra,Women Kurti,Fashion,1,1154,10,40,1078.6,UPI,Flipkart App,Cancelled,2,0.0
+FK202500060,2025-08-02,2025-08-06,CUST1100,51,Female,Mumbai,Maharashtra,Bluetooth Earbuds,Electronics,3,7344,10,0,19828.8,Cash on Delivery,Flipkart Website,Returned,4,0.0
+FK202500061,2025-11-17,2025-11-21,CUST1034,60,Male,Mumbai,Maharashtra,Men T-Shirt,Fashion,2,1177,20,60,1943.2,Credit Card,Flipkart App,Delivered,4,543.85
+FK202500062,2025-05-30,,CUST1030,36,Other,Ahmedabad,Gujarat,Bluetooth Earbuds,Electronics,1,5221,5,0,4959.95,Debit Card,Flipkart Website,Cancelled,1,0.0
+FK202500063,2025-02-28,,CUST1083,27,Female,Hyderabad,Telangana,Laptop,Electronics,2,65595,30,80,91913.0,Credit Card,Flipkart App,Cancelled,4,0.0
+FK202500064,2025-03-05,,CUST1089,37,Other,Chennai,Tamil Nadu,Smartphone,Electronics,2,22873,20,80,36676.8,Cash on Delivery,Flipkart Website,Cancelled,8,0.0
+FK202500065,2025-11-06,2025-11-11,CUST1004,23,Male,Kolkata,West Bengal,Mixer Grinder,Home Appliances,2,6223,15,0,10579.1,EMI,Flipkart App,Delivered,5,1574.06
+FK202500066,2025-04-03,2025-04-10,CUST1082,49,Male,Jaipur,Rajasthan,Cookware Set,Home & Kitchen,3,3206,0,0,9618.0,Cash on Delivery,Flipkart Website,Delivered,7,2953.49
+FK202500067,2025-12-22,,CUST1037,60,Female,Pune,Maharashtra,Running Shoes,Fashion,2,3729,25,0,5593.5,Net Banking,Flipkart App,Cancelled,8,0.0
+FK202500068,2025-01-01,2025-01-09,CUST1053,21,Male,Kolkata,West Bengal,Backpack,Accessories,2,859,10,0,1546.2,Net Banking,Flipkart Website,Returned,8,0.0
+FK202500069,2025-05-28,2025-06-05,CUST1113,49,Male,Lucknow,Uttar Pradesh,Air Fryer,Home Appliances,3,11667,15,0,29750.85,UPI,Flipkart App,Delivered,8,7740.33
+FK202500070,2025-02-28,2025-03-08,CUST1016,59,Male,Mumbai,Maharashtra,Bedsheet Set,Home & Kitchen,2,1147,20,0,1835.2,Cash on Delivery,Flipkart Website,Delivered,8,200.63
+FK202500071,2025-10-10,,CUST1050,30,Other,Hyderabad,Telangana,Mixer Grinder,Home Appliances,2,4039,30,40,5694.6,Net Banking,Flipkart App,Cancelled,3,0.0
+FK202500072,2025-01-02,2025-01-07,CUST1093,37,Other,Lucknow,Uttar Pradesh,Fiction Book,Books,2,270,30,40,418.0,Net Banking,Flipkart Website,Delivered,5,60.75
+FK202500073,2025-07-13,2025-07-21,CUST1120,38,Male,Lucknow,Uttar Pradesh,Fiction Book,Books,2,351,20,40,601.6,EMI,Flipkart App,Returned,8,0.0
+FK202500074,2025-07-17,,CUST1064,20,Male,Jaipur,Rajasthan,Air Fryer,Home Appliances,1,9774,30,40,6881.8,Net Banking,Flipkart Website,Cancelled,3,0.0
+FK202500075,2025-07-29,2025-08-01,CUST1010,48,Female,Bengaluru,Karnataka,Fiction Book,Books,2,301,0,60,662.0,Debit Card,Flipkart Website,Delivered,3,181.3
+FK202500076,2025-11-17,2025-11-25,CUST1112,52,Male,Kolkata,West Bengal,Office Chair,Furniture,2,5815,30,80,8221.0,Net Banking,Flipkart App,Delivered,8,-923.0
+FK202500077,2025-08-16,2025-08-19,CUST1089,37,Male,Mumbai,Maharashtra,Smartwatch,Electronics,1,10916,25,0,8187.0,UPI,Flipkart Website,Delivered,3,718.78
+FK202500078,2025-07-30,2025-08-02,CUST1022,29,Male,Hyderabad,Telangana,Cookware Set,Home & Kitchen,2,1458,10,0,2624.4,Net Banking,Flipkart Website,Returned,3,0.0
+FK202500079,2025-05-11,,CUST1116,47,Female,Chennai,Tamil Nadu,Air Fryer,Home Appliances,2,7445,20,0,11912.0,EMI,Flipkart App,Cancelled,1,0.0
+FK202500080,2025-08-22,2025-08-27,CUST1026,42,Female,Kolkata,West Bengal,Laptop,Electronics,2,92898,20,0,148636.8,UPI,Flipkart App,Delivered,5,12384.18
+FK202500081,2025-12-04,2025-12-11,CUST1036,18,Other,Chennai,Tamil Nadu,Running Shoes,Fashion,2,5684,20,0,9094.4,EMI,Flipkart App,Delivered,7,-207.42
+FK202500082,2025-11-22,2025-11-26,CUST1080,34,Other,Pune,Maharashtra,Cricket Bat,Sports,2,4868,30,0,6815.2,EMI,Flipkart App,Delivered,4,-250.17
+FK202500083,2025-10-24,2025-10-30,CUST1094,26,Male,Jaipur,Rajasthan,Office Chair,Furniture,3,6091,25,0,13704.75,Debit Card,Flipkart Website,Delivered,6,1751.58
+FK202500084,2025-09-14,2025-09-19,CUST1107,28,Female,Pune,Maharashtra,Bedsheet Set,Home & Kitchen,1,2200,5,0,2090.0,Cash on Delivery,Flipkart Website,Returned,5,0.0
+FK202500085,2025-10-13,,CUST1012,43,Male,Hyderabad,Telangana,Bedsheet Set,Home & Kitchen,1,1886,15,0,1603.1,Debit Card,Flipkart App,Cancelled,6,0.0
+FK202500086,2025-02-25,2025-03-01,CUST1061,19,Other,Kolkata,West Bengal,Backpack,Accessories,3,2008,25,80,4598.0,Net Banking,Flipkart Website,Delivered,4,725.06
+FK202500087,2025-03-01,,CUST1006,20,Female,Chennai,Tamil Nadu,Cricket Bat,Sports,3,2612,0,80,7916.0,Cash on Delivery,Flipkart App,Cancelled,3,0.0
+FK202500088,2025-10-28,,CUST1114,44,Other,Lucknow,Uttar Pradesh,Laptop,Electronics,3,65775,5,40,187498.75,UPI,Flipkart Website,Cancelled,3,0.0
+FK202500089,2025-05-01,,CUST1013,41,Other,Jaipur,Rajasthan,Air Fryer,Home Appliances,2,10186,0,80,20452.0,EMI,Flipkart Website,Cancelled,6,0.0
+FK202500090,2025-12-06,2025-12-10,CUST1083,58,Other,Jaipur,Rajasthan,Smartphone,Electronics,2,38092,5,0,72374.8,UPI,Flipkart App,Delivered,4,10836.21
+FK202500091,2025-10-28,2025-11-01,CUST1105,32,Female,Lucknow,Uttar Pradesh,Cookware Set,Home & Kitchen,1,3731,5,60,3604.45,Credit Card,Flipkart App,Delivered,4,1256.72
+FK202500092,2025-03-09,2025-03-10,CUST1046,33,Other,Mumbai,Maharashtra,Men T-Shirt,Fashion,1,595,20,0,476.0,Debit Card,Flipkart App,Delivered,1,16.87
+FK202500093,2025-09-01,2025-09-09,CUST1100,41,Other,Mumbai,Maharashtra,Bluetooth Earbuds,Electronics,1,2873,5,80,2809.35,Net Banking,Flipkart App,Delivered,8,852.75
+FK202500094,2025-08-23,2025-08-24,CUST1008,48,Female,Lucknow,Uttar Pradesh,Backpack,Accessories,1,2562,20,0,2049.6,Cash on Delivery,Flipkart App,Delivered,1,116.47
+FK202500095,2025-03-06,2025-03-11,CUST1080,58,Other,Delhi,Delhi,Backpack,Accessories,2,3416,0,0,6832.0,Net Banking,Flipkart Website,Delivered,5,2341.28
+FK202500096,2025-12-26,2025-12-28,CUST1110,59,Other,Kolkata,West Bengal,Running Shoes,Fashion,3,5892,10,40,15948.4,Net Banking,Flipkart App,Delivered,2,3551.65
+FK202500097,2025-02-18,,CUST1055,38,Other,Kolkata,West Bengal,Running Shoes,Fashion,1,4698,15,0,3993.3,Debit Card,Flipkart Website,Cancelled,6,0.0
+FK202500098,2025-02-19,,CUST1104,26,Other,Mumbai,Maharashtra,Bluetooth Earbuds,Electronics,2,6326,0,0,12652.0,UPI,Flipkart Website,Cancelled,6,0.0
+FK202500099,2025-05-28,2025-06-02,CUST1046,24,Other,Kolkata,West Bengal,Office Chair,Furniture,2,6502,10,80,11783.6,Net Banking,Flipkart App,Delivered,5,1304.05
+FK202500100,2025-02-28,2025-03-05,CUST1074,32,Female,Lucknow,Uttar Pradesh,Bluetooth Earbuds,Electronics,2,6079,5,0,11550.1,Net Banking,Flipkart App,Delivered,5,3476.86
+FK202500101,2025-06-29,2025-06-30,CUST1024,27,Other,Chennai,Tamil Nadu,Air Fryer,Home Appliances,1,7881,5,0,7486.95,EMI,Flipkart Website,Delivered,1,1586.86
+FK202500102,2025-07-12,2025-07-19,CUST1059,39,Male,Lucknow,Uttar Pradesh,Laptop,Electronics,3,53595,25,0,120588.75,Debit Card,Flipkart Website,Delivered,7,23792.67
+FK202500103,2025-11-13,2025-11-14,CUST1087,23,Female,Delhi,Delhi,Bedsheet Set,Home & Kitchen,3,1827,20,0,4384.8,Cash on Delivery,Flipkart Website,Delivered,1,43.84
+FK202500104,2025-06-26,2025-07-03,CUST1015,36,Other,Lucknow,Uttar Pradesh,Backpack,Accessories,2,2985,15,0,5074.5,EMI,Flipkart Website,Delivered,7,1303.03
+FK202500105,2025-04-15,2025-04-20,CUST1028,26,Female,Bengaluru,Karnataka,Mixer Grinder,Home Appliances,1,4326,5,40,4149.7,Debit Card,Flipkart Website,Delivered,5,618.53
+FK202500106,2025-12-27,2025-12-31,CUST1065,53,Other,Kolkata,West Bengal,Laptop,Electronics,2,36013,25,40,54059.5,Debit Card,Flipkart App,Returned,4,0.0
+FK202500107,2025-08-08,2025-08-15,CUST1091,58,Female,Pune,Maharashtra,Running Shoes,Fashion,2,1345,0,40,2730.0,Debit Card,Flipkart App,Returned,7,0.0
+FK202500108,2025-08-12,2025-08-14,CUST1032,45,Other,Pune,Maharashtra,Running Shoes,Fashion,2,1169,5,60,2281.1,Cash on Delivery,Flipkart App,Delivered,2,666.89
+FK202500109,2025-09-19,2025-09-21,CUST1068,50,Male,Delhi,Delhi,Running Shoes,Fashion,3,3540,10,0,9558.0,Debit Card,Flipkart Website,Delivered,2,2549.47
+FK202500110,2025-03-20,2025-03-22,CUST1023,58,Female,Delhi,Delhi,Bedsheet Set,Home & Kitchen,1,1103,0,0,1103.0,Cash on Delivery,Flipkart Website,Returned,2,0.0
+FK202500111,2025-08-14,2025-08-16,CUST1061,46,Other,Pune,Maharashtra,Office Chair,Furniture,3,13748,25,60,30993.0,Debit Card,Flipkart Website,Delivered,2,3872.18
+FK202500112,2025-01-30,2025-02-05,CUST1107,36,Male,Jaipur,Rajasthan,Air Fryer,Home Appliances,2,4420,20,0,7072.0,EMI,Flipkart App,Delivered,6,1286.24
+FK202500113,2025-10-20,,CUST1042,56,Female,Bengaluru,Karnataka,Air Fryer,Home Appliances,2,11807,15,60,20131.9,Net Banking,Flipkart App,Cancelled,4,0.0
+FK202500114,2025-11-27,2025-11-30,CUST1006,33,Other,Mumbai,Maharashtra,Smartphone,Electronics,1,41525,30,0,29067.5,Cash on Delivery,Flipkart Website,Returned,3,0.0
+FK202500115,2025-07-29,,CUST1087,56,Male,Chennai,Tamil Nadu,Mixer Grinder,Home Appliances,3,6082,5,0,17333.7,EMI,Flipkart Website,Cancelled,6,0.0
+FK202500116,2025-03-18,2025-03-24,CUST1011,55,Other,Chennai,Tamil Nadu,Laptop,Electronics,1,78213,20,80,62650.4,Credit Card,Flipkart Website,Returned,6,0.0
+FK202500117,2025-07-12,2025-07-18,CUST1105,26,Other,Chennai,Tamil Nadu,Men T-Shirt,Fashion,1,1101,20,80,960.8,EMI,Flipkart App,Returned,6,0.0
+FK202500118,2025-04-20,2025-04-26,CUST1099,49,Male,Chennai,Tamil Nadu,Office Chair,Furniture,2,15484,20,0,24774.4,Credit Card,Flipkart App,Delivered,6,6677.46
+FK202500119,2025-01-20,2025-01-26,CUST1113,57,Male,Lucknow,Uttar Pradesh,Bluetooth Earbuds,Electronics,2,1332,30,0,1864.8,Net Banking,Flipkart Website,Returned,6,0.0
+FK202500120,2025-01-23,,CUST1047,33,Female,Delhi,Delhi,Bluetooth Earbuds,Electronics,1,2029,30,80,1500.3,Net Banking,Flipkart Website,Cancelled,7,0.0
+FK202500121,2025-07-08,2025-07-16,CUST1060,36,Female,Jaipur,Rajasthan,Cookware Set,Home & Kitchen,1,4676,20,0,3740.8,Net Banking,Flipkart Website,Delivered,8,681.42
+FK202500122,2025-11-25,2025-12-03,CUST1112,41,Other,Chennai,Tamil Nadu,Bluetooth Earbuds,Electronics,1,7391,30,60,5233.7,UPI,Flipkart App,Delivered,8,701.42
+FK202500123,2025-02-16,,CUST1105,46,Female,Delhi,Delhi,Men T-Shirt,Fashion,1,470,10,40,463.0,UPI,Flipkart Website,Cancelled,4,0.0
+FK202500124,2025-04-25,2025-04-26,CUST1041,24,Other,Mumbai,Maharashtra,Smartphone,Electronics,3,37982,10,0,102551.4,EMI,Flipkart Website,Delivered,1,25902.22
+FK202500125,2025-12-28,2026-01-05,CUST1058,57,Male,Jaipur,Rajasthan,Cookware Set,Home & Kitchen,1,2195,0,0,2195.0,UPI,Flipkart App,Delivered,8,438.62
+FK202500126,2025-05-28,2025-06-01,CUST1039,25,Male,Kolkata,West Bengal,Men T-Shirt,Fashion,1,740,20,80,672.0,Credit Card,Flipkart Website,Delivered,4,134.66
+FK202500127,2025-10-02,2025-10-03,CUST1081,50,Other,Jaipur,Rajasthan,Office Chair,Furniture,3,17507,15,0,44642.85,Credit Card,Flipkart App,Returned,1,0.0
+FK202500128,2025-12-07,2025-12-09,CUST1068,41,Male,Kolkata,West Bengal,Men T-Shirt,Fashion,1,1178,20,0,942.4,Net Banking,Flipkart App,Delivered,2,191.15
+FK202500129,2025-07-02,2025-07-04,CUST1045,33,Other,Chennai,Tamil Nadu,Running Shoes,Fashion,1,4850,25,40,3677.5,EMI,Flipkart App,Delivered,2,-277.43
+FK202500130,2025-06-23,2025-06-26,CUST1107,47,Other,Pune,Maharashtra,Cookware Set,Home & Kitchen,3,5765,30,0,12106.5,Cash on Delivery,Flipkart App,Returned,3,0.0
+FK202500131,2025-04-13,2025-04-14,CUST1041,37,Other,Hyderabad,Telangana,Cookware Set,Home & Kitchen,1,2103,25,40,1617.25,Cash on Delivery,Flipkart Website,Delivered,1,378.84
+FK202500132,2025-05-20,2025-05-22,CUST1103,41,Female,Bengaluru,Karnataka,Men T-Shirt,Fashion,3,373,5,0,1063.05,Cash on Delivery,Flipkart Website,Delivered,2,318.16
+FK202500133,2025-05-17,2025-05-19,CUST1094,45,Male,Pune,Maharashtra,Cricket Bat,Sports,2,3966,5,40,7575.4,Cash on Delivery,Flipkart App,Returned,2,0.0
+FK202500134,2025-08-17,2025-08-24,CUST1022,46,Female,Chennai,Tamil Nadu,Mixer Grinder,Home Appliances,2,4206,0,0,8412.0,Cash on Delivery,Flipkart App,Delivered,7,2871.01
+FK202500135,2025-12-10,2025-12-17,CUST1047,50,Other,Bengaluru,Karnataka,Bedsheet Set,Home & Kitchen,3,1943,15,0,4954.65,EMI,Flipkart App,Delivered,7,679.24
+FK202500136,2025-11-27,2025-12-03,CUST1047,42,Other,Mumbai,Maharashtra,Smartphone,Electronics,3,21357,25,40,48093.25,UPI,Flipkart App,Delivered,6,10396.96
+FK202500137,2025-09-29,2025-10-05,CUST1051,38,Other,Ahmedabad,Gujarat,Office Chair,Furniture,2,11871,10,40,21407.8,Debit Card,Flipkart App,Delivered,6,3289.32
+FK202500138,2025-05-15,2025-05-20,CUST1091,46,Male,Lucknow,Uttar Pradesh,Laptop,Electronics,3,38396,5,40,109468.6,Net Banking,Flipkart Website,Delivered,5,28346.43
+FK202500139,2025-08-16,2025-08-18,CUST1104,38,Other,Jaipur,Rajasthan,Bedsheet Set,Home & Kitchen,1,2510,0,0,2510.0,Debit Card,Flipkart App,Delivered,2,540.46
+FK202500140,2025-09-18,2025-09-22,CUST1016,30,Male,Delhi,Delhi,Mixer Grinder,Home Appliances,2,6241,10,0,11233.8,Credit Card,Flipkart Website,Delivered,4,1861.89
+FK202500141,2025-11-10,2025-11-12,CUST1009,37,Female,Lucknow,Uttar Pradesh,Smartphone,Electronics,3,35651,20,0,85562.4,EMI,Flipkart Website,Delivered,2,11531.95
+FK202500142,2025-08-19,2025-08-27,CUST1088,51,Female,Pune,Maharashtra,Mixer Grinder,Home Appliances,2,5165,30,60,7291.0,Credit Card,Flipkart App,Delivered,8,1116.76
+FK202500143,2025-06-05,2025-06-08,CUST1021,38,Other,Lucknow,Uttar Pradesh,Cookware Set,Home & Kitchen,2,2056,20,0,3289.6,Credit Card,Flipkart Website,Delivered,3,84.16
+FK202500144,2025-03-06,2025-03-11,CUST1079,52,Male,Lucknow,Uttar Pradesh,Mixer Grinder,Home Appliances,1,4126,10,0,3713.4,Net Banking,Flipkart App,Delivered,5,691.46
+FK202500145,2025-10-16,2025-10-17,CUST1106,19,Male,Ahmedabad,Gujarat,Air Fryer,Home Appliances,1,6026,25,60,4579.5,UPI,Flipkart Website,Delivered,1,42.21
+FK202500146,2025-05-29,2025-06-03,CUST1062,33,Other,Jaipur,Rajasthan,Office Chair,Furniture,3,7953,15,60,20340.15,Cash on Delivery,Flipkart Website,Returned,5,0.0
+FK202500147,2025-04-15,,CUST1078,27,Female,Jaipur,Rajasthan,Backpack,Accessories,3,797,0,0,2391.0,EMI,Flipkart Website,Cancelled,6,0.0
+FK202500148,2025-05-04,2025-05-12,CUST1016,35,Female,Mumbai,Maharashtra,Bedsheet Set,Home & Kitchen,2,1913,5,0,3634.7,Credit Card,Flipkart App,Delivered,8,942.74
+FK202500149,2025-10-23,2025-10-29,CUST1025,28,Female,Delhi,Delhi,Laptop,Electronics,2,41632,15,60,70834.4,Net Banking,Flipkart Website,Delivered,6,14185.54
+FK202500150,2025-05-04,,CUST1075,40,Male,Lucknow,Uttar Pradesh,Backpack,Accessories,2,1762,0,0,3524.0,UPI,Flipkart Website,Cancelled,4,0.0
+FK202500151,2025-08-09,2025-08-12,CUST1113,34,Other,Bengaluru,Karnataka,Backpack,Accessories,3,2946,25,40,6668.5,Debit Card,Flipkart Website,Delivered,3,936.35
+FK202500152,2025-05-28,2025-05-30,CUST1050,50,Female,Pune,Maharashtra,Women Kurti,Fashion,2,584,0,60,1228.0,Net Banking,Flipkart Website,Returned,2,0.0
+FK202500153,2025-07-11,,CUST1072,41,Male,Mumbai,Maharashtra,Fiction Book,Books,3,837,20,0,2008.8,Credit Card,Flipkart Website,Cancelled,6,0.0
+FK202500154,2025-08-22,2025-08-25,CUST1078,50,Male,Jaipur,Rajasthan,Mixer Grinder,Home Appliances,1,2129,0,0,2129.0,Debit Card,Flipkart Website,Returned,3,0.0
+FK202500155,2025-09-30,2025-10-08,CUST1091,54,Female,Lucknow,Uttar Pradesh,Bluetooth Earbuds,Electronics,3,3919,25,0,8817.75,Cash on Delivery,Flipkart App,Returned,8,0.0
+FK202500156,2025-08-31,2025-09-05,CUST1084,55,Other,Bengaluru,Karnataka,Women Kurti,Fashion,3,1755,0,40,5305.0,Credit Card,Flipkart App,Returned,5,0.0
+FK202500157,2025-12-15,2025-12-19,CUST1005,54,Other,Kolkata,West Bengal,Air Fryer,Home Appliances,1,11371,20,80,9176.8,UPI,Flipkart App,Delivered,4,613.48
+FK202500158,2025-09-14,,CUST1112,21,Other,Hyderabad,Telangana,Smartphone,Electronics,2,40903,15,0,69535.1,Credit Card,Flipkart App,Cancelled,8,0.0
+FK202500159,2025-09-30,,CUST1070,40,Other,Delhi,Delhi,Mixer Grinder,Home Appliances,3,4462,15,60,11438.1,EMI,Flipkart Website,Cancelled,6,0.0
+FK202500160,2025-05-28,2025-06-01,CUST1089,49,Female,Hyderabad,Telangana,Air Fryer,Home Appliances,1,11432,5,0,10860.4,Cash on Delivery,Flipkart Website,Delivered,4,2698.63
+FK202500161,2025-06-26,,CUST1038,20,Female,Kolkata,West Bengal,Mixer Grinder,Home Appliances,2,4040,0,60,8140.0,EMI,Flipkart App,Cancelled,3,0.0
+FK202500162,2025-05-19,2025-05-24,CUST1018,24,Other,Hyderabad,Telangana,Women Kurti,Fashion,3,2210,10,80,6047.0,EMI,Flipkart App,Returned,5,0.0
+FK202500163,2025-07-31,2025-08-06,CUST1092,48,Male,Bengaluru,Karnataka,Smartwatch,Electronics,3,3163,20,0,7591.2,EMI,Flipkart App,Delivered,6,634.75
+FK202500164,2025-11-30,,CUST1097,36,Female,Jaipur,Rajasthan,Smartphone,Electronics,1,48067,15,80,40936.95,Debit Card,Flipkart App,Cancelled,4,0.0
+FK202500165,2025-08-02,2025-08-05,CUST1120,20,Female,Bengaluru,Karnataka,Cricket Bat,Sports,3,1531,20,0,3674.4,Cash on Delivery,Flipkart App,Delivered,3,420.55
+FK202500166,2025-05-26,2025-06-03,CUST1083,52,Other,Mumbai,Maharashtra,Cricket Bat,Sports,1,3170,0,0,3170.0,Cash on Delivery,Flipkart App,Delivered,8,899.29
+FK202500167,2025-08-23,2025-08-28,CUST1092,29,Male,Pune,Maharashtra,Fiction Book,Books,2,715,10,0,1287.0,EMI,Flipkart Website,Delivered,5,180.02
+FK202500168,2025-09-21,,CUST1012,43,Other,Kolkata,West Bengal,Cookware Set,Home & Kitchen,3,3415,25,0,7683.75,UPI,Flipkart App,Cancelled,6,0.0
+FK202500169,2025-05-17,,CUST1039,55,Other,Hyderabad,Telangana,Bluetooth Earbuds,Electronics,2,4611,5,0,8760.9,Net Banking,Flipkart App,Cancelled,6,0.0
+FK202500170,2025-03-23,2025-03-30,CUST1088,50,Other,Jaipur,Rajasthan,Men T-Shirt,Fashion,3,1035,5,0,2949.75,Debit Card,Flipkart App,Delivered,7,651.22
+FK202500171,2025-03-20,,CUST1096,56,Female,Delhi,Delhi,Office Chair,Furniture,2,9333,20,0,14932.8,Cash on Delivery,Flipkart Website,Cancelled,8,0.0
+FK202500172,2025-09-27,2025-10-05,CUST1068,41,Male,Ahmedabad,Gujarat,Cookware Set,Home & Kitchen,3,5402,30,0,11344.2,Net Banking,Flipkart App,Delivered,8,-1018.49
+FK202500173,2025-09-24,2025-10-02,CUST1015,31,Other,Delhi,Delhi,Smartphone,Electronics,3,47890,5,60,136546.5,Net Banking,Flipkart Website,Delivered,8,34713.43
+FK202500174,2025-08-22,,CUST1072,47,Other,Lucknow,Uttar Pradesh,Laptop,Electronics,2,101895,30,0,142653.0,Debit Card,Flipkart App,Cancelled,1,0.0
+FK202500175,2025-06-26,,CUST1070,21,Male,Bengaluru,Karnataka,Running Shoes,Fashion,1,3083,25,0,2312.25,Cash on Delivery,Flipkart App,Cancelled,2,0.0
+FK202500176,2025-07-15,2025-07-23,CUST1112,42,Female,Kolkata,West Bengal,Men T-Shirt,Fashion,1,1136,30,0,795.2,UPI,Flipkart App,Delivered,8,-72.48
+FK202500177,2025-01-02,2025-01-03,CUST1039,47,Other,Delhi,Delhi,Office Chair,Furniture,1,10197,5,60,9747.15,EMI,Flipkart Website,Delivered,1,2870.97
+FK202500178,2025-02-27,2025-02-28,CUST1104,60,Female,Chennai,Tamil Nadu,Mixer Grinder,Home Appliances,1,4907,5,40,4701.65,Net Banking,Flipkart App,Delivered,1,1447.92
+FK202500179,2025-05-06,2025-05-07,CUST1052,46,Male,Ahmedabad,Gujarat,Smartwatch,Electronics,1,8252,0,60,8312.0,Net Banking,Flipkart App,Delivered,1,3459.34
+FK202500180,2025-10-23,2025-10-29,CUST1031,37,Male,Ahmedabad,Gujarat,Cookware Set,Home & Kitchen,1,1461,20,0,1168.8,EMI,Flipkart App,Delivered,6,239.31
+FK202500181,2025-10-12,,CUST1007,40,Other,Delhi,Delhi,Running Shoes,Fashion,2,3460,0,60,6980.0,EMI,Flipkart Website,Cancelled,8,0.0
+FK202500182,2025-04-05,,CUST1031,32,Female,Chennai,Tamil Nadu,Cookware Set,Home & Kitchen,2,5295,25,40,7982.5,EMI,Flipkart App,Cancelled,8,0.0
+FK202500183,2025-03-10,2025-03-17,CUST1032,34,Male,Lucknow,Uttar Pradesh,Cookware Set,Home & Kitchen,1,4792,20,40,3873.6,Debit Card,Flipkart App,Returned,7,0.0
+FK202500184,2025-05-18,2025-05-25,CUST1087,56,Other,Hyderabad,Telangana,Cricket Bat,Sports,2,4483,0,60,9026.0,UPI,Flipkart App,Delivered,7,2266.53
+FK202500185,2025-04-08,2025-04-10,CUST1096,48,Male,Bengaluru,Karnataka,Smartwatch,Electronics,2,8611,5,0,16360.9,EMI,Flipkart App,Delivered,2,5118.98
+FK202500186,2025-06-07,2025-06-12,CUST1047,50,Female,Lucknow,Uttar Pradesh,Running Shoes,Fashion,3,2959,10,0,7989.3,Cash on Delivery,Flipkart App,Delivered,5,2029.65
+FK202500187,2025-04-24,2025-04-27,CUST1003,34,Other,Bengaluru,Karnataka,Cookware Set,Home & Kitchen,2,4845,5,0,9205.5,Net Banking,Flipkart Website,Returned,3,0.0
+FK202500188,2025-10-09,,CUST1033,49,Other,Hyderabad,Telangana,Men T-Shirt,Fashion,1,611,10,0,549.9,EMI,Flipkart Website,Cancelled,6,0.0
+FK202500189,2025-04-05,,CUST1068,20,Male,Lucknow,Uttar Pradesh,Backpack,Accessories,3,1188,30,0,2494.8,EMI,Flipkart App,Cancelled,1,0.0
+FK202500190,2025-04-22,2025-04-30,CUST1048,21,Other,Delhi,Delhi,Cookware Set,Home & Kitchen,2,1051,5,80,2076.9,EMI,Flipkart Website,Delivered,8,740.99
+FK202500191,2025-09-29,2025-10-04,CUST1069,36,Male,Bengaluru,Karnataka,Office Chair,Furniture,1,12493,0,60,12553.0,Net Banking,Flipkart Website,Delivered,5,3653.06
+FK202500192,2025-09-27,2025-10-02,CUST1105,40,Female,Hyderabad,Telangana,Cookware Set,Home & Kitchen,1,2467,0,60,2527.0,Cash on Delivery,Flipkart App,Returned,5,0.0
+FK202500193,2025-12-17,2025-12-19,CUST1084,59,Male,Hyderabad,Telangana,Women Kurti,Fashion,2,2062,20,0,3299.2,UPI,Flipkart Website,Delivered,2,-72.81
+FK202500194,2025-09-13,2025-09-20,CUST1083,39,Other,Delhi,Delhi,Running Shoes,Fashion,3,4088,15,0,10424.4,UPI,Flipkart App,Delivered,7,1437.1
+FK202500195,2025-10-06,2025-10-07,CUST1023,38,Male,Mumbai,Maharashtra,Smartwatch,Electronics,3,8427,20,40,20264.8,Credit Card,Flipkart App,Delivered,1,3956.97
+FK202500196,2025-12-13,,CUST1050,26,Other,Ahmedabad,Gujarat,Cookware Set,Home & Kitchen,1,4261,10,0,3834.9,EMI,Flipkart App,Cancelled,6,0.0
+FK202500197,2025-11-06,2025-11-13,CUST1100,38,Male,Mumbai,Maharashtra,Mixer Grinder,Home Appliances,1,4633,0,40,4673.0,EMI,Flipkart Website,Delivered,7,1727.73
+FK202500198,2025-04-06,,CUST1011,57,Female,Kolkata,West Bengal,Cookware Set,Home & Kitchen,2,4689,5,0,8909.1,Credit Card,Flipkart App,Cancelled,7,0.0
+FK202500199,2025-06-12,,CUST1014,23,Male,Delhi,Delhi,Laptop,Electronics,1,70123,15,80,59684.55,Debit Card,Flipkart Website,Cancelled,6,0.0
+FK202500200,2025-10-12,2025-10-19,CUST1014,19,Male,Jaipur,Rajasthan,Women Kurti,Fashion,1,1503,5,0,1427.85,Debit Card,Flipkart App,Returned,7,0.0
