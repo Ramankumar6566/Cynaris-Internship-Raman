@@ -1,0 +1,41 @@
+Order_ID,Order_Date,Region,Category,Product,Quantity,Unit_Price,Sales_Amount,Month
+ORD001,2026-01-05,North,Electronics,Laptop,2,45000,90000,2026-01
+ORD002,2026-01-08,South,Furniture,Office Chair,5,3500,17500,2026-01
+ORD003,2026-01-12,East,Clothing,Jacket,8,1800,14400,2026-01
+ORD004,2026-01-18,West,Electronics,Headphones,10,2200,22000,2026-01
+ORD005,2026-01-23,Central,Groceries,Rice Pack,20,900,18000,2026-01
+ORD006,2026-02-03,North,Furniture,Desk,3,8500,25500,2026-02
+ORD007,2026-02-07,South,Electronics,Mobile Phone,4,18000,72000,2026-02
+ORD008,2026-02-11,East,Groceries,Cooking Oil,15,650,9750,2026-02
+ORD009,2026-02-16,West,Clothing,Shoes,6,2400,14400,2026-02
+ORD010,2026-02-25,Central,Electronics,Monitor,5,12500,62500,2026-02
+ORD011,2026-03-02,North,Clothing,T-Shirt,12,700,8400,2026-03
+ORD012,2026-03-06,South,Groceries,Wheat Flour,25,500,12500,2026-03
+ORD013,2026-03-10,East,Electronics,Tablet,3,22000,66000,2026-03
+ORD014,2026-03-17,West,Furniture,Bookshelf,2,7800,15600,2026-03
+ORD015,2026-03-26,Central,Clothing,Jeans,7,1600,11200,2026-03
+ORD016,2026-04-04,North,Electronics,Laptop,1,48000,48000,2026-04
+ORD017,2026-04-09,South,Furniture,Dining Table,2,16000,32000,2026-04
+ORD018,2026-04-13,East,Clothing,Shirt,9,1300,11700,2026-04
+ORD019,2026-04-19,West,Groceries,Tea Pack,18,350,6300,2026-04
+ORD020,2026-04-27,Central,Electronics,Keyboard,11,1200,13200,2026-04
+ORD021,2026-05-03,North,Groceries,Rice Pack,30,900,27000,2026-05
+ORD022,2026-05-08,South,Electronics,Headphones,7,2500,17500,2026-05
+ORD023,2026-05-14,East,Furniture,Office Chair,4,4200,16800,2026-05
+ORD024,2026-05-20,West,Clothing,Jacket,5,2100,10500,2026-05
+ORD025,2026-05-28,Central,Groceries,Cooking Oil,22,650,14300,2026-05
+ORD026,2026-06-02,North,Furniture,Desk,4,9000,36000,2026-06
+ORD027,2026-06-07,South,Clothing,Shoes,8,2600,20800,2026-06
+ORD028,2026-06-12,East,Electronics,Mobile Phone,6,17500,105000,2026-06
+ORD029,2026-06-18,West,Electronics,Monitor,3,13000,39000,2026-06
+ORD030,2026-06-25,Central,Furniture,Bookshelf,3,8000,24000,2026-06
+ORD031,2026-07-04,North,Electronics,Tablet,4,21500,86000,2026-07
+ORD032,2026-07-09,South,Groceries,Wheat Flour,28,520,14560,2026-07
+ORD033,2026-07-15,East,Clothing,Jeans,10,1700,17000,2026-07
+ORD034,2026-07-21,West,Furniture,Dining Table,1,17500,17500,2026-07
+ORD035,2026-07-29,Central,Electronics,Keyboard,14,1250,17500,2026-07
+ORD036,2026-08-03,North,Clothing,Shirt,11,1400,15400,2026-08
+ORD037,2026-08-08,South,Electronics,Laptop,2,46000,92000,2026-08
+ORD038,2026-08-14,East,Groceries,Tea Pack,24,360,8640,2026-08
+ORD039,2026-08-20,West,Electronics,Mobile Phone,5,18500,92500,2026-08
+ORD040,2026-08-27,Central,Furniture,Office Chair,6,3900,23400,2026-08
