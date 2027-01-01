@@ -1,0 +1,501 @@
+Order_ID,Order_Date,Customer_ID,City,Gender,Product_Category,Order_Value,Delivery_Time,Customer_Rating,Branch,Payment_Method
+ORD10001,2026-08-07,CUST2314,Chennai,Female,Grocery,944.05,47.6,4.1,Branch B,Debit Card
+ORD10002,2026-02-08,CUST2060,Delhi,Female,Beauty,1215.91,33.6,3.8,Branch A,Net Banking
+ORD10003,2026-10-05,CUST2153,Kolkata,Female,Fashion,716.23,24.3,4.6,Branch A,UPI
+ORD10004,2026-12-26,CUST2043,Kolkata,Male,Home & Kitchen,1419.47,34.3,4.1,Branch A,Debit Card
+ORD10005,2026-07-22,CUST2269,Delhi,Female,Sports,1164.72,26.3,4.0,Branch A,Cash on Delivery
+ORD10006,2026-03-06,CUST2250,Chennai,Female,Electronics,1274.71,25.6,4.4,Branch A,UPI
+ORD10007,2026-01-08,CUST2283,Bengaluru,Female,Electronics,948.68,34.0,3.3,Branch B,UPI
+ORD10008,2026-12-23,CUST2268,Delhi,Female,Fashion,1267.17,28.7,4.3,Branch A,Debit Card
+ORD10009,2026-04-26,CUST2108,Chennai,Female,Grocery,1325.75,30.2,5.0,Branch A,Debit Card
+ORD10010,2026-02-10,CUST2024,Mumbai,Other,Home & Kitchen,1133.56,28.6,4.2,Branch B,UPI
+ORD10011,2026-03-06,CUST2326,Jaipur,Male,Beauty,1133.91,30.5,3.8,Branch B,Cash on Delivery
+ORD10012,2026-04-04,CUST2173,Jaipur,Female,Electronics,1142.18,31.0,3.7,Branch B,Credit Card
+ORD10013,2026-08-28,CUST2034,Delhi,Female,Grocery,881.43,16.9,3.8,Branch B,Cash on Delivery
+ORD10014,2026-11-22,CUST2325,Hyderabad,Male,Electronics,1046.07,32.5,3.8,Branch B,Cash on Delivery
+ORD10015,2026-04-11,CUST2348,Mumbai,Female,Grocery,1044.92,22.6,3.8,Branch B,Cash on Delivery
+ORD10016,2026-09-08,CUST2156,Chennai,Male,Electronics,1168.18,19.8,4.4,Branch B,Credit Card
+ORD10017,2026-01-24,CUST2270,Bengaluru,Female,Sports,1309.96,28.1,3.3,Branch A,UPI
+ORD10018,2026-01-04,CUST2013,Hyderabad,Male,Fashion,836.54,29.0,4.4,Branch B,Credit Card
+ORD10019,2026-01-21,CUST2033,Chennai,Male,Fashion,1051.25,24.3,3.8,Branch B,UPI
+ORD10020,2026-12-03,CUST2097,Chennai,Female,Home & Kitchen,1420.73,33.5,4.1,Branch B,Debit Card
+ORD10021,2026-08-01,CUST2230,Chennai,Male,Electronics,908.97,20.4,3.4,Branch B,UPI
+ORD10022,2026-10-21,CUST2047,Mumbai,Male,Electronics,890.88,26.1,4.6,Branch B,Credit Card
+ORD10023,2026-01-08,CUST2012,Kolkata,Male,Beauty,1126.53,25.0,4.7,Branch A,UPI
+ORD10024,2026-01-09,CUST2235,Pune,Male,Fashion,1274.21,28.2,4.4,Branch B,UPI
+ORD10025,2026-11-06,CUST2270,Kolkata,Female,Home & Kitchen,1082.63,30.2,3.4,Branch A,UPI
+ORD10026,2026-02-07,CUST2259,Hyderabad,Female,Grocery,1385.66,22.5,4.5,Branch A,Credit Card
+ORD10027,2026-02-26,CUST2280,Jaipur,Male,Electronics,1277.06,32.8,4.3,Branch A,Debit Card
+ORD10028,2026-07-09,CUST2281,Hyderabad,Female,Home & Kitchen,1273.62,28.9,3.4,Branch A,UPI
+ORD10029,2026-08-10,CUST2211,Kolkata,Male,Fashion,1207.45,17.1,3.9,Branch B,Cash on Delivery
+ORD10030,2026-03-25,CUST2182,Mumbai,Female,Home & Kitchen,1615.36,16.7,4.1,Branch B,Cash on Delivery
+ORD10031,2026-06-12,CUST2300,Mumbai,Male,Fashion,1032.81,28.4,4.2,Branch B,UPI
+ORD10032,2026-09-04,CUST2122,Chennai,Male,Electronics,619.19,27.2,4.2,Branch A,Debit Card
+ORD10033,2026-06-11,CUST2035,Chennai,Male,Electronics,1448.98,27.9,4.1,Branch B,UPI
+ORD10034,2026-05-20,CUST2264,Pune,Female,Sports,974.73,28.3,4.9,Branch A,UPI
+ORD10035,2026-01-27,CUST2097,Delhi,Male,Electronics,1104.81,29.9,4.5,Branch B,Credit Card
+ORD10036,2026-06-14,CUST2343,Kolkata,Male,Grocery,1381.2,34.2,2.8,Branch A,UPI
+ORD10037,2026-10-21,CUST2145,Delhi,Female,Sports,711.48,21.8,4.0,Branch A,Cash on Delivery
+ORD10038,2026-08-17,CUST2299,Chennai,Female,Home & Kitchen,792.12,21.5,3.9,Branch B,Cash on Delivery
+ORD10039,2026-11-22,CUST2015,Jaipur,Male,Fashion,711.71,21.9,3.1,Branch B,Cash on Delivery
+ORD10040,2026-02-16,CUST2231,Chennai,Female,Grocery,897.35,30.2,4.2,Branch A,Credit Card
+ORD10041,2026-01-05,CUST2157,Pune,Female,Sports,1181.12,36.0,4.5,Branch B,Credit Card
+ORD10042,2026-07-20,CUST2162,Jaipur,Male,Electronics,1200.56,25.9,3.6,Branch A,Net Banking
+ORD10043,2026-03-07,CUST2093,Jaipur,Female,Sports,1143.54,13.5,4.1,Branch B,UPI
+ORD10044,2026-08-05,CUST2340,Hyderabad,Male,Sports,755.06,18.3,3.5,Branch B,UPI
+ORD10045,2026-11-26,CUST2138,Hyderabad,Female,Electronics,548.68,23.5,3.8,Branch A,Credit Card
+ORD10046,2026-05-04,CUST2298,Mumbai,Male,Electronics,1092.5,25.2,4.9,Branch A,UPI
+ORD10047,2026-07-20,CUST2149,Chennai,Female,Grocery,971.49,26.0,3.7,Branch B,UPI
+ORD10048,2026-09-06,CUST2017,Jaipur,Male,Electronics,1185.66,28.7,4.4,Branch A,UPI
+ORD10049,2026-02-24,CUST2308,Hyderabad,Male,Beauty,1241.45,26.6,3.3,Branch A,Credit Card
+ORD10050,2026-11-24,CUST2065,Delhi,Female,Electronics,1111.8,34.8,5.0,Branch A,UPI
+ORD10051,2026-03-16,CUST2095,Bengaluru,Male,Grocery,1254.83,24.4,4.2,Branch B,UPI
+ORD10052,2026-10-23,CUST2302,Hyderabad,Female,Fashion,1132.72,23.3,4.1,Branch A,UPI
+ORD10053,2026-08-29,CUST2313,Mumbai,Other,Electronics,1201.91,31.4,4.4,Branch A,UPI
+ORD10054,2026-02-21,CUST2321,Jaipur,Female,Electronics,917.93,19.3,3.5,Branch A,Cash on Delivery
+ORD10055,2026-09-22,CUST2150,Chennai,Male,Fashion,1038.69,30.8,4.7,Branch A,UPI
+ORD10056,2026-03-13,CUST2265,Mumbai,Female,Beauty,1125.26,29.1,3.8,Branch B,Debit Card
+ORD10057,2026-08-07,CUST2115,Bengaluru,Male,Electronics,1268.72,27.6,4.1,Branch A,Debit Card
+ORD10058,2026-12-17,CUST2260,Kolkata,Male,Grocery,989.44,38.0,3.7,Branch B,UPI
+ORD10059,2026-12-14,CUST2176,Jaipur,Female,Beauty,1199.87,24.8,3.9,Branch A,Cash on Delivery
+ORD10060,2026-11-15,CUST2019,Kolkata,Female,Fashion,1018.86,40.9,4.3,Branch B,Debit Card
+ORD10061,2026-06-30,CUST2147,Bengaluru,Female,Sports,1052.97,27.1,4.3,Branch A,Credit Card
+ORD10062,2026-07-24,CUST2164,Bengaluru,Male,Beauty,1270.79,20.8,4.5,Branch A,UPI
+ORD10063,2026-04-20,CUST2091,Mumbai,Female,Grocery,621.6,28.9,3.9,Branch B,UPI
+ORD10064,2026-12-03,CUST2132,Kolkata,Female,Fashion,781.81,22.0,4.2,Branch B,Net Banking
+ORD10065,2026-06-24,CUST2176,Kolkata,Male,Grocery,739.1,24.0,3.9,Branch A,Debit Card
+ORD10066,2026-10-09,CUST2018,Kolkata,Female,Beauty,543.27,30.9,5.0,Branch A,Cash on Delivery
+ORD10067,2026-05-12,CUST2054,Bengaluru,Male,Sports,924.0,31.8,3.2,Branch B,Cash on Delivery
+ORD10068,2026-09-28,CUST2269,Mumbai,Male,Home & Kitchen,1252.37,24.8,4.6,Branch B,UPI
+ORD10069,2026-03-23,CUST2124,Jaipur,Female,Grocery,1014.48,34.4,4.8,Branch A,Debit Card
+ORD10070,2026-09-25,CUST2213,Jaipur,Other,Home & Kitchen,1125.49,35.4,3.5,Branch B,Credit Card
+ORD10071,2026-01-17,CUST2199,Pune,Male,Electronics,1330.52,37.1,5.0,Branch A,Debit Card
+ORD10072,2026-02-08,CUST2193,Bengaluru,Male,Electronics,1385.37,31.7,4.4,Branch B,UPI
+ORD10073,2026-05-09,CUST2145,Bengaluru,Male,Sports,1064.1,36.7,4.4,Branch B,UPI
+ORD10074,2026-06-25,CUST2170,Bengaluru,Female,Grocery,1391.32,17.2,4.0,Branch B,Debit Card
+ORD10075,2026-09-17,CUST2289,Pune,Male,Home & Kitchen,1101.19,26.6,3.8,Branch B,Debit Card
+ORD10076,2026-05-12,CUST2338,Kolkata,Male,Grocery,887.4,23.3,4.0,Branch A,Credit Card
+ORD10077,2026-01-07,CUST2090,Pune,Other,Electronics,943.29,29.2,4.1,Branch B,UPI
+ORD10078,2026-04-29,CUST2235,Delhi,Male,Electronics,739.48,25.1,4.6,Branch B,UPI
+ORD10079,2026-06-10,CUST2340,Kolkata,Female,Beauty,875.73,27.5,4.0,Branch B,Net Banking
+ORD10080,2026-07-18,CUST2003,Bengaluru,Male,Beauty,997.66,39.8,3.7,Branch A,Credit Card
+ORD10081,2026-08-24,CUST2275,Kolkata,Female,Sports,1264.82,27.5,4.3,Branch B,Credit Card
+ORD10082,2026-04-01,CUST2174,Jaipur,Male,Grocery,1475.78,31.0,4.4,Branch B,Credit Card
+ORD10083,2026-08-11,CUST2339,Pune,Male,Fashion,762.1,27.1,4.5,Branch A,UPI
+ORD10084,2026-08-19,CUST2203,Jaipur,Male,Grocery,1170.35,29.0,4.3,Branch B,Credit Card
+ORD10085,2026-10-11,CUST2294,Chennai,Female,Home & Kitchen,840.67,28.5,4.0,Branch A,Credit Card
+ORD10086,2026-07-10,CUST2059,Hyderabad,Female,Grocery,1189.18,31.2,3.7,Branch A,Cash on Delivery
+ORD10087,2026-10-23,CUST2050,Delhi,Male,Fashion,1049.85,35.5,3.7,Branch A,Cash on Delivery
+ORD10088,2026-03-22,CUST2325,Jaipur,Male,Electronics,658.89,38.4,3.4,Branch A,Cash on Delivery
+ORD10089,2026-09-17,CUST2185,Pune,Female,Electronics,1293.51,30.4,4.1,Branch B,Credit Card
+ORD10090,2026-01-17,CUST2196,Mumbai,Male,Sports,940.85,32.0,3.9,Branch B,Credit Card
+ORD10091,2026-02-07,CUST2060,Jaipur,Male,Electronics,957.2,21.6,3.7,Branch B,Debit Card
+ORD10092,2026-11-12,CUST2080,Bengaluru,Female,Sports,833.96,28.0,2.5,Branch B,Cash on Delivery
+ORD10093,2026-06-23,CUST2287,Chennai,Male,Grocery,929.51,34.1,3.6,Branch A,Credit Card
+ORD10094,2026-08-15,CUST2107,Mumbai,Male,Electronics,1178.41,33.7,4.7,Branch A,Debit Card
+ORD10095,2026-08-09,CUST2205,Pune,Male,Sports,1036.47,29.8,3.8,Branch A,Debit Card
+ORD10096,2026-09-11,CUST2111,Hyderabad,Male,Electronics,1155.59,33.8,4.3,Branch A,Debit Card
+ORD10097,2026-03-31,CUST2093,Hyderabad,Female,Electronics,1163.24,31.4,3.3,Branch B,Debit Card
+ORD10098,2026-03-07,CUST2059,Pune,Female,Beauty,1383.75,35.7,4.6,Branch B,UPI
+ORD10099,2026-01-16,CUST2326,Kolkata,Female,Fashion,1001.16,30.2,3.9,Branch B,Credit Card
+ORD10100,2026-11-12,CUST2330,Hyderabad,Male,Fashion,740.32,26.4,4.1,Branch B,Credit Card
+ORD10101,2026-03-23,CUST2041,Jaipur,Female,Fashion,1325.46,30.5,5.0,Branch B,UPI
+ORD10102,2026-07-29,CUST2124,Hyderabad,Male,Beauty,1003.76,12.0,4.7,Branch B,Cash on Delivery
+ORD10103,2026-06-16,CUST2198,Mumbai,Female,Electronics,1336.36,30.8,4.0,Branch A,Credit Card
+ORD10104,2026-03-01,CUST2135,Bengaluru,Male,Fashion,1168.18,12.0,3.7,Branch B,UPI
+ORD10105,2026-06-01,CUST2253,Mumbai,Female,Beauty,1049.84,18.2,4.0,Branch A,Cash on Delivery
+ORD10106,2026-01-31,CUST2092,Pune,Male,Home & Kitchen,1160.22,31.2,4.2,Branch B,Debit Card
+ORD10107,2026-03-06,CUST2021,Chennai,Male,Grocery,1528.73,31.4,4.1,Branch A,Debit Card
+ORD10108,2026-02-20,CUST2118,Delhi,Male,Fashion,1557.71,21.5,4.0,Branch A,UPI
+ORD10109,2026-10-28,CUST2210,Hyderabad,Male,Beauty,1095.96,24.2,4.9,Branch A,Cash on Delivery
+ORD10110,2026-07-27,CUST2064,Kolkata,Male,Grocery,1116.84,36.7,4.1,Branch A,UPI
+ORD10111,2026-12-04,CUST2286,Chennai,Female,Home & Kitchen,1327.54,25.6,5.0,Branch A,Credit Card
+ORD10112,2026-06-09,CUST2005,Bengaluru,Female,Fashion,885.5,42.0,4.2,Branch A,UPI
+ORD10113,2026-03-15,CUST2024,Bengaluru,Male,Beauty,1156.61,28.5,4.8,Branch B,Debit Card
+ORD10114,2026-08-11,CUST2179,Hyderabad,Female,Beauty,1074.05,30.9,4.3,Branch A,Debit Card
+ORD10115,2026-12-06,CUST2180,Hyderabad,Female,Electronics,1152.2,38.2,4.6,Branch A,Credit Card
+ORD10116,2026-07-14,CUST2104,Kolkata,Female,Beauty,888.33,29.3,3.6,Branch B,Credit Card
+ORD10117,2026-01-07,CUST2091,Chennai,Female,Electronics,714.4,22.5,3.5,Branch B,Cash on Delivery
+ORD10118,2026-04-21,CUST2025,Kolkata,Female,Beauty,603.21,27.8,4.4,Branch A,Debit Card
+ORD10119,2026-12-04,CUST2233,Chennai,Female,Sports,823.0,28.3,4.4,Branch B,UPI
+ORD10120,2026-07-09,CUST2133,Delhi,Female,Beauty,974.5,20.3,4.0,Branch B,Net Banking
+ORD10121,2026-12-14,CUST2042,Pune,Female,Grocery,1012.57,27.0,3.5,Branch A,Debit Card
+ORD10122,2026-07-05,CUST2140,Chennai,Male,Fashion,1525.56,24.0,3.5,Branch A,Net Banking
+ORD10123,2026-01-05,CUST2328,Pune,Male,Sports,1334.38,34.0,3.3,Branch B,Net Banking
+ORD10124,2026-11-15,CUST2092,Mumbai,Male,Grocery,858.72,28.7,3.3,Branch A,Cash on Delivery
+ORD10125,2026-10-06,CUST2314,Pune,Female,Sports,1159.97,26.8,4.2,Branch A,Debit Card
+ORD10126,2026-09-19,CUST2091,Delhi,Male,Grocery,986.37,27.9,4.7,Branch A,Credit Card
+ORD10127,2026-12-21,CUST2066,Kolkata,Female,Beauty,1014.6,29.8,3.9,Branch B,UPI
+ORD10128,2026-03-13,CUST2092,Kolkata,Female,Beauty,1122.62,32.2,2.9,Branch B,Credit Card
+ORD10129,2026-11-27,CUST2114,Chennai,Other,Sports,1222.41,22.5,3.9,Branch B,Debit Card
+ORD10130,2026-03-26,CUST2043,Jaipur,Male,Sports,1001.97,22.3,4.1,Branch A,Credit Card
+ORD10131,2026-12-21,CUST2206,Chennai,Female,Home & Kitchen,1324.69,35.1,5.0,Branch B,Cash on Delivery
+ORD10132,2026-03-11,CUST2117,Bengaluru,Female,Electronics,817.35,26.0,3.3,Branch B,UPI
+ORD10133,2026-07-20,CUST2252,Chennai,Male,Electronics,1081.46,20.0,4.0,Branch A,UPI
+ORD10134,2026-10-16,CUST2172,Kolkata,Female,Fashion,1677.46,31.2,5.0,Branch A,Credit Card
+ORD10135,2026-01-29,CUST2155,Bengaluru,Male,Electronics,1131.31,31.3,4.2,Branch B,Credit Card
+ORD10136,2026-01-25,CUST2165,Bengaluru,Female,Fashion,1409.64,19.3,4.2,Branch B,UPI
+ORD10137,2026-11-07,CUST2055,Delhi,Male,Electronics,1101.05,29.9,4.2,Branch A,UPI
+ORD10138,2026-01-23,CUST2250,Kolkata,Male,Sports,1213.58,32.9,4.3,Branch A,Cash on Delivery
+ORD10139,2026-08-13,CUST2037,Chennai,Male,Electronics,1066.94,30.7,4.3,Branch B,Credit Card
+ORD10140,2026-12-09,CUST2253,Jaipur,Male,Beauty,1040.81,32.3,3.6,Branch B,UPI
+ORD10141,2026-08-13,CUST2350,Kolkata,Male,Home & Kitchen,900.72,20.1,4.6,Branch A,UPI
+ORD10142,2026-06-25,CUST2268,Chennai,Female,Fashion,1178.97,30.5,3.3,Branch B,Credit Card
+ORD10143,2026-06-02,CUST2160,Pune,Male,Grocery,884.15,26.7,4.3,Branch A,UPI
+ORD10144,2026-08-21,CUST2111,Delhi,Male,Sports,1233.08,25.6,4.0,Branch B,Debit Card
+ORD10145,2026-07-28,CUST2306,Bengaluru,Female,Grocery,1329.62,33.7,3.7,Branch B,Debit Card
+ORD10146,2026-07-03,CUST2091,Hyderabad,Female,Sports,1164.3,37.4,4.1,Branch A,UPI
+ORD10147,2026-02-26,CUST2169,Chennai,Female,Beauty,1014.16,39.3,3.9,Branch A,Credit Card
+ORD10148,2026-08-30,CUST2270,Mumbai,Female,Grocery,1184.41,36.4,3.6,Branch A,UPI
+ORD10149,2026-09-28,CUST2323,Mumbai,Male,Electronics,1009.01,27.8,4.0,Branch A,UPI
+ORD10150,2026-09-16,CUST2323,Bengaluru,Female,Sports,1295.18,30.6,3.6,Branch A,Cash on Delivery
+ORD10151,2026-01-28,CUST2031,Pune,Male,Grocery,658.78,33.1,4.3,Branch A,Credit Card
+ORD10152,2026-09-14,CUST2315,Jaipur,Female,Fashion,1002.81,29.2,3.6,Branch A,Cash on Delivery
+ORD10153,2026-09-24,CUST2040,Kolkata,Other,Home & Kitchen,622.11,29.3,4.5,Branch A,UPI
+ORD10154,2026-03-08,CUST2205,Hyderabad,Female,Beauty,736.14,33.4,3.4,Branch B,UPI
+ORD10155,2026-11-06,CUST2326,Chennai,Female,Electronics,1393.69,28.1,3.9,Branch A,Credit Card
+ORD10156,2026-07-11,CUST2230,Jaipur,Female,Grocery,1285.89,24.1,3.7,Branch B,Credit Card
+ORD10157,2026-06-22,CUST2332,Chennai,Male,Fashion,914.52,26.0,4.6,Branch B,Net Banking
+ORD10158,2026-09-21,CUST2121,Delhi,Female,Electronics,734.42,32.3,4.3,Branch A,UPI
+ORD10159,2026-07-06,CUST2111,Delhi,Female,Fashion,398.16,28.5,4.0,Branch A,Cash on Delivery
+ORD10160,2026-07-18,CUST2115,Pune,Other,Sports,955.0,30.5,4.4,Branch A,Cash on Delivery
+ORD10161,2026-04-24,CUST2125,Hyderabad,Male,Fashion,1636.7,32.5,2.9,Branch B,Credit Card
+ORD10162,2026-12-05,CUST2239,Kolkata,Male,Beauty,1180.02,26.3,4.1,Branch A,UPI
+ORD10163,2026-12-20,CUST2159,Kolkata,Female,Grocery,951.3,33.0,5.0,Branch A,Credit Card
+ORD10164,2026-02-17,CUST2259,Bengaluru,Male,Electronics,1186.97,30.8,4.0,Branch B,UPI
+ORD10165,2026-09-25,CUST2146,Pune,Male,Grocery,720.98,21.1,4.0,Branch B,Debit Card
+ORD10166,2026-01-09,CUST2108,Delhi,Male,Fashion,1011.62,37.2,4.4,Branch A,Credit Card
+ORD10167,2026-05-15,CUST2067,Chennai,Female,Grocery,1102.88,25.5,4.4,Branch B,Cash on Delivery
+ORD10168,2026-12-21,CUST2193,Delhi,Male,Fashion,1060.2,18.6,3.0,Branch B,Credit Card
+ORD10169,2026-03-05,CUST2315,Delhi,Male,Electronics,1261.89,22.2,3.1,Branch B,Credit Card
+ORD10170,2026-05-18,CUST2301,Delhi,Male,Grocery,1159.27,22.4,4.3,Branch A,Debit Card
+ORD10171,2026-03-22,CUST2089,Bengaluru,Female,Grocery,1233.71,28.8,3.8,Branch A,Credit Card
+ORD10172,2026-09-23,CUST2168,Kolkata,Female,Sports,921.67,26.9,4.6,Branch B,Cash on Delivery
+ORD10173,2026-06-19,CUST2247,Mumbai,Male,Grocery,1286.5,26.5,4.0,Branch A,UPI
+ORD10174,2026-08-05,CUST2215,Hyderabad,Male,Home & Kitchen,1454.66,32.2,3.0,Branch B,Net Banking
+ORD10175,2026-12-11,CUST2024,Mumbai,Female,Fashion,856.87,30.5,3.5,Branch A,Cash on Delivery
+ORD10176,2026-07-10,CUST2207,Mumbai,Male,Fashion,875.83,30.4,2.8,Branch A,Cash on Delivery
+ORD10177,2026-09-25,CUST2014,Delhi,Female,Beauty,1387.23,31.0,3.8,Branch B,Credit Card
+ORD10178,2026-02-05,CUST2041,Jaipur,Male,Home & Kitchen,1035.99,32.2,4.1,Branch A,Cash on Delivery
+ORD10179,2026-03-20,CUST2229,Jaipur,Female,Home & Kitchen,1402.88,15.9,3.7,Branch B,UPI
+ORD10180,2026-12-12,CUST2036,Hyderabad,Male,Fashion,978.22,26.3,4.5,Branch B,Debit Card
+ORD10181,2026-11-10,CUST2119,Chennai,Female,Home & Kitchen,1414.66,15.4,4.7,Branch A,UPI
+ORD10182,2026-08-28,CUST2206,Jaipur,Male,Fashion,1110.24,28.7,4.1,Branch A,UPI
+ORD10183,2026-05-19,CUST2230,Mumbai,Female,Electronics,1139.39,28.5,2.9,Branch B,Credit Card
+ORD10184,2026-03-14,CUST2157,Jaipur,Other,Electronics,1439.89,34.8,4.4,Branch A,UPI
+ORD10185,2026-11-07,CUST2033,Bengaluru,Female,Beauty,996.79,35.6,4.4,Branch A,UPI
+ORD10186,2026-10-14,CUST2280,Mumbai,Male,Home & Kitchen,863.54,29.7,4.1,Branch B,Cash on Delivery
+ORD10187,2026-03-30,CUST2333,Delhi,Male,Electronics,976.83,25.5,4.4,Branch B,UPI
+ORD10188,2026-08-04,CUST2312,Bengaluru,Female,Beauty,1184.04,31.4,3.6,Branch A,Debit Card
+ORD10189,2026-08-14,CUST2262,Kolkata,Female,Electronics,719.88,25.3,5.0,Branch A,UPI
+ORD10190,2026-06-24,CUST2141,Kolkata,Male,Electronics,1226.62,28.5,3.7,Branch A,Debit Card
+ORD10191,2026-12-05,CUST2307,Hyderabad,Male,Electronics,956.08,34.4,4.3,Branch B,Debit Card
+ORD10192,2026-02-15,CUST2171,Kolkata,Male,Home & Kitchen,1344.0,25.2,3.1,Branch B,UPI
+ORD10193,2026-04-05,CUST2048,Kolkata,Female,Sports,529.32,33.3,3.7,Branch A,Debit Card
+ORD10194,2026-02-04,CUST2298,Kolkata,Female,Fashion,899.09,32.6,4.7,Branch B,Cash on Delivery
+ORD10195,2026-09-10,CUST2113,Kolkata,Female,Fashion,692.11,22.8,4.0,Branch A,Cash on Delivery
+ORD10196,2026-08-24,CUST2329,Chennai,Female,Fashion,889.97,34.3,4.6,Branch A,UPI
+ORD10197,2026-12-27,CUST2129,Bengaluru,Male,Home & Kitchen,1136.96,32.7,4.3,Branch A,Credit Card
+ORD10198,2026-07-17,CUST2305,Jaipur,Male,Grocery,1038.78,29.1,4.1,Branch A,Debit Card
+ORD10199,2026-02-24,CUST2189,Chennai,Male,Fashion,1021.72,23.9,4.6,Branch B,UPI
+ORD10200,2026-06-14,CUST2164,Jaipur,Female,Beauty,1043.39,23.3,3.8,Branch B,Cash on Delivery
+ORD10201,2026-02-02,CUST2104,Jaipur,Male,Sports,1126.78,25.3,3.1,Branch B,UPI
+ORD10202,2026-09-02,CUST2293,Mumbai,Male,Sports,848.04,31.8,3.6,Branch B,Cash on Delivery
+ORD10203,2026-09-04,CUST2022,Hyderabad,Male,Beauty,1242.58,22.8,4.2,Branch B,UPI
+ORD10204,2026-11-10,CUST2165,Mumbai,Male,Grocery,1232.41,31.1,4.3,Branch A,UPI
+ORD10205,2026-05-05,CUST2130,Bengaluru,Female,Sports,1168.56,21.0,3.4,Branch A,Net Banking
+ORD10206,2026-04-24,CUST2191,Jaipur,Male,Grocery,1208.0,27.3,3.6,Branch B,Cash on Delivery
+ORD10207,2026-01-27,CUST2090,Jaipur,Male,Fashion,1148.18,29.2,3.9,Branch A,Cash on Delivery
+ORD10208,2026-06-01,CUST2233,Jaipur,Female,Electronics,1548.07,43.2,4.0,Branch A,Net Banking
+ORD10209,2026-06-23,CUST2136,Jaipur,Male,Electronics,1059.97,20.2,3.5,Branch A,Credit Card
+ORD10210,2026-10-03,CUST2066,Pune,Male,Sports,1009.37,37.3,3.8,Branch A,UPI
+ORD10211,2026-10-03,CUST2069,Chennai,Male,Beauty,906.69,29.4,3.8,Branch A,UPI
+ORD10212,2026-02-21,CUST2244,Jaipur,Female,Fashion,842.58,31.0,4.5,Branch A,Credit Card
+ORD10213,2026-04-15,CUST2092,Chennai,Male,Home & Kitchen,793.77,29.2,4.5,Branch A,UPI
+ORD10214,2026-07-06,CUST2108,Pune,Female,Fashion,875.58,31.2,3.9,Branch B,Cash on Delivery
+ORD10215,2026-05-03,CUST2220,Mumbai,Female,Grocery,1063.74,27.6,4.0,Branch A,UPI
+ORD10216,2026-01-10,CUST2116,Pune,Female,Beauty,1156.89,37.2,4.2,Branch A,UPI
+ORD10217,2026-11-05,CUST2136,Kolkata,Male,Sports,1091.76,25.8,3.6,Branch B,UPI
+ORD10218,2026-09-24,CUST2086,Pune,Female,Fashion,903.93,35.3,3.4,Branch B,UPI
+ORD10219,2026-07-09,CUST2121,Hyderabad,Male,Home & Kitchen,1287.04,24.6,3.7,Branch A,UPI
+ORD10220,2026-04-26,CUST2243,Mumbai,Male,Electronics,1250.06,28.1,3.6,Branch B,Debit Card
+ORD10221,2026-11-04,CUST2187,Bengaluru,Female,Sports,1043.28,22.1,3.6,Branch A,UPI
+ORD10222,2026-01-13,CUST2350,Pune,Male,Beauty,929.83,31.2,4.0,Branch B,Credit Card
+ORD10223,2026-06-12,CUST2271,Pune,Male,Beauty,1206.14,37.2,4.5,Branch A,Cash on Delivery
+ORD10224,2026-10-20,CUST2006,Kolkata,Male,Home & Kitchen,1123.23,28.0,3.4,Branch A,Credit Card
+ORD10225,2026-12-14,CUST2133,Jaipur,Male,Fashion,746.93,27.3,4.2,Branch A,Debit Card
+ORD10226,2026-04-02,CUST2102,Hyderabad,Male,Sports,1064.36,21.8,3.8,Branch B,UPI
+ORD10227,2026-08-26,CUST2206,Kolkata,Female,Home & Kitchen,1140.27,27.1,4.1,Branch B,UPI
+ORD10228,2026-03-11,CUST2093,Pune,Female,Grocery,873.07,18.9,3.9,Branch B,UPI
+ORD10229,2026-02-12,CUST2339,Delhi,Male,Electronics,1123.66,23.0,3.3,Branch B,Net Banking
+ORD10230,2026-05-09,CUST2105,Kolkata,Female,Fashion,745.39,29.9,3.5,Branch A,Credit Card
+ORD10231,2026-11-20,CUST2183,Bengaluru,Male,Grocery,1387.32,36.4,4.2,Branch A,UPI
+ORD10232,2026-09-09,CUST2044,Chennai,Male,Electronics,1367.03,45.4,4.4,Branch B,Credit Card
+ORD10233,2026-06-28,CUST2319,Jaipur,Male,Electronics,1021.92,25.0,3.1,Branch A,Cash on Delivery
+ORD10234,2026-04-14,CUST2320,Pune,Male,Grocery,1163.59,37.1,4.3,Branch A,Debit Card
+ORD10235,2026-02-21,CUST2278,Jaipur,Male,Fashion,525.72,30.0,4.7,Branch A,Credit Card
+ORD10236,2026-04-09,CUST2124,Bengaluru,Male,Fashion,814.04,27.6,3.9,Branch B,Cash on Delivery
+ORD10237,2026-02-25,CUST2021,Chennai,Male,Beauty,1012.43,31.1,4.2,Branch B,Debit Card
+ORD10238,2026-03-10,CUST2249,Kolkata,Female,Fashion,833.41,28.9,3.8,Branch A,Debit Card
+ORD10239,2026-09-08,CUST2151,Pune,Male,Electronics,1244.31,29.2,4.1,Branch A,UPI
+ORD10240,2026-02-18,CUST2347,Jaipur,Male,Electronics,1539.38,26.1,3.4,Branch A,UPI
+ORD10241,2026-01-18,CUST2245,Hyderabad,Male,Electronics,809.38,20.1,2.8,Branch B,Net Banking
+ORD10242,2026-07-17,CUST2189,Pune,Female,Electronics,887.38,19.2,4.6,Branch A,Credit Card
+ORD10243,2026-04-15,CUST2346,Hyderabad,Male,Grocery,1134.15,32.4,3.7,Branch A,UPI
+ORD10244,2026-06-15,CUST2281,Kolkata,Female,Fashion,1450.56,26.8,3.7,Branch B,Credit Card
+ORD10245,2026-02-21,CUST2161,Bengaluru,Male,Electronics,798.85,24.9,3.5,Branch A,UPI
+ORD10246,2026-03-18,CUST2007,Delhi,Male,Electronics,1137.28,28.6,3.5,Branch A,Cash on Delivery
+ORD10247,2026-06-10,CUST2033,Bengaluru,Female,Home & Kitchen,1498.9,33.3,3.9,Branch B,UPI
+ORD10248,2026-09-09,CUST2156,Pune,Male,Sports,700.1,29.6,3.8,Branch A,Cash on Delivery
+ORD10249,2026-06-01,CUST2197,Mumbai,Male,Home & Kitchen,785.35,24.6,4.3,Branch A,Credit Card
+ORD10250,2026-07-17,CUST2011,Delhi,Male,Electronics,982.57,35.9,4.4,Branch A,UPI
+ORD10251,2026-07-10,CUST2045,Kolkata,Other,Fashion,960.26,38.0,4.3,Branch A,UPI
+ORD10252,2026-04-09,CUST2247,Delhi,Female,Home & Kitchen,1266.9,31.5,4.1,Branch B,Cash on Delivery
+ORD10253,2026-04-13,CUST2264,Mumbai,Female,Fashion,1135.58,34.3,4.9,Branch A,UPI
+ORD10254,2026-06-05,CUST2011,Bengaluru,Other,Sports,671.76,36.0,3.6,Branch A,UPI
+ORD10255,2026-01-12,CUST2178,Mumbai,Male,Grocery,1198.54,35.3,4.1,Branch A,Debit Card
+ORD10256,2026-09-08,CUST2029,Jaipur,Other,Home & Kitchen,947.17,32.2,4.7,Branch A,UPI
+ORD10257,2026-08-13,CUST2254,Chennai,Male,Sports,1373.12,32.1,4.6,Branch B,UPI
+ORD10258,2026-04-22,CUST2292,Jaipur,Female,Fashion,935.65,31.6,3.3,Branch B,UPI
+ORD10259,2026-05-17,CUST2305,Mumbai,Male,Electronics,933.58,21.9,3.8,Branch B,Cash on Delivery
+ORD10260,2026-04-30,CUST2210,Delhi,Male,Sports,1204.46,32.7,4.6,Branch B,UPI
+ORD10261,2026-08-26,CUST2221,Mumbai,Female,Sports,1255.47,20.4,4.4,Branch A,UPI
+ORD10262,2026-10-05,CUST2325,Hyderabad,Male,Fashion,1183.06,23.7,4.0,Branch B,UPI
+ORD10263,2026-02-09,CUST2215,Chennai,Other,Beauty,692.31,36.3,3.8,Branch B,UPI
+ORD10264,2026-05-31,CUST2157,Kolkata,Male,Fashion,1203.75,33.5,3.8,Branch B,UPI
+ORD10265,2026-01-06,CUST2265,Delhi,Female,Beauty,842.11,37.4,4.1,Branch B,UPI
+ORD10266,2026-06-15,CUST2207,Kolkata,Female,Grocery,1134.11,26.9,3.8,Branch B,UPI
+ORD10267,2026-04-01,CUST2295,Pune,Male,Grocery,752.54,21.6,4.1,Branch A,UPI
+ORD10268,2026-05-03,CUST2184,Delhi,Female,Beauty,1182.65,27.1,4.0,Branch B,Cash on Delivery
+ORD10269,2026-06-16,CUST2305,Jaipur,Female,Grocery,894.48,29.1,3.8,Branch A,UPI
+ORD10270,2026-04-29,CUST2016,Hyderabad,Female,Beauty,784.99,29.0,4.2,Branch B,UPI
+ORD10271,2026-05-24,CUST2013,Mumbai,Male,Grocery,1244.18,35.3,5.0,Branch B,Cash on Delivery
+ORD10272,2026-10-07,CUST2035,Jaipur,Female,Fashion,1135.58,26.3,3.3,Branch A,Cash on Delivery
+ORD10273,2026-10-23,CUST2195,Jaipur,Female,Home & Kitchen,938.79,30.6,4.3,Branch A,Debit Card
+ORD10274,2026-01-03,CUST2249,Bengaluru,Male,Home & Kitchen,1413.77,22.6,3.6,Branch B,UPI
+ORD10275,2026-05-18,CUST2076,Jaipur,Male,Beauty,978.65,31.2,4.4,Branch A,UPI
+ORD10276,2026-11-06,CUST2055,Jaipur,Male,Electronics,1087.38,28.5,4.0,Branch B,UPI
+ORD10277,2026-07-13,CUST2302,Kolkata,Female,Fashion,1141.85,24.0,4.3,Branch B,UPI
+ORD10278,2026-03-16,CUST2263,Delhi,Male,Sports,937.48,27.1,4.7,Branch A,UPI
+ORD10279,2026-08-05,CUST2227,Pune,Female,Electronics,1188.36,27.4,4.0,Branch B,Credit Card
+ORD10280,2026-02-22,CUST2171,Chennai,Other,Beauty,957.31,26.9,4.7,Branch A,UPI
+ORD10281,2026-01-08,CUST2148,Chennai,Male,Beauty,985.32,39.1,2.8,Branch B,Credit Card
+ORD10282,2026-08-19,CUST2008,Chennai,Male,Home & Kitchen,1393.41,27.9,4.9,Branch A,UPI
+ORD10283,2026-07-08,CUST2066,Pune,Female,Electronics,840.67,27.0,4.1,Branch B,UPI
+ORD10284,2026-10-04,CUST2314,Chennai,Male,Electronics,525.06,15.9,4.5,Branch B,Debit Card
+ORD10285,2026-05-06,CUST2119,Pune,Female,Fashion,1450.52,23.1,3.6,Branch A,Cash on Delivery
+ORD10286,2026-11-08,CUST2247,Chennai,Female,Electronics,1666.35,26.9,3.6,Branch B,UPI
+ORD10287,2026-06-03,CUST2247,Bengaluru,Female,Electronics,986.79,24.4,4.2,Branch A,Credit Card
+ORD10288,2026-09-27,CUST2109,Bengaluru,Male,Electronics,634.53,36.8,4.1,Branch A,UPI
+ORD10289,2026-02-06,CUST2072,Jaipur,Female,Fashion,1008.59,27.5,4.3,Branch A,UPI
+ORD10290,2026-02-05,CUST2243,Jaipur,Female,Sports,1014.17,36.2,4.5,Branch B,Debit Card
+ORD10291,2026-10-13,CUST2033,Chennai,Male,Beauty,1036.32,28.9,3.1,Branch B,UPI
+ORD10292,2026-11-01,CUST2174,Mumbai,Female,Electronics,823.92,28.7,4.4,Branch B,Credit Card
+ORD10293,2026-12-10,CUST2311,Kolkata,Female,Beauty,1213.3,28.0,4.0,Branch B,Credit Card
+ORD10294,2026-04-29,CUST2249,Mumbai,Female,Electronics,1200.64,28.5,4.1,Branch A,UPI
+ORD10295,2026-01-09,CUST2268,Hyderabad,Male,Home & Kitchen,736.29,38.8,3.4,Branch A,UPI
+ORD10296,2026-12-24,CUST2030,Delhi,Male,Electronics,1240.82,14.6,4.2,Branch B,UPI
+ORD10297,2026-08-08,CUST2070,Bengaluru,Male,Electronics,1552.12,16.5,2.8,Branch B,Net Banking
+ORD10298,2026-04-01,CUST2097,Kolkata,Male,Electronics,1119.55,25.2,4.5,Branch A,Credit Card
+ORD10299,2026-10-06,CUST2103,Chennai,Male,Home & Kitchen,1002.42,28.6,3.4,Branch A,UPI
+ORD10300,2026-11-26,CUST2068,Delhi,Other,Home & Kitchen,1047.34,32.6,4.0,Branch B,UPI
+ORD10301,2026-04-14,CUST2341,Chennai,Male,Home & Kitchen,1221.51,31.3,4.1,Branch A,Credit Card
+ORD10302,2026-10-08,CUST2058,Bengaluru,Female,Beauty,681.95,26.2,4.7,Branch A,UPI
+ORD10303,2026-10-15,CUST2248,Hyderabad,Male,Grocery,1117.81,34.6,3.9,Branch B,Credit Card
+ORD10304,2026-07-03,CUST2206,Chennai,Male,Grocery,990.19,34.7,3.6,Branch B,Debit Card
+ORD10305,2026-08-19,CUST2214,Delhi,Male,Beauty,1505.0,29.6,3.9,Branch A,Credit Card
+ORD10306,2026-04-09,CUST2076,Kolkata,Male,Beauty,1039.94,34.3,4.8,Branch A,UPI
+ORD10307,2026-12-06,CUST2108,Mumbai,Female,Home & Kitchen,1463.61,30.1,4.2,Branch B,UPI
+ORD10308,2026-12-25,CUST2213,Mumbai,Female,Fashion,826.14,25.1,4.0,Branch A,UPI
+ORD10309,2026-12-25,CUST2105,Chennai,Female,Home & Kitchen,1215.07,32.7,4.0,Branch A,Credit Card
+ORD10310,2026-09-27,CUST2243,Jaipur,Male,Electronics,1153.46,29.2,3.4,Branch A,Cash on Delivery
+ORD10311,2026-01-16,CUST2014,Hyderabad,Female,Sports,880.12,28.5,4.3,Branch A,UPI
+ORD10312,2026-05-14,CUST2026,Bengaluru,Male,Home & Kitchen,1120.8,37.3,3.1,Branch B,Credit Card
+ORD10313,2026-06-12,CUST2255,Jaipur,Female,Grocery,1358.88,13.8,4.5,Branch A,Debit Card
+ORD10314,2026-12-17,CUST2216,Hyderabad,Male,Sports,1005.53,20.0,4.0,Branch B,UPI
+ORD10315,2026-07-19,CUST2016,Mumbai,Male,Home & Kitchen,690.85,21.4,5.0,Branch B,UPI
+ORD10316,2026-07-15,CUST2315,Chennai,Male,Sports,1075.96,26.3,3.4,Branch B,UPI
+ORD10317,2026-02-23,CUST2002,Delhi,Male,Home & Kitchen,872.44,27.0,4.1,Branch A,Debit Card
+ORD10318,2026-10-17,CUST2335,Jaipur,Male,Electronics,1001.26,19.5,5.0,Branch A,Credit Card
+ORD10319,2026-05-03,CUST2256,Delhi,Female,Electronics,1061.23,22.6,4.5,Branch B,Debit Card
+ORD10320,2026-02-03,CUST2346,Chennai,Female,Electronics,687.7,23.3,3.6,Branch B,Cash on Delivery
+ORD10321,2026-12-27,CUST2333,Chennai,Female,Sports,708.4,43.2,4.1,Branch B,Debit Card
+ORD10322,2026-03-11,CUST2110,Mumbai,Male,Home & Kitchen,1190.88,39.3,4.0,Branch B,Net Banking
+ORD10323,2026-01-06,CUST2265,Hyderabad,Female,Fashion,959.77,26.0,4.1,Branch B,Debit Card
+ORD10324,2026-01-29,CUST2074,Bengaluru,Male,Home & Kitchen,490.11,26.3,3.6,Branch B,Cash on Delivery
+ORD10325,2026-06-15,CUST2166,Pune,Female,Fashion,1260.51,21.6,4.1,Branch A,Cash on Delivery
+ORD10326,2026-02-07,CUST2085,Kolkata,Male,Sports,1142.65,17.1,3.2,Branch B,Debit Card
+ORD10327,2026-11-04,CUST2171,Jaipur,Male,Sports,915.81,27.8,4.2,Branch A,Cash on Delivery
+ORD10328,2026-07-07,CUST2306,Delhi,Female,Electronics,777.13,22.5,4.2,Branch B,Cash on Delivery
+ORD10329,2026-04-29,CUST2153,Delhi,Male,Grocery,1272.24,28.0,3.8,Branch B,Credit Card
+ORD10330,2026-01-02,CUST2033,Chennai,Male,Home & Kitchen,1160.35,18.9,3.2,Branch B,Credit Card
+ORD10331,2026-06-25,CUST2114,Pune,Female,Electronics,1628.0,23.9,4.6,Branch A,Credit Card
+ORD10332,2026-02-25,CUST2276,Jaipur,Male,Sports,1176.64,29.4,4.3,Branch A,Cash on Delivery
+ORD10333,2026-12-23,CUST2183,Bengaluru,Female,Electronics,1169.17,30.7,3.8,Branch A,Credit Card
+ORD10334,2026-04-17,CUST2197,Mumbai,Male,Fashion,1041.61,31.0,3.8,Branch B,Cash on Delivery
+ORD10335,2026-06-23,CUST2151,Delhi,Female,Electronics,1267.86,20.6,3.2,Branch B,Debit Card
+ORD10336,2026-01-07,CUST2103,Delhi,Female,Home & Kitchen,1223.77,33.6,3.7,Branch A,Net Banking
+ORD10337,2026-02-17,CUST2210,Hyderabad,Female,Beauty,1367.9,23.7,3.7,Branch B,UPI
+ORD10338,2026-03-17,CUST2222,Kolkata,Female,Fashion,960.1,32.3,4.7,Branch A,Debit Card
+ORD10339,2026-01-19,CUST2315,Bengaluru,Female,Electronics,979.86,28.4,3.8,Branch A,Debit Card
+ORD10340,2026-09-22,CUST2217,Kolkata,Female,Electronics,969.81,20.2,4.3,Branch B,Cash on Delivery
+ORD10341,2026-12-12,CUST2349,Chennai,Male,Sports,1261.88,26.6,3.9,Branch A,Cash on Delivery
+ORD10342,2026-12-26,CUST2290,Chennai,Male,Grocery,1424.63,30.7,4.1,Branch B,Credit Card
+ORD10343,2026-04-08,CUST2028,Pune,Female,Sports,974.47,32.2,3.9,Branch B,Credit Card
+ORD10344,2026-10-15,CUST2138,Bengaluru,Male,Beauty,982.3,27.7,4.6,Branch A,UPI
+ORD10345,2026-07-03,CUST2135,Pune,Male,Beauty,1152.24,37.7,3.7,Branch B,Net Banking
+ORD10346,2026-01-17,CUST2002,Mumbai,Male,Grocery,1023.47,34.5,3.4,Branch A,UPI
+ORD10347,2026-02-03,CUST2064,Chennai,Female,Beauty,1298.97,27.0,3.3,Branch B,Debit Card
+ORD10348,2026-07-19,CUST2267,Pune,Male,Home & Kitchen,562.09,33.0,3.9,Branch A,Debit Card
+ORD10349,2026-06-04,CUST2124,Chennai,Female,Fashion,889.86,40.1,3.6,Branch A,Credit Card
+ORD10350,2026-01-04,CUST2052,Delhi,Female,Home & Kitchen,900.04,40.3,4.3,Branch A,UPI
+ORD10351,2026-12-06,CUST2101,Hyderabad,Female,Electronics,546.32,21.1,3.9,Branch A,UPI
+ORD10352,2026-09-24,CUST2097,Hyderabad,Male,Fashion,858.36,22.9,5.0,Branch B,Cash on Delivery
+ORD10353,2026-07-03,CUST2062,Bengaluru,Female,Grocery,869.51,37.4,3.1,Branch B,Credit Card
+ORD10354,2026-12-27,CUST2036,Pune,Female,Sports,1033.75,22.2,4.2,Branch A,UPI
+ORD10355,2026-12-21,CUST2268,Bengaluru,Male,Electronics,1335.98,20.6,3.6,Branch A,Debit Card
+ORD10356,2026-12-22,CUST2289,Hyderabad,Female,Electronics,1023.64,25.6,3.9,Branch A,UPI
+ORD10357,2026-04-05,CUST2174,Pune,Male,Electronics,842.91,31.0,4.0,Branch B,Cash on Delivery
+ORD10358,2026-11-18,CUST2216,Bengaluru,Other,Grocery,1066.9,27.9,3.0,Branch A,UPI
+ORD10359,2026-07-04,CUST2322,Jaipur,Male,Fashion,1321.31,24.6,4.1,Branch B,UPI
+ORD10360,2026-09-23,CUST2295,Hyderabad,Female,Fashion,855.53,24.5,5.0,Branch A,UPI
+ORD10361,2026-11-10,CUST2012,Bengaluru,Female,Electronics,870.57,24.2,3.7,Branch B,Credit Card
+ORD10362,2026-03-01,CUST2334,Pune,Male,Sports,1208.47,23.2,4.3,Branch A,Credit Card
+ORD10363,2026-06-13,CUST2024,Chennai,Female,Home & Kitchen,1029.05,42.2,4.4,Branch B,Debit Card
+ORD10364,2026-02-17,CUST2010,Pune,Male,Grocery,1228.92,30.3,3.9,Branch B,Credit Card
+ORD10365,2026-04-13,CUST2142,Kolkata,Female,Grocery,1076.86,33.8,3.7,Branch B,UPI
+ORD10366,2026-05-31,CUST2262,Hyderabad,Female,Electronics,1241.38,25.6,3.1,Branch A,UPI
+ORD10367,2026-11-09,CUST2029,Kolkata,Male,Grocery,841.93,27.4,4.3,Branch B,UPI
+ORD10368,2026-11-11,CUST2103,Delhi,Male,Beauty,1077.22,24.2,3.9,Branch B,Cash on Delivery
+ORD10369,2026-05-23,CUST2092,Chennai,Female,Beauty,1031.54,12.6,3.7,Branch A,UPI
+ORD10370,2026-05-01,CUST2140,Mumbai,Male,Fashion,800.35,20.2,4.2,Branch A,Net Banking
+ORD10371,2026-07-13,CUST2346,Chennai,Female,Sports,720.4,17.6,3.9,Branch A,UPI
+ORD10372,2026-11-29,CUST2116,Delhi,Female,Sports,1237.72,15.0,3.7,Branch B,UPI
+ORD10373,2026-12-23,CUST2074,Pune,Female,Home & Kitchen,999.28,21.3,4.2,Branch B,UPI
+ORD10374,2026-03-24,CUST2043,Kolkata,Male,Electronics,844.88,36.4,3.3,Branch B,UPI
+ORD10375,2026-03-10,CUST2070,Kolkata,Female,Sports,1057.88,28.2,4.7,Branch A,Debit Card
+ORD10376,2026-09-15,CUST2047,Jaipur,Female,Sports,1339.44,36.2,3.3,Branch B,Credit Card
+ORD10377,2026-04-21,CUST2201,Bengaluru,Male,Beauty,555.43,31.0,3.8,Branch A,UPI
+ORD10378,2026-03-14,CUST2148,Mumbai,Male,Beauty,735.77,33.2,5.0,Branch A,Debit Card
+ORD10379,2026-01-12,CUST2175,Jaipur,Male,Fashion,867.74,23.1,4.5,Branch B,Credit Card
+ORD10380,2026-05-28,CUST2292,Hyderabad,Male,Electronics,1416.07,31.6,4.2,Branch A,Cash on Delivery
+ORD10381,2026-05-24,CUST2204,Bengaluru,Female,Sports,1145.0,32.9,3.7,Branch A,Net Banking
+ORD10382,2026-07-25,CUST2055,Delhi,Male,Home & Kitchen,1256.48,25.0,3.7,Branch B,Debit Card
+ORD10383,2026-03-15,CUST2132,Kolkata,Female,Fashion,817.76,31.9,4.0,Branch B,Cash on Delivery
+ORD10384,2026-09-18,CUST2110,Delhi,Male,Grocery,822.51,31.9,4.2,Branch A,Debit Card
+ORD10385,2026-09-06,CUST2290,Bengaluru,Male,Electronics,1183.0,25.2,4.1,Branch A,Credit Card
+ORD10386,2026-06-18,CUST2108,Pune,Male,Electronics,1093.4,21.8,3.9,Branch B,Debit Card
+ORD10387,2026-03-08,CUST2049,Mumbai,Female,Fashion,1206.21,21.4,3.8,Branch B,UPI
+ORD10388,2026-07-05,CUST2258,Delhi,Female,Home & Kitchen,1036.84,29.0,3.3,Branch B,Debit Card
+ORD10389,2026-09-04,CUST2150,Bengaluru,Male,Home & Kitchen,1143.97,30.5,3.7,Branch B,Net Banking
+ORD10390,2026-05-17,CUST2034,Chennai,Female,Fashion,1116.37,23.7,4.6,Branch A,UPI
+ORD10391,2026-04-07,CUST2242,Hyderabad,Male,Home & Kitchen,1258.89,28.7,3.3,Branch B,Cash on Delivery
+ORD10392,2026-07-04,CUST2074,Kolkata,Male,Home & Kitchen,1265.61,31.9,4.1,Branch A,Cash on Delivery
+ORD10393,2026-05-10,CUST2304,Delhi,Male,Beauty,707.43,32.2,3.8,Branch A,UPI
+ORD10394,2026-05-27,CUST2292,Mumbai,Other,Beauty,563.13,37.8,4.2,Branch A,Credit Card
+ORD10395,2026-05-08,CUST2130,Mumbai,Female,Sports,1310.4,36.2,3.8,Branch B,Cash on Delivery
+ORD10396,2026-04-21,CUST2195,Mumbai,Female,Grocery,1353.18,22.5,4.7,Branch B,Net Banking
+ORD10397,2026-09-19,CUST2199,Hyderabad,Male,Fashion,845.26,38.6,4.4,Branch A,UPI
+ORD10398,2026-06-17,CUST2229,Bengaluru,Male,Sports,652.24,25.3,3.3,Branch B,UPI
+ORD10399,2026-06-20,CUST2025,Hyderabad,Female,Beauty,1102.78,34.8,4.3,Branch B,Debit Card
+ORD10400,2026-08-27,CUST2114,Kolkata,Male,Fashion,1294.09,28.9,3.8,Branch A,UPI
+ORD10401,2026-05-12,CUST2060,Kolkata,Female,Home & Kitchen,1493.45,26.0,3.7,Branch B,UPI
+ORD10402,2026-02-06,CUST2245,Pune,Female,Grocery,1198.75,17.7,4.1,Branch B,UPI
+ORD10403,2026-11-08,CUST2025,Jaipur,Male,Grocery,994.51,27.5,3.9,Branch A,UPI
+ORD10404,2026-01-21,CUST2181,Kolkata,Female,Home & Kitchen,874.58,19.1,4.4,Branch B,Credit Card
+ORD10405,2026-07-28,CUST2255,Pune,Other,Electronics,1082.63,34.3,3.6,Branch B,Debit Card
+ORD10406,2026-04-08,CUST2332,Kolkata,Male,Fashion,1011.17,37.6,3.9,Branch A,Debit Card
+ORD10407,2026-03-20,CUST2101,Bengaluru,Female,Electronics,846.53,23.7,3.6,Branch B,Debit Card
+ORD10408,2026-01-16,CUST2003,Kolkata,Female,Grocery,1551.21,30.3,3.7,Branch B,UPI
+ORD10409,2026-11-25,CUST2254,Delhi,Male,Beauty,1490.59,24.1,4.5,Branch B,UPI
+ORD10410,2026-06-06,CUST2001,Pune,Female,Home & Kitchen,1341.29,24.7,4.3,Branch B,UPI
+ORD10411,2026-05-06,CUST2024,Jaipur,Male,Grocery,868.2,33.1,5.0,Branch A,UPI
+ORD10412,2026-09-28,CUST2347,Hyderabad,Female,Grocery,1276.65,28.3,5.0,Branch B,UPI
+ORD10413,2026-01-15,CUST2302,Bengaluru,Female,Grocery,1227.11,38.9,3.5,Branch B,UPI
+ORD10414,2026-07-26,CUST2248,Delhi,Female,Electronics,1181.79,25.6,4.2,Branch A,UPI
+ORD10415,2026-06-30,CUST2293,Hyderabad,Male,Beauty,1367.42,34.5,3.6,Branch A,UPI
+ORD10416,2026-07-22,CUST2027,Jaipur,Female,Sports,1226.14,29.1,3.6,Branch B,Debit Card
+ORD10417,2026-02-15,CUST2032,Jaipur,Male,Grocery,1250.2,33.3,3.8,Branch A,Credit Card
+ORD10418,2026-12-14,CUST2106,Chennai,Male,Fashion,1226.49,25.8,3.6,Branch A,Cash on Delivery
+ORD10419,2026-03-29,CUST2009,Jaipur,Male,Home & Kitchen,1158.38,28.2,3.6,Branch A,Debit Card
+ORD10420,2026-09-05,CUST2311,Hyderabad,Female,Sports,669.77,27.8,4.1,Branch A,Credit Card
+ORD10421,2026-09-30,CUST2020,Hyderabad,Male,Electronics,1099.23,23.5,3.6,Branch A,UPI
+ORD10422,2026-05-06,CUST2191,Kolkata,Male,Beauty,952.08,32.5,4.4,Branch B,Credit Card
+ORD10423,2026-02-17,CUST2299,Pune,Female,Electronics,785.64,32.4,3.5,Branch B,UPI
+ORD10424,2026-04-19,CUST2258,Chennai,Male,Sports,1466.82,32.1,5.0,Branch B,Credit Card
+ORD10425,2026-10-22,CUST2083,Hyderabad,Male,Electronics,1477.67,37.7,3.7,Branch B,UPI
+ORD10426,2026-11-27,CUST2165,Pune,Male,Electronics,1392.62,37.2,4.2,Branch A,Credit Card
+ORD10427,2026-12-08,CUST2192,Kolkata,Male,Fashion,1138.7,26.3,3.5,Branch A,UPI
+ORD10428,2026-03-24,CUST2269,Hyderabad,Female,Fashion,1390.64,30.7,4.8,Branch B,Debit Card
+ORD10429,2026-08-10,CUST2150,Bengaluru,Male,Home & Kitchen,1082.77,24.8,4.5,Branch B,Cash on Delivery
+ORD10430,2026-02-25,CUST2100,Bengaluru,Male,Fashion,1126.64,28.6,4.1,Branch B,Debit Card
+ORD10431,2026-09-17,CUST2279,Mumbai,Female,Home & Kitchen,828.5,24.9,3.3,Branch B,Credit Card
+ORD10432,2026-06-01,CUST2311,Hyderabad,Female,Beauty,1171.31,38.2,4.3,Branch A,Credit Card
+ORD10433,2026-09-18,CUST2172,Chennai,Female,Beauty,1093.89,30.7,3.4,Branch B,UPI
+ORD10434,2026-09-08,CUST2010,Kolkata,Female,Sports,780.39,27.2,4.9,Branch A,Debit Card
+ORD10435,2026-12-29,CUST2176,Mumbai,Female,Home & Kitchen,1068.22,35.7,4.5,Branch A,Credit Card
+ORD10436,2026-06-28,CUST2312,Kolkata,Male,Beauty,1061.66,15.5,4.0,Branch B,UPI
+ORD10437,2026-05-05,CUST2347,Pune,Female,Grocery,1493.44,16.4,2.8,Branch B,UPI
+ORD10438,2026-07-12,CUST2141,Bengaluru,Female,Fashion,1285.67,33.3,3.5,Branch B,Cash on Delivery
+ORD10439,2026-03-01,CUST2053,Delhi,Male,Grocery,1082.63,28.9,4.5,Branch A,Credit Card
+ORD10440,2026-02-10,CUST2201,Delhi,Male,Sports,1137.22,30.0,4.5,Branch B,Credit Card
+ORD10441,2026-07-09,CUST2291,Jaipur,Male,Fashion,1090.17,20.5,4.7,Branch A,Credit Card
+ORD10442,2026-10-29,CUST2331,Jaipur,Female,Fashion,1033.33,28.4,3.2,Branch B,UPI
+ORD10443,2026-07-14,CUST2019,Kolkata,Female,Home & Kitchen,831.04,40.5,4.3,Branch A,Credit Card
+ORD10444,2026-10-13,CUST2102,Chennai,Female,Fashion,1045.26,33.4,4.6,Branch A,UPI
+ORD10445,2026-03-06,CUST2168,Hyderabad,Male,Beauty,908.4,29.5,3.2,Branch B,Credit Card
+ORD10446,2026-06-14,CUST2035,Delhi,Male,Sports,792.43,25.9,3.9,Branch B,Debit Card
+ORD10447,2026-08-12,CUST2311,Kolkata,Male,Beauty,1197.58,26.1,4.3,Branch A,UPI
+ORD10448,2026-05-07,CUST2040,Bengaluru,Female,Electronics,1169.99,15.7,3.8,Branch B,Debit Card
+ORD10449,2026-01-06,CUST2233,Delhi,Female,Fashion,669.06,30.0,3.1,Branch B,UPI
+ORD10450,2026-01-27,CUST2322,Mumbai,Female,Grocery,1051.78,33.6,3.8,Branch B,Debit Card
+ORD10451,2026-12-05,CUST2240,Hyderabad,Female,Fashion,1309.01,19.0,3.8,Branch B,Debit Card
+ORD10452,2026-08-09,CUST2268,Delhi,Female,Beauty,1323.62,24.5,4.1,Branch A,Debit Card
+ORD10453,2026-04-07,CUST2093,Mumbai,Female,Grocery,1315.94,21.6,3.9,Branch A,Credit Card
+ORD10454,2026-04-05,CUST2290,Hyderabad,Male,Fashion,1088.95,22.7,3.7,Branch B,Net Banking
+ORD10455,2026-01-15,CUST2147,Kolkata,Male,Beauty,885.64,28.8,4.1,Branch A,Credit Card
+ORD10456,2026-12-11,CUST2022,Chennai,Male,Home & Kitchen,830.75,16.0,4.4,Branch A,Debit Card
+ORD10457,2026-02-09,CUST2129,Kolkata,Male,Electronics,1159.26,32.2,3.8,Branch B,Debit Card
+ORD10458,2026-10-05,CUST2123,Jaipur,Male,Home & Kitchen,1167.23,33.0,3.8,Branch B,UPI
+ORD10459,2026-03-29,CUST2183,Jaipur,Male,Home & Kitchen,1376.09,27.0,4.2,Branch A,UPI
+ORD10460,2026-05-03,CUST2093,Delhi,Female,Electronics,1333.0,13.6,3.0,Branch B,Credit Card
+ORD10461,2026-04-10,CUST2162,Jaipur,Male,Sports,1049.59,22.5,4.2,Branch B,UPI
+ORD10462,2026-10-28,CUST2150,Jaipur,Female,Beauty,793.83,35.9,4.1,Branch A,UPI
+ORD10463,2026-01-12,CUST2115,Jaipur,Female,Electronics,1006.61,12.0,4.2,Branch A,UPI
+ORD10464,2026-05-09,CUST2244,Delhi,Female,Sports,1129.96,26.4,4.6,Branch A,Credit Card
+ORD10465,2026-04-12,CUST2107,Mumbai,Female,Sports,1033.52,21.4,3.2,Branch A,UPI
+ORD10466,2026-04-10,CUST2269,Chennai,Male,Electronics,947.08,33.3,3.0,Branch B,Cash on Delivery
+ORD10467,2026-03-12,CUST2088,Jaipur,Female,Electronics,1138.16,24.4,4.1,Branch B,Credit Card
+ORD10468,2026-11-30,CUST2303,Jaipur,Male,Home & Kitchen,964.09,30.9,4.1,Branch A,Debit Card
+ORD10469,2026-05-19,CUST2128,Chennai,Female,Beauty,935.54,31.9,4.2,Branch A,UPI
+ORD10470,2026-06-02,CUST2015,Mumbai,Male,Grocery,1151.63,39.5,3.9,Branch A,Credit Card
+ORD10471,2026-05-21,CUST2053,Hyderabad,Male,Home & Kitchen,987.54,27.3,4.5,Branch A,UPI
+ORD10472,2026-12-24,CUST2283,Pune,Female,Beauty,1136.14,30.8,4.4,Branch B,Debit Card
+ORD10473,2026-05-04,CUST2306,Chennai,Female,Electronics,1142.84,19.6,4.2,Branch B,UPI
+ORD10474,2026-05-05,CUST2075,Delhi,Male,Beauty,817.93,35.6,4.0,Branch A,Cash on Delivery
+ORD10475,2026-04-30,CUST2211,Delhi,Female,Sports,969.31,23.9,2.9,Branch B,UPI
+ORD10476,2026-04-30,CUST2202,Bengaluru,Male,Beauty,1410.69,25.1,4.5,Branch A,Credit Card
+ORD10477,2026-02-02,CUST2047,Delhi,Female,Home & Kitchen,812.72,28.4,4.7,Branch A,UPI
+ORD10478,2026-08-09,CUST2159,Pune,Male,Fashion,593.17,19.1,4.3,Branch B,Credit Card
+ORD10479,2026-01-10,CUST2243,Mumbai,Male,Sports,651.78,29.9,3.5,Branch B,Credit Card
+ORD10480,2026-03-24,CUST2339,Jaipur,Male,Electronics,1086.7,34.3,4.5,Branch A,UPI
+ORD10481,2026-03-15,CUST2297,Bengaluru,Male,Fashion,1087.11,30.3,4.4,Branch B,UPI
+ORD10482,2026-04-17,CUST2035,Chennai,Male,Electronics,1052.95,19.0,4.9,Branch A,UPI
+ORD10483,2026-10-04,CUST2084,Hyderabad,Male,Sports,1359.26,27.8,3.7,Branch A,UPI
+ORD10484,2026-08-07,CUST2153,Kolkata,Male,Home & Kitchen,465.25,33.0,3.8,Branch B,Net Banking
+ORD10485,2026-12-28,CUST2053,Jaipur,Male,Sports,1171.06,17.2,4.3,Branch B,UPI
+ORD10486,2026-05-09,CUST2200,Chennai,Female,Beauty,1439.13,22.1,4.2,Branch A,UPI
+ORD10487,2026-12-05,CUST2004,Pune,Male,Beauty,820.61,33.8,3.4,Branch B,Net Banking
+ORD10488,2026-01-17,CUST2040,Pune,Female,Beauty,992.64,30.1,4.1,Branch B,UPI
+ORD10489,2026-07-04,CUST2017,Chennai,Female,Fashion,906.83,31.0,4.2,Branch B,UPI
+ORD10490,2026-10-19,CUST2104,Mumbai,Male,Beauty,874.3,39.7,4.2,Branch A,Debit Card
+ORD10491,2026-07-14,CUST2267,Hyderabad,Female,Grocery,1004.96,31.3,4.1,Branch B,Cash on Delivery
+ORD10492,2026-12-07,CUST2063,Mumbai,Male,Sports,1408.32,32.4,3.8,Branch B,Debit Card
+ORD10493,2026-04-25,CUST2346,Hyderabad,Male,Beauty,1502.6,44.8,4.9,Branch A,Credit Card
+ORD10494,2026-01-13,CUST2095,Chennai,Female,Sports,1002.73,27.2,3.5,Branch B,Net Banking
+ORD10495,2026-10-10,CUST2016,Mumbai,Female,Sports,1518.16,23.7,3.9,Branch A,UPI
+ORD10496,2026-01-25,CUST2118,Mumbai,Female,Beauty,1088.18,31.1,4.2,Branch A,Net Banking
+ORD10497,2026-10-07,CUST2262,Kolkata,Male,Home & Kitchen,1483.35,31.1,4.4,Branch B,Cash on Delivery
+ORD10498,2026-09-25,CUST2038,Hyderabad,Female,Electronics,1058.54,25.3,3.2,Branch B,Cash on Delivery
+ORD10499,2026-11-05,CUST2026,Mumbai,Male,Fashion,1110.14,22.3,3.3,Branch B,UPI
+ORD10500,2026-06-24,CUST2298,Pune,Male,Sports,1164.06,42.4,3.2,Branch A,UPI
